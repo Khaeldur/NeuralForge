@@ -1,0 +1,87 @@
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.9239 compile_load_ms=128.4940 run_ms=11.0295 eval_ms=9.1504 release_ms=3.4499
+time static B compiles=1 prep_ms=0.5043 compile_load_ms=72.4242 run_ms=10.8293 eval_ms=9.0998 release_ms=3.2415
+total static ms=230.9055
+errors static A next_max_abs=0.024427056 next_l2=0.0059017341 ffn_l2=0.0081885661 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0081624254 norm_l2=0.00047360713
+errors static B next_max_abs=0.025362253 next_l2=0.0059213907 ffn_l2=0.0082121275 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0081989454 norm_l2=0.00047360713
+swap static min_output_change_rms=0.84515613 delta_l2=0.0081860679
+time dynamic A compiles=1 prep_ms=14.4104 compile_load_ms=39.9718 run_ms=11.5143 eval_ms=8.6895 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.8013 compile_load_ms=0.0000 run_ms=9.6552 eval_ms=7.0027 release_ms=3.2782
+total dynamic ms=92.6317
+errors dynamic A next_max_abs=0.024924874 next_l2=0.0058865853 ffn_l2=0.0081621188 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.0081353839 norm_l2=6.8965326e-08
+errors dynamic B next_max_abs=0.025437772 next_l2=0.0059030075 ffn_l2=0.0081866326 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.0081692942 norm_l2=6.8965326e-08
+swap dynamic min_output_change_rms=0.84529136 delta_l2=0.0081627624
+pair_speedup=2.49273x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=13.6099 compile_load_ms=154.2839 run_ms=9.1653 eval_ms=6.2633 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.9013 compile_load_ms=0.0000 run_ms=9.0108 eval_ms=6.3519 release_ms=3.1437
+total dynamic ms=203.1157
+errors dynamic A next_max_abs=0.025639772 next_l2=0.0058933799 ffn_l2=0.0082296359 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.0081832914 norm_l2=7.3715786e-08
+errors dynamic B next_max_abs=0.026260138 next_l2=0.0059093358 ffn_l2=0.0082533364 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.008204196 norm_l2=7.3715786e-08
+swap dynamic min_output_change_rms=0.83885747 delta_l2=0.0082223466
+time static A compiles=1 prep_ms=0.4160 compile_load_ms=74.9500 run_ms=7.1542 eval_ms=5.4257 release_ms=3.3234
+time static B compiles=1 prep_ms=0.3588 compile_load_ms=62.8681 run_ms=6.6250 eval_ms=4.9421 release_ms=3.1300
+total static ms=158.8330
+errors static A next_max_abs=0.026522875 next_l2=0.0059077611 ffn_l2=0.008249718 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0082166538 norm_l2=0.00047286797
+errors static B next_max_abs=0.026630521 next_l2=0.0059264251 ffn_l2=0.0082772044 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.008237534 norm_l2=0.00047286797
+swap static min_output_change_rms=0.83871493 delta_l2=0.0082454407
+pair_speedup=0.78198x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.3729 compile_load_ms=73.9663 run_ms=6.8690 eval_ms=5.1686 release_ms=3.4422
+time static B compiles=1 prep_ms=0.4711 compile_load_ms=69.4560 run_ms=7.7908 eval_ms=6.0898 release_ms=3.0938
+total static ms=165.4705
+errors static A next_max_abs=0.025204003 next_l2=0.005912595 ffn_l2=0.0082544737 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0082051536 norm_l2=0.0004736719
+errors static B next_max_abs=0.024352148 next_l2=0.0059151874 ffn_l2=0.0082257504 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.008218842 norm_l2=0.0004736719
+swap static min_output_change_rms=0.84238687 delta_l2=0.008237026
+time dynamic A compiles=1 prep_ms=14.1447 compile_load_ms=585.0099 run_ms=8.9728 eval_ms=6.1406 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.8275 compile_load_ms=0.0000 run_ms=8.7144 eval_ms=6.1356 release_ms=3.0879
+total dynamic ms=633.7580
+errors dynamic A next_max_abs=0.025998414 next_l2=0.0058897505 ffn_l2=0.0082225807 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.008168055 norm_l2=7.7164383e-08
+errors dynamic B next_max_abs=0.024610117 next_l2=0.0058988117 ffn_l2=0.0082029782 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.0081875771 norm_l2=7.7164383e-08
+swap dynamic min_output_change_rms=0.84246774 delta_l2=0.0082042599
+pair_speedup=0.26109x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=13.4816 compile_load_ms=991.4610 run_ms=9.2190 eval_ms=6.3171 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.7326 compile_load_ms=0.0000 run_ms=9.0372 eval_ms=6.4436 release_ms=3.1692
+total dynamic ms=1040.1015
+errors dynamic A next_max_abs=0.025708795 next_l2=0.0058974335 ffn_l2=0.0081884576 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.0081375607 norm_l2=7.5474184e-08
+errors dynamic B next_max_abs=0.025036365 next_l2=0.0058779269 ffn_l2=0.008167165 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.0081285995 norm_l2=7.5474184e-08
+swap dynamic min_output_change_rms=0.84844613 delta_l2=0.0081357888
+time static A compiles=1 prep_ms=0.3922 compile_load_ms=77.7530 run_ms=7.5333 eval_ms=5.8455 release_ms=3.1790
+time static B compiles=1 prep_ms=0.3577 compile_load_ms=70.5318 run_ms=7.0512 eval_ms=5.2455 release_ms=3.2369
+total static ms=170.0434
+errors static A next_max_abs=0.025343418 next_l2=0.0059116599 ffn_l2=0.0082082107 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0081682856 norm_l2=0.00047691747
+errors static B next_max_abs=0.025318414 next_l2=0.005896698 ffn_l2=0.0081932468 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.008160265 norm_l2=0.00047691747
+swap static min_output_change_rms=0.84829983 delta_l2=0.0081616174
+pair_speedup=0.16349x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3459 compile_load_ms=74.2050 run_ms=7.0544 eval_ms=5.3102 release_ms=2.8727
+time static B compiles=1 prep_ms=0.5062 compile_load_ms=72.6001 run_ms=6.6467 eval_ms=4.9172 release_ms=3.1349
+total static ms=167.3746
+errors static A next_max_abs=0.024508595 next_l2=0.0059113352 ffn_l2=0.0082490213 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0082113484 norm_l2=0.00047396778
+errors static B next_max_abs=0.024126023 next_l2=0.0059124315 ffn_l2=0.0082364697 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0082072913 norm_l2=0.00047396778
+swap static min_output_change_rms=0.84200512 delta_l2=0.0082230317
+time dynamic A compiles=1 prep_ms=14.6826 compile_load_ms=296.5742 run_ms=9.4224 eval_ms=6.4693 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.9281 compile_load_ms=0.0000 run_ms=9.4458 eval_ms=6.4487 release_ms=3.2622
+total dynamic ms=347.3170
+errors dynamic A next_max_abs=0.02445817 next_l2=0.0058946543 ffn_l2=0.0082270358 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.008179793 norm_l2=7.2619848e-08
+errors dynamic B next_max_abs=0.024166241 next_l2=0.0058979841 ffn_l2=0.0082163434 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.0081760406 norm_l2=7.2619848e-08
+swap dynamic min_output_change_rms=0.84207476 delta_l2=0.0081993799
+pair_speedup=0.48191x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=14.1973 compile_load_ms=261.9262 run_ms=9.0204 eval_ms=6.2354 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.8883 compile_load_ms=0.0000 run_ms=9.3120 eval_ms=6.5735 release_ms=3.2710
+total dynamic ms=311.6160
+errors dynamic A next_max_abs=0.02511853 next_l2=0.0058692088 ffn_l2=0.00814798 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.0081242986 norm_l2=7.2002836e-08
+errors dynamic B next_max_abs=0.02616787 next_l2=0.0058806618 ffn_l2=0.0081813818 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.0081364945 norm_l2=7.2002836e-08
+swap dynamic min_output_change_rms=0.84617396 delta_l2=0.0081572389
+time static A compiles=1 prep_ms=0.7512 compile_load_ms=59.4592 run_ms=6.8823 eval_ms=5.1375 release_ms=2.9568
+time static B compiles=1 prep_ms=0.3602 compile_load_ms=55.1093 run_ms=7.1885 eval_ms=5.4634 release_ms=3.1006
+total static ms=135.8155
+errors static A next_max_abs=0.025459588 next_l2=0.0058843925 ffn_l2=0.0081779004 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0081581889 norm_l2=0.0004758609
+errors static B next_max_abs=0.025941372 next_l2=0.0058999062 ffn_l2=0.0082085231 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0081706147 norm_l2=0.0004758609
+swap static min_output_change_rms=0.84611392 delta_l2=0.0081808091
+pair_speedup=0.43584x
+summary static_ms=1028.4425 dynamic_ms=2628.5400 speedup=0.39126x static_run_ms=92.6542 dynamic_run_ms=112.4897
+accuracy_and_compile_counts=FAIL compiles=18 program_ms=4627.826

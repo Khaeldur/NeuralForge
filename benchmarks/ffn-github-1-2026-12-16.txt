@@ -1,0 +1,353 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+resume step=0 nll=0.6619872132 correct=797 eval_ms=199.122584
+comparison_dynamic_setup_ms=162.750834
+warm layer=11 pair=0 github_ms=3.177625 dyband16_ms=7.384209
+warm layer=11 pair=1 github_ms=2.592500 dyband16_ms=7.104209
+warm layer=11 pair=2 github_ms=2.545125 dyband16_ms=7.460709
+warm layer=11 pair=3 github_ms=2.691792 dyband16_ms=7.030458
+warm layer=11 pair=4 github_ms=2.726375 dyband16_ms=6.788375
+warm layer=11 pair=5 github_ms=2.591542 dyband16_ms=6.846208
+matched layer=11 mode=github tensor=dx l2=0.994433526 max_abs=0.000934610958
+matched layer=11 mode=github tensor=dh1 l2=0.970503598 max_abs=0.00275569619
+matched layer=11 mode=github tensor=dh3 l2=0.978469077 max_abs=0.00486647757
+matched layer=11 mode=github tensor=dw1 l2=0.971007406 max_abs=0.0273712203
+matched layer=11 mode=github tensor=dw2 l2=0.00882268515 max_abs=4.227928e-05
+matched layer=11 mode=github tensor=dw3 l2=0.975952248 max_abs=0.0302364496
+matched layer=11 mode=github tensor=residual_dx l2=0.771055587 max_abs=0.000640969505
+matched layer=11 mode=github tensor=next l2=0.00244819725 max_abs=0.0534565449
+matched layer=11 mode=dyband16 tensor=dx l2=0.000924113722 max_abs=1.28627289e-06
+matched layer=11 mode=dyband16 tensor=dh1 l2=0.00105762553 max_abs=3.85430758e-06
+matched layer=11 mode=dyband16 tensor=dh3 l2=0.000814556888 max_abs=2.80980021e-06
+matched layer=11 mode=dyband16 tensor=dw1 l2=0.00110629872 max_abs=3.25869769e-05
+matched layer=11 mode=dyband16 tensor=dw2 l2=0.00125554096 max_abs=1.03267375e-05
+matched layer=11 mode=dyband16 tensor=dw3 l2=0.000906935285 max_abs=2.95906793e-05
+matched layer=11 mode=dyband16 tensor=residual_dx l2=0.000722244892 max_abs=8.79037543e-07
+matched layer=11 mode=dyband16 tensor=next l2=0.000498260865 max_abs=0.0250701904
+warm layer=10 pair=0 github_ms=2.951209 dyband16_ms=5.463084
+warm layer=10 pair=1 github_ms=2.919500 dyband16_ms=4.710583
+warm layer=10 pair=2 github_ms=2.871958 dyband16_ms=4.936041
+warm layer=10 pair=3 github_ms=2.531334 dyband16_ms=4.702791
+warm layer=10 pair=4 github_ms=2.576583 dyband16_ms=4.882916
+warm layer=10 pair=5 github_ms=2.623750 dyband16_ms=4.690500
+matched layer=10 mode=github tensor=dx l2=0.99830107 max_abs=0.000715120696
+matched layer=10 mode=github tensor=dh1 l2=0.974300223 max_abs=0.00351644959
+matched layer=10 mode=github tensor=dh3 l2=0.970744726 max_abs=0.00286887004
+matched layer=10 mode=github tensor=dw1 l2=0.976131055 max_abs=0.0235009217
+matched layer=10 mode=github tensor=dw2 l2=0.0084211857 max_abs=3.82195576e-05
+matched layer=10 mode=github tensor=dw3 l2=0.974003277 max_abs=0.0151860321
+matched layer=10 mode=github tensor=residual_dx l2=0.570635446 max_abs=0.000485131481
+matched layer=10 mode=github tensor=next l2=0.00299084065 max_abs=0.0715942383
+matched layer=10 mode=dyband16 tensor=dx l2=0.000950802608 max_abs=6.56902557e-07
+matched layer=10 mode=dyband16 tensor=dh1 l2=0.000861079456 max_abs=4.54392284e-06
+matched layer=10 mode=dyband16 tensor=dh3 l2=0.000961224891 max_abs=1.45763624e-06
+matched layer=10 mode=dyband16 tensor=dw1 l2=0.000881229984 max_abs=2.64942646e-05
+matched layer=10 mode=dyband16 tensor=dw2 l2=0.00114741284 max_abs=9.00309533e-06
+matched layer=10 mode=dyband16 tensor=dw3 l2=0.000996468561 max_abs=1.28233805e-05
+matched layer=10 mode=dyband16 tensor=residual_dx l2=0.000547359738 max_abs=4.67814971e-07
+matched layer=10 mode=dyband16 tensor=next l2=0.000544055279 max_abs=0.0835876465
+warm layer=9 pair=0 github_ms=2.813959 dyband16_ms=4.731333
+warm layer=9 pair=1 github_ms=2.475292 dyband16_ms=4.819583
+warm layer=9 pair=2 github_ms=3.016375 dyband16_ms=4.839708
+warm layer=9 pair=3 github_ms=3.004959 dyband16_ms=4.998542
+warm layer=9 pair=4 github_ms=3.015709 dyband16_ms=5.291750
+warm layer=9 pair=5 github_ms=2.866708 dyband16_ms=4.737000
+matched layer=9 mode=github tensor=dx l2=0.998938751 max_abs=0.000676942989
+matched layer=9 mode=github tensor=dh1 l2=0.960546546 max_abs=0.00166907418
+matched layer=9 mode=github tensor=dh3 l2=0.964522201 max_abs=0.00153773045
+matched layer=9 mode=github tensor=dw1 l2=0.963625188 max_abs=0.00771261356
+matched layer=9 mode=github tensor=dw2 l2=0.00992701588 max_abs=3.76568642e-05
+matched layer=9 mode=github tensor=dw3 l2=0.967444133 max_abs=0.0117605489
+matched layer=9 mode=github tensor=residual_dx l2=0.514223266 max_abs=0.000485668141
+matched layer=9 mode=github tensor=next l2=0.0033050584 max_abs=0.0308840275
+matched layer=9 mode=dyband16 tensor=dx l2=0.0010278036 max_abs=6.44577085e-07
+matched layer=9 mode=dyband16 tensor=dh1 l2=0.000846702328 max_abs=1.30420085e-06
+matched layer=9 mode=dyband16 tensor=dh3 l2=0.00106294415 max_abs=1.68581028e-06
+matched layer=9 mode=dyband16 tensor=dw1 l2=0.000846950045 max_abs=8.35396349e-06
+matched layer=9 mode=dyband16 tensor=dw2 l2=0.00125633987 max_abs=8.63615423e-06
+matched layer=9 mode=dyband16 tensor=dw3 l2=0.00105596615 max_abs=8.54767859e-06
+matched layer=9 mode=dyband16 tensor=residual_dx l2=0.000530084991 max_abs=4.68993676e-07
+matched layer=9 mode=dyband16 tensor=next l2=0.000536465645 max_abs=0.103393555
+warm layer=8 pair=0 github_ms=2.656583 dyband16_ms=5.464583
+warm layer=8 pair=1 github_ms=2.525375 dyband16_ms=4.770000
+warm layer=8 pair=2 github_ms=2.614917 dyband16_ms=4.766125
+warm layer=8 pair=3 github_ms=2.780291 dyband16_ms=4.927583
+warm layer=8 pair=4 github_ms=2.532292 dyband16_ms=4.565750
+warm layer=8 pair=5 github_ms=2.801417 dyband16_ms=4.774375
+matched layer=8 mode=github tensor=dx l2=0.994538618 max_abs=0.000649723341
+matched layer=8 mode=github tensor=dh1 l2=0.937159368 max_abs=0.00198213872
+matched layer=8 mode=github tensor=dh3 l2=0.935917108 max_abs=0.00221486762
+matched layer=8 mode=github tensor=dw1 l2=0.941253508 max_abs=0.0100398907
+matched layer=8 mode=github tensor=dw2 l2=0.0108076969 max_abs=4.03439917e-05
+matched layer=8 mode=github tensor=dw3 l2=0.941463427 max_abs=0.012112654
+matched layer=8 mode=github tensor=residual_dx l2=0.521900773 max_abs=0.000552822719
+matched layer=8 mode=github tensor=next l2=0.00354980002 max_abs=0.0262899399
+matched layer=8 mode=dyband16 tensor=dx l2=0.00102699233 max_abs=8.20225978e-07
+matched layer=8 mode=dyband16 tensor=dh1 l2=0.00084909047 max_abs=2.79815868e-06
+matched layer=8 mode=dyband16 tensor=dh3 l2=0.00104919992 max_abs=1.2210221e-06
+matched layer=8 mode=dyband16 tensor=dw1 l2=0.000818924676 max_abs=1.274026e-05
+matched layer=8 mode=dyband16 tensor=dw2 l2=0.00126937262 max_abs=1.68287661e-05
+matched layer=8 mode=dyband16 tensor=dw3 l2=0.00104928762 max_abs=8.25338066e-06
+matched layer=8 mode=dyband16 tensor=residual_dx l2=0.000538472279 max_abs=6.76533091e-07
+matched layer=8 mode=dyband16 tensor=next l2=0.000558615612 max_abs=0.120574951
+warm layer=7 pair=0 github_ms=2.679583 dyband16_ms=5.109042
+warm layer=7 pair=1 github_ms=2.704542 dyband16_ms=5.040667
+warm layer=7 pair=2 github_ms=2.687083 dyband16_ms=5.106000
+warm layer=7 pair=3 github_ms=2.676542 dyband16_ms=4.432166
+warm layer=7 pair=4 github_ms=2.901792 dyband16_ms=5.081792
+warm layer=7 pair=5 github_ms=2.697500 dyband16_ms=4.589459
+matched layer=7 mode=github tensor=dx l2=0.996494208 max_abs=0.000708664476
+matched layer=7 mode=github tensor=dh1 l2=0.906768759 max_abs=0.00181391113
+matched layer=7 mode=github tensor=dh3 l2=0.914268079 max_abs=0.00187266804
+matched layer=7 mode=github tensor=dw1 l2=0.914016356 max_abs=0.00989788631
+matched layer=7 mode=github tensor=dw2 l2=0.0119870147 max_abs=7.51152984e-05
+matched layer=7 mode=github tensor=dw3 l2=0.91805168 max_abs=0.0118551118
+matched layer=7 mode=github tensor=residual_dx l2=0.515392715 max_abs=0.00067621292
+matched layer=7 mode=github tensor=next l2=0.00388841478 max_abs=0.0277442932
+matched layer=7 mode=dyband16 tensor=dx l2=0.00108463139 max_abs=7.57048838e-07
+matched layer=7 mode=dyband16 tensor=dh1 l2=0.000862466244 max_abs=2.35636253e-06
+matched layer=7 mode=dyband16 tensor=dh3 l2=0.00112955272 max_abs=1.30431727e-06
+matched layer=7 mode=dyband16 tensor=dw1 l2=0.000826438349 max_abs=1.32990535e-05
+matched layer=7 mode=dyband16 tensor=dw2 l2=0.00134714834 max_abs=1.51104759e-05
+matched layer=7 mode=dyband16 tensor=dw3 l2=0.00112302951 max_abs=1.13062561e-05
+matched layer=7 mode=dyband16 tensor=residual_dx l2=0.000563796021 max_abs=8.33009835e-07
+matched layer=7 mode=dyband16 tensor=next l2=0.000524442104 max_abs=0.0609588623
+warm layer=6 pair=0 github_ms=2.744334 dyband16_ms=5.321709
+warm layer=6 pair=1 github_ms=2.812708 dyband16_ms=4.825542
+warm layer=6 pair=2 github_ms=2.850875 dyband16_ms=5.216250
+warm layer=6 pair=3 github_ms=2.933041 dyband16_ms=4.858625
+warm layer=6 pair=4 github_ms=2.601666 dyband16_ms=4.673333
+warm layer=6 pair=5 github_ms=2.737041 dyband16_ms=4.682833
+matched layer=6 mode=github tensor=dx l2=0.990412537 max_abs=0.000638652884
+matched layer=6 mode=github tensor=dh1 l2=0.883498471 max_abs=0.000996833085
+matched layer=6 mode=github tensor=dh3 l2=0.887056102 max_abs=0.00260290992
+matched layer=6 mode=github tensor=dw1 l2=0.896413073 max_abs=0.0100274577
+matched layer=6 mode=github tensor=dw2 l2=0.0142453376 max_abs=8.77164712e-05
+matched layer=6 mode=github tensor=dw3 l2=0.896481299 max_abs=0.0269169854
+matched layer=6 mode=github tensor=residual_dx l2=0.512616081 max_abs=0.000771963969
+matched layer=6 mode=github tensor=next l2=0.00428431672 max_abs=0.0466246605
+matched layer=6 mode=dyband16 tensor=dx l2=0.00116742876 max_abs=1.12596899e-06
+matched layer=6 mode=dyband16 tensor=dh1 l2=0.000918520769 max_abs=3.10555333e-06
+matched layer=6 mode=dyband16 tensor=dh3 l2=0.00125891008 max_abs=4.62424941e-06
+matched layer=6 mode=dyband16 tensor=dw1 l2=0.000862311235 max_abs=2.5503803e-05
+matched layer=6 mode=dyband16 tensor=dw2 l2=0.00157270362 max_abs=2.65492126e-05
+matched layer=6 mode=dyband16 tensor=dw3 l2=0.00124758524 max_abs=2.18059868e-05
+matched layer=6 mode=dyband16 tensor=residual_dx l2=0.000610184518 max_abs=1.21863559e-06
+matched layer=6 mode=dyband16 tensor=next l2=0.000519636497 max_abs=0.0207977295
+warm layer=5 pair=0 github_ms=2.837208 dyband16_ms=5.302000
+warm layer=5 pair=1 github_ms=2.819291 dyband16_ms=4.716542
+warm layer=5 pair=2 github_ms=2.643042 dyband16_ms=5.201250
+warm layer=5 pair=3 github_ms=2.572334 dyband16_ms=4.792958
+warm layer=5 pair=4 github_ms=2.613375 dyband16_ms=5.211791
+warm layer=5 pair=5 github_ms=2.462500 dyband16_ms=4.715417
+matched layer=5 mode=github tensor=dx l2=0.990256348 max_abs=0.000611049763
+matched layer=5 mode=github tensor=dh1 l2=0.878914038 max_abs=0.00126525224
+matched layer=5 mode=github tensor=dh3 l2=0.889492215 max_abs=0.00163238263
+matched layer=5 mode=github tensor=dw1 l2=0.889437636 max_abs=0.00896036881
+matched layer=5 mode=github tensor=dw2 l2=0.0151484137 max_abs=6.49492722e-05
+matched layer=5 mode=github tensor=dw3 l2=0.899974731 max_abs=0.0188580805
+matched layer=5 mode=github tensor=residual_dx l2=0.510026483 max_abs=0.00077951993
+matched layer=5 mode=github tensor=next l2=0.00450354327 max_abs=0.0648517609
+matched layer=5 mode=dyband16 tensor=dx l2=0.00125130094 max_abs=8.50704964e-07
+matched layer=5 mode=dyband16 tensor=dh1 l2=0.00091011364 max_abs=2.41934322e-06
+matched layer=5 mode=dyband16 tensor=dh3 l2=0.00135472392 max_abs=1.29977707e-06
+matched layer=5 mode=dyband16 tensor=dw1 l2=0.000842874768 max_abs=1.11926347e-05
+matched layer=5 mode=dyband16 tensor=dw2 l2=0.0015845263 max_abs=1.98460184e-05
+matched layer=5 mode=dyband16 tensor=dw3 l2=0.00135373846 max_abs=2.17370689e-05
+matched layer=5 mode=dyband16 tensor=residual_dx l2=0.000646762827 max_abs=1.08859967e-06
+matched layer=5 mode=dyband16 tensor=next l2=0.000530713911 max_abs=0.0221557617
+warm layer=4 pair=0 github_ms=2.762834 dyband16_ms=5.094583
+warm layer=4 pair=1 github_ms=2.634667 dyband16_ms=4.753625
+warm layer=4 pair=2 github_ms=2.448417 dyband16_ms=5.069708
+warm layer=4 pair=3 github_ms=2.641792 dyband16_ms=4.723083
+warm layer=4 pair=4 github_ms=2.582958 dyband16_ms=4.936875
+warm layer=4 pair=5 github_ms=2.728000 dyband16_ms=4.776042
+matched layer=4 mode=github tensor=dx l2=0.990920456 max_abs=0.000521753449
+matched layer=4 mode=github tensor=dh1 l2=0.857260609 max_abs=0.00125545147
+matched layer=4 mode=github tensor=dh3 l2=0.87372671 max_abs=0.00103355385
+matched layer=4 mode=github tensor=dw1 l2=0.878273877 max_abs=0.0148095307
+matched layer=4 mode=github tensor=dw2 l2=0.0162908565 max_abs=7.50166364e-05
+matched layer=4 mode=github tensor=dw3 l2=0.897706301 max_abs=0.021570885
+matched layer=4 mode=github tensor=residual_dx l2=0.517466001 max_abs=0.00072789703
+matched layer=4 mode=github tensor=next l2=0.00475793267 max_abs=0.052482605
+matched layer=4 mode=dyband16 tensor=dx l2=0.00130340772 max_abs=7.52101187e-07
+matched layer=4 mode=dyband16 tensor=dh1 l2=0.000893700166 max_abs=1.72649743e-06
+matched layer=4 mode=dyband16 tensor=dh3 l2=0.00145943882 max_abs=1.78511254e-06
+matched layer=4 mode=dyband16 tensor=dw1 l2=0.000816455013 max_abs=1.22888014e-05
+matched layer=4 mode=dyband16 tensor=dw2 l2=0.00155202099 max_abs=2.1494925e-05
+matched layer=4 mode=dyband16 tensor=dw3 l2=0.00149326555 max_abs=1.95382163e-05
+matched layer=4 mode=dyband16 tensor=residual_dx l2=0.000688387829 max_abs=1.04639889e-06
+matched layer=4 mode=dyband16 tensor=next l2=0.000541915609 max_abs=0.0291595459
+warm layer=3 pair=0 github_ms=2.610625 dyband16_ms=5.694958
+warm layer=3 pair=1 github_ms=2.654958 dyband16_ms=4.777209
+warm layer=3 pair=2 github_ms=2.497541 dyband16_ms=4.960750
+warm layer=3 pair=3 github_ms=2.751541 dyband16_ms=4.931750
+warm layer=3 pair=4 github_ms=2.632542 dyband16_ms=5.153000
+warm layer=3 pair=5 github_ms=2.600750 dyband16_ms=4.689583
+matched layer=3 mode=github tensor=dx l2=0.98850858 max_abs=0.000494124688
+matched layer=3 mode=github tensor=dh1 l2=0.854084912 max_abs=0.00148465065
+matched layer=3 mode=github tensor=dh3 l2=0.860243191 max_abs=0.00123674329
+matched layer=3 mode=github tensor=dw1 l2=0.874824666 max_abs=0.0174901015
+matched layer=3 mode=github tensor=dw2 l2=0.0179075452 max_abs=7.14932103e-05
+matched layer=3 mode=github tensor=dw3 l2=0.877982818 max_abs=0.0202284505
+matched layer=3 mode=github tensor=residual_dx l2=0.53926642 max_abs=0.000772712956
+matched layer=3 mode=github tensor=next l2=0.00530484347 max_abs=0.110939026
+matched layer=3 mode=dyband16 tensor=dx l2=0.00130786522 max_abs=7.3882984e-07
+matched layer=3 mode=dyband16 tensor=dh1 l2=0.000882331082 max_abs=1.55373709e-06
+matched layer=3 mode=dyband16 tensor=dh3 l2=0.00147740953 max_abs=1.36275776e-06
+matched layer=3 mode=dyband16 tensor=dw1 l2=0.000826863819 max_abs=1.33649446e-05
+matched layer=3 mode=dyband16 tensor=dw2 l2=0.001478138 max_abs=1.67409889e-05
+matched layer=3 mode=dyband16 tensor=dw3 l2=0.00148668084 max_abs=1.76429749e-05
+matched layer=3 mode=dyband16 tensor=residual_dx l2=0.000720877985 max_abs=1.12211637e-06
+matched layer=3 mode=dyband16 tensor=next l2=0.000594201088 max_abs=0.0270385742
+warm layer=2 pair=0 github_ms=2.575334 dyband16_ms=5.397167
+warm layer=2 pair=1 github_ms=2.992708 dyband16_ms=5.003708
+warm layer=2 pair=2 github_ms=2.994708 dyband16_ms=4.840084
+warm layer=2 pair=3 github_ms=2.573042 dyband16_ms=5.136833
+warm layer=2 pair=4 github_ms=3.066375 dyband16_ms=4.593458
+warm layer=2 pair=5 github_ms=2.657708 dyband16_ms=5.338167
+matched layer=2 mode=github tensor=dx l2=0.991141314 max_abs=0.000530993508
+matched layer=2 mode=github tensor=dh1 l2=0.839930005 max_abs=0.00169471256
+matched layer=2 mode=github tensor=dh3 l2=0.844109666 max_abs=0.000910377013
+matched layer=2 mode=github tensor=dw1 l2=0.853875962 max_abs=0.0130065248
+matched layer=2 mode=github tensor=dw2 l2=0.0176673642 max_abs=8.39493587e-05
+matched layer=2 mode=github tensor=dw3 l2=0.866138226 max_abs=0.017482819
+matched layer=2 mode=github tensor=residual_dx l2=0.604705714 max_abs=0.00118516339
+matched layer=2 mode=github tensor=next l2=0.00630443185 max_abs=0.101142883
+matched layer=2 mode=dyband16 tensor=dx l2=0.00126184769 max_abs=7.72255589e-07
+matched layer=2 mode=dyband16 tensor=dh1 l2=0.000896792306 max_abs=2.34297477e-06
+matched layer=2 mode=dyband16 tensor=dh3 l2=0.0014243675 max_abs=1.83386146e-06
+matched layer=2 mode=dyband16 tensor=dw1 l2=0.000848183018 max_abs=9.12742689e-06
+matched layer=2 mode=dyband16 tensor=dw2 l2=0.00125159841 max_abs=1.94981694e-05
+matched layer=2 mode=dyband16 tensor=dw3 l2=0.00141944927 max_abs=1.40839256e-05
+matched layer=2 mode=dyband16 tensor=residual_dx l2=0.000777957074 max_abs=1.54222653e-06
+matched layer=2 mode=dyband16 tensor=next l2=0.00067388768 max_abs=0.00891876221
+warm layer=1 pair=0 github_ms=2.673625 dyband16_ms=5.326459
+warm layer=1 pair=1 github_ms=2.887375 dyband16_ms=4.784000
+warm layer=1 pair=2 github_ms=2.640375 dyband16_ms=4.922917
+warm layer=1 pair=3 github_ms=2.801375 dyband16_ms=4.769375
+warm layer=1 pair=4 github_ms=2.645166 dyband16_ms=4.641334
+warm layer=1 pair=5 github_ms=2.420292 dyband16_ms=4.733708
+matched layer=1 mode=github tensor=dx l2=0.99470418 max_abs=0.000477213733
+matched layer=1 mode=github tensor=dh1 l2=0.858752733 max_abs=0.00145257992
+matched layer=1 mode=github tensor=dh3 l2=0.857674392 max_abs=0.00165691576
+matched layer=1 mode=github tensor=dw1 l2=0.876986198 max_abs=0.00724089774
+matched layer=1 mode=github tensor=dw2 l2=0.0164028408 max_abs=8.33427766e-05
+matched layer=1 mode=github tensor=dw3 l2=0.867440688 max_abs=0.0168449722
+matched layer=1 mode=github tensor=residual_dx l2=0.751139827 max_abs=0.00119141204
+matched layer=1 mode=github tensor=next l2=0.00775971468 max_abs=0.0456390381
+matched layer=1 mode=dyband16 tensor=dx l2=0.00137193842 max_abs=6.66681444e-07
+matched layer=1 mode=dyband16 tensor=dh1 l2=0.000914761401 max_abs=1.4307152e-06
+matched layer=1 mode=dyband16 tensor=dh3 l2=0.00140291115 max_abs=1.29055115e-06
+matched layer=1 mode=dyband16 tensor=dw1 l2=0.000877359043 max_abs=7.7575678e-06
+matched layer=1 mode=dyband16 tensor=dw2 l2=0.00117123115 max_abs=1.38678588e-05
+matched layer=1 mode=dyband16 tensor=dw3 l2=0.00136302651 max_abs=1.15344301e-05
+matched layer=1 mode=dyband16 tensor=residual_dx l2=0.00103971732 max_abs=1.92441075e-06
+matched layer=1 mode=dyband16 tensor=next l2=0.000994009959 max_abs=0.00574207306
+warm layer=0 pair=0 github_ms=2.829250 dyband16_ms=4.929250
+warm layer=0 pair=1 github_ms=2.620958 dyband16_ms=4.654084
+warm layer=0 pair=2 github_ms=2.558292 dyband16_ms=5.564084
+warm layer=0 pair=3 github_ms=2.768250 dyband16_ms=5.506916
+warm layer=0 pair=4 github_ms=2.987791 dyband16_ms=4.948500
+warm layer=0 pair=5 github_ms=2.389042 dyband16_ms=4.751584
+matched layer=0 mode=github tensor=dx l2=0.997313663 max_abs=0.0007615629
+matched layer=0 mode=github tensor=dh1 l2=0.874310436 max_abs=0.000925643486
+matched layer=0 mode=github tensor=dh3 l2=0.875756817 max_abs=0.00103618694
+matched layer=0 mode=github tensor=dw1 l2=0.884091039 max_abs=0.00286221766
+matched layer=0 mode=github tensor=dw2 l2=0.015182932 max_abs=3.43256106e-05
+matched layer=0 mode=github tensor=dw3 l2=0.882128948 max_abs=0.00653275591
+matched layer=0 mode=github tensor=residual_dx l2=0.935514489 max_abs=0.0142043759
+matched layer=0 mode=github tensor=next l2=0.0103571026 max_abs=0.0216959715
+matched layer=0 mode=dyband16 tensor=dx l2=0.00102669282 max_abs=6.01576176e-07
+matched layer=0 mode=dyband16 tensor=dh1 l2=0.000926769862 max_abs=1.72032742e-06
+matched layer=0 mode=dyband16 tensor=dh3 l2=0.00103470907 max_abs=1.2521632e-06
+matched layer=0 mode=dyband16 tensor=dw1 l2=0.00091498249 max_abs=5.44311479e-06
+matched layer=0 mode=dyband16 tensor=dw2 l2=0.00114862171 max_abs=2.41962261e-05
+matched layer=0 mode=dyband16 tensor=dw3 l2=0.00102175889 max_abs=4.94049164e-06
+matched layer=0 mode=dyband16 tensor=residual_dx l2=0.000902131247 max_abs=9.897165e-06
+matched layer=0 mode=dyband16 tensor=next l2=0.00184149239 max_abs=0.00398671627
+batch first=1 compiles=72 completed=3
+state step=3 sha256=9e020323f9985b17f8c7d7cf450309c923b217fb56cde79812031daa0b50192f
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+resume step=3 nll=0.6626408925 correct=797 eval_ms=194.935417
+batch first=4 compiles=72 completed=3
+state step=6 sha256=19974efa5b680721791c4fd38ef9bed18eee68985f8ab4f263c4106a5147f9a3
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+resume step=6 nll=0.6627289238 correct=797 eval_ms=206.397124
+batch first=7 compiles=72 completed=3
+state step=9 sha256=b8ab39e6d1e1b4a9c7e27a80221eb60591dcbb7df96b931f72dbf79fabe691f5
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+resume step=9 nll=0.6629179959 correct=797 eval_ms=197.088668
+choice id=0 mode=github correct=1 logp_yes=-3.205326460 logp_no=-8.394992497
+choice id=1 mode=github correct=1 logp_yes=-6.318558544 logp_no=-9.249875178
+choice id=2 mode=github correct=1 logp_yes=-1.427268542 logp_no=-4.818743266
+choice id=3 mode=github correct=1 logp_yes=-1.093324993 logp_no=-8.272007321
+choice id=4 mode=github correct=1 logp_yes=-1.038487873 logp_no=-4.986819706
+choice id=5 mode=github correct=1 logp_yes=-2.909753605 logp_no=-14.657281681
+choice id=6 mode=github correct=0 logp_yes=-37.598444226 logp_no=-25.659920268
+choice id=7 mode=github correct=0 logp_yes=-28.978372397 logp_no=-24.424912084
+generation id=0 mode=github tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=github tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=github tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=github tokens=365-2354-29889-2296-750-263-4802-29892-4964-22549-340-393-1183-18012-1407-1568
+batch first=10 compiles=72 completed=3
+program_ms=35756.779292 completed=12

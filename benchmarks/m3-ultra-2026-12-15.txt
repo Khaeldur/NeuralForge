@@ -1,0 +1,230 @@
+Metal device: Apple M3 Ultra
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=138.6573 median_ms=1.3714 p95_ms=1.6404 reset_ms=31.4985
+MPS total_ms=132.8264 median_ms=1.2080 p95_ms=1.9413 reset_ms=29.9177
+CPU/(MPS) total=1.04390x median=1.13532x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+Overall including setup, warmup and validation: 368.344 ms (PASS)
+ANE layout: separate (3 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 657.191 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=146.5333 median_ms=1.4431 p95_ms=1.7383 reset_ms=34.9965
+MPS total_ms=158.5826 median_ms=1.6446 p95_ms=1.9008 reset_ms=30.6337
+CPU/(MPS) total=0.92402x median=0.87749x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=384.3469 median_ms=3.9383 p95_ms=4.0330 reset_ms=30.8717
+CPU/(ANE+CPU) total=0.38125x median=0.36643x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.2642 sync_eval_ms=295.3825 read_accumulate_ms=43.7808
+Overall including setup, warmup and validation: 1480.060 ms (PASS)
+ANE layout: stacked W1/W3 (2 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 455.866 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=147.8578 median_ms=1.4442 p95_ms=1.8145 reset_ms=34.5486
+MPS total_ms=158.3755 median_ms=1.6496 p95_ms=2.1270 reset_ms=30.6776
+CPU/(MPS) total=0.93359x median=0.87547x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=352.8615 median_ms=3.6130 p95_ms=3.7419 reset_ms=31.2756
+CPU/(ANE+CPU) total=0.41902x median=0.39972x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=13.9312 sync_eval_ms=265.6631 read_accumulate_ms=41.9659
+Overall including setup, warmup and validation: 1246.233 ms (PASS)
+Metal device: Apple M3 Ultra
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=137.8504 median_ms=1.3591 p95_ms=1.5844 reset_ms=31.7533
+MPS total_ms=131.8391 median_ms=1.2181 p95_ms=2.1071 reset_ms=30.0867
+CPU/(MPS) total=1.04560x median=1.11579x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+Overall including setup, warmup and validation: 363.977 ms (PASS)
+ANE layout: stacked W1/W3 (2 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 625.294 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=145.4517 median_ms=1.4424 p95_ms=1.7370 reset_ms=34.5715
+MPS total_ms=157.9959 median_ms=1.6402 p95_ms=1.8631 reset_ms=30.2948
+CPU/(MPS) total=0.92060x median=0.87942x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=352.4908 median_ms=3.6321 p95_ms=3.7599 reset_ms=30.6517
+CPU/(ANE+CPU) total=0.41264x median=0.39714x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.1136 sync_eval_ms=265.5938 read_accumulate_ms=42.1051
+Overall including setup, warmup and validation: 1410.928 ms (PASS)
+ANE layout: separate (3 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 663.361 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=144.3814 median_ms=1.4224 p95_ms=1.6989 reset_ms=34.1722
+MPS total_ms=159.1264 median_ms=1.6548 p95_ms=1.9251 reset_ms=30.6642
+CPU/(MPS) total=0.90734x median=0.85957x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=388.1973 median_ms=3.9609 p95_ms=4.0540 reset_ms=30.6517
+CPU/(ANE+CPU) total=0.37193x median=0.35911x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.2560 sync_eval_ms=300.9215 read_accumulate_ms=42.3218
+Overall including setup, warmup and validation: 1490.851 ms (PASS)
+Metal device: Apple M3 Ultra
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=139.6931 median_ms=1.3794 p95_ms=1.6212 reset_ms=31.2810
+MPS total_ms=133.5926 median_ms=1.2153 p95_ms=1.8638 reset_ms=30.4499
+CPU/(MPS) total=1.04567x median=1.13501x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+Overall including setup, warmup and validation: 368.860 ms (PASS)
+ANE layout: separate (3 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 499.272 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=147.5225 median_ms=1.4670 p95_ms=1.6500 reset_ms=34.2943
+MPS total_ms=162.4946 median_ms=1.6393 p95_ms=2.1360 reset_ms=29.7983
+CPU/(MPS) total=0.90786x median=0.89492x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=388.2133 median_ms=3.9372 p95_ms=4.0370 reset_ms=30.7271
+CPU/(ANE+CPU) total=0.38000x median=0.37261x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.1856 sync_eval_ms=301.2492 read_accumulate_ms=42.0142
+Overall including setup, warmup and validation: 1331.408 ms (PASS)
+ANE layout: stacked W1/W3 (2 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 755.792 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=153.7223 median_ms=1.5431 p95_ms=1.8133 reset_ms=34.5483
+MPS total_ms=157.4689 median_ms=1.6448 p95_ms=1.8799 reset_ms=30.8989
+CPU/(MPS) total=0.97621x median=0.93820x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=331.7057 median_ms=3.5434 p95_ms=3.7034 reset_ms=31.4203
+CPU/(ANE+CPU) total=0.46343x median=0.43550x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=13.7520 sync_eval_ms=245.0711 read_accumulate_ms=41.4280
+Overall including setup, warmup and validation: 1533.234 ms (PASS)
+Metal device: Apple M3 Ultra
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=139.2778 median_ms=1.3806 p95_ms=1.6324 reset_ms=31.6225
+MPS total_ms=121.5012 median_ms=1.1288 p95_ms=1.7386 reset_ms=29.4262
+CPU/(MPS) total=1.14631x median=1.22312x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+Overall including setup, warmup and validation: 354.181 ms (PASS)
+ANE layout: stacked W1/W3 (2 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 917.780 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=153.0266 median_ms=1.4959 p95_ms=1.8582 reset_ms=35.7075
+MPS total_ms=159.5390 median_ms=1.6248 p95_ms=2.4275 reset_ms=31.5007
+CPU/(MPS) total=0.95918x median=0.92067x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=351.0903 median_ms=3.6337 p95_ms=3.7660 reset_ms=31.7248
+CPU/(ANE+CPU) total=0.43586x median=0.41167x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.1268 sync_eval_ms=263.4273 read_accumulate_ms=41.7795
+Overall including setup, warmup and validation: 1715.676 ms (PASS)
+ANE layout: separate (3 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 863.287 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=150.6684 median_ms=1.4796 p95_ms=1.7708 reset_ms=34.5596
+MPS total_ms=154.3555 median_ms=1.6290 p95_ms=1.8112 reset_ms=31.2467
+CPU/(MPS) total=0.97611x median=0.90827x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=364.0754 median_ms=3.9253 p95_ms=4.0560 reset_ms=31.4443
+CPU/(ANE+CPU) total=0.41384x median=0.37694x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=13.9410 sync_eval_ms=276.7770 read_accumulate_ms=41.8910
+Overall including setup, warmup and validation: 1669.187 ms (PASS)
+Metal device: Apple M3 Ultra
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=155.0830 median_ms=1.5276 p95_ms=1.8711 reset_ms=36.4307
+MPS total_ms=145.1878 median_ms=1.3310 p95_ms=1.8540 reset_ms=34.1870
+CPU/(MPS) total=1.06815x median=1.14775x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+Overall including setup, warmup and validation: 398.927 ms (PASS)
+ANE layout: separate (3 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 639.304 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=147.6373 median_ms=1.4567 p95_ms=1.7083 reset_ms=35.2789
+MPS total_ms=157.4901 median_ms=1.6240 p95_ms=2.3277 reset_ms=31.9037
+CPU/(MPS) total=0.93744x median=0.89700x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=353.5206 median_ms=3.6046 p95_ms=4.0166 reset_ms=31.7038
+CPU/(ANE+CPU) total=0.41762x median=0.40412x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.2974 sync_eval_ms=264.9836 read_accumulate_ms=42.5077
+Overall including setup, warmup and validation: 1442.633 ms (PASS)
+ANE layout: stacked W1/W3 (2 calls)
+Metal device: Apple M3 Ultra
+ANE setup incl. 2 dynamic kernels: 502.497 ms. FP16 products, CPU FP32 accumulation.
+D=768 H=2048 S=256 FP32 seed=42 beta=1 warmup=10 samples=100
+End-to-end ms includes staging 5 inputs + 3 initial gradients, all products and completion.
+CPU total_ms=147.8001 median_ms=1.4660 p95_ms=1.6929 reset_ms=34.9660
+MPS total_ms=152.6237 median_ms=1.5999 p95_ms=1.9700 reset_ms=30.7503
+CPU/(MPS) total=0.96840x median=0.91632x
+dW2 n=1572864 max_abs=1.2397766e-05 max_rel=7.4404848 at_ref=-1.4829688e-07 rel_L2=1.9957761e-07 outside_fp32=0 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=1.5258789e-05 max_rel=0.066905183 at_ref=-7.6654132e-06 rel_L2=1.9941047e-07 outside_fp32=0 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=1.4305115e-05 max_rel=0.27261025 at_ref=-4.355797e-06 rel_L2=1.9924205e-07 outside_fp32=0 cpu_fp64_spot_max=2.9207059e-06
+ANE+CPU total_ms=275.8979 median_ms=2.7760 p95_ms=3.4916 reset_ms=31.6730
+CPU/(ANE+CPU) total=0.53571x median=0.52810x
+dW2 n=1572864 max_abs=0.011875153 max_rel=4068.1175 at_ref=-1.4829688e-07 rel_L2=0.00033170459 outside_fp32=1508844 cpu_fp64_spot_max=3.5511661e-06
+dW1 n=1572864 max_abs=0.01158905 max_rel=155.75013 at_ref=1.4169733e-05 rel_L2=0.00033189347 outside_fp32=1508911 cpu_fp64_spot_max=3.4346244e-06
+dW3 n=1572864 max_abs=0.011009216 max_rel=214.5899 at_ref=1.3480791e-05 rel_L2=0.00033098498 outside_fp32=1508837 cpu_fp64_spot_max=2.9207059e-06
+ANE totals: stage_ms=14.2477 sync_eval_ms=187.3859 read_accumulate_ms=42.5585
+Overall including setup, warmup and validation: 1208.021 ms (PASS)

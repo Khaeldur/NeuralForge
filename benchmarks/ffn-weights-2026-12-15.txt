@@ -1,0 +1,704 @@
+tanh=1 reuse_across_pairs=1 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.9985 compile_load_ms=121.5739 run_ms=11.4610 eval_ms=9.6476 release_ms=3.5547
+time static B compiles=1 prep_ms=0.5443 compile_load_ms=66.7208 run_ms=11.1852 eval_ms=9.4692 release_ms=3.3438
+total static ms=219.3920
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.3053 compile_load_ms=44.4609 run_ms=9.6332 eval_ms=6.8985 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3708 compile_load_ms=0.0000 run_ms=9.0940 eval_ms=6.5147 release_ms=0.0000
+total dynamic ms=66.8658
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=3.28108x
+pair=2 seed=43
+time dynamic A compiles=0 prep_ms=1.6422 compile_load_ms=0.0000 run_ms=9.1734 eval_ms=6.5565 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4208 compile_load_ms=0.0000 run_ms=8.6482 eval_ms=6.0072 release_ms=0.0000
+total dynamic ms=20.8851
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.4714 compile_load_ms=68.4862 run_ms=7.6966 eval_ms=5.8701 release_ms=3.2114
+time static B compiles=1 prep_ms=0.4352 compile_load_ms=61.8578 run_ms=7.6014 eval_ms=5.7869 release_ms=3.1461
+total static ms=152.9147
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=7.32170x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.4292 compile_load_ms=65.6154 run_ms=7.4451 eval_ms=5.7843 release_ms=3.1413
+time static B compiles=1 prep_ms=0.5676 compile_load_ms=66.7987 run_ms=7.8376 eval_ms=6.1251 release_ms=3.1270
+total static ms=154.9714
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=0 prep_ms=1.4008 compile_load_ms=0.0000 run_ms=9.1558 eval_ms=6.4307 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.2747 compile_load_ms=0.0000 run_ms=8.5441 eval_ms=5.8952 release_ms=0.0000
+total dynamic ms=20.3758
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=7.60566x
+pair=4 seed=45
+time dynamic A compiles=0 prep_ms=1.5885 compile_load_ms=0.0000 run_ms=9.1410 eval_ms=6.4423 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4443 compile_load_ms=0.0000 run_ms=8.6067 eval_ms=5.9964 release_ms=0.0000
+total dynamic ms=20.7811
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4659 compile_load_ms=82.4307 run_ms=7.9125 eval_ms=6.1970 release_ms=3.0034
+time static B compiles=1 prep_ms=0.4343 compile_load_ms=75.0858 run_ms=7.4230 eval_ms=5.7482 release_ms=3.0553
+total static ms=179.8194
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=8.65303x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.4337 compile_load_ms=80.0611 run_ms=8.0230 eval_ms=6.2970 release_ms=3.1247
+time static B compiles=1 prep_ms=0.5134 compile_load_ms=75.0245 run_ms=7.5455 eval_ms=5.7588 release_ms=3.3384
+total static ms=178.0739
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=0 prep_ms=1.4330 compile_load_ms=0.0000 run_ms=9.1399 eval_ms=6.5095 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4033 compile_load_ms=0.0000 run_ms=8.6599 eval_ms=5.9799 release_ms=0.0000
+total dynamic ms=20.6365
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=8.62907x
+pair=6 seed=47
+time dynamic A compiles=0 prep_ms=1.5906 compile_load_ms=0.0000 run_ms=9.1469 eval_ms=6.5143 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3660 compile_load_ms=0.0000 run_ms=8.7059 eval_ms=6.0454 release_ms=3.3315
+total dynamic ms=24.1413
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4226 compile_load_ms=74.6104 run_ms=7.4990 eval_ms=5.7637 release_ms=3.3157
+time static B compiles=1 prep_ms=0.3842 compile_load_ms=77.5088 run_ms=7.8479 eval_ms=6.0955 release_ms=3.4836
+total static ms=175.0805
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=7.25233x
+summary static_ms=1060.2519 dynamic_ms=173.6856 speedup=6.10443x static_run_ms=99.4776 dynamic_run_ms=107.6489
+accuracy_and_compile_counts=PASS compiles=13 program_ms=2429.620
+tanh=0 reuse_across_pairs=0 vdsp=0
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.8224 compile_load_ms=266.2950 run_ms=8.1701 eval_ms=6.4020 release_ms=3.4012
+time static B compiles=1 prep_ms=0.4925 compile_load_ms=665.9824 run_ms=12.1007 eval_ms=5.6717 release_ms=3.3174
+total static ms=960.5960
+errors static A next_max_abs=0.024427056 next_l2=0.0059017341 ffn_l2=0.0081885661 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0081624254 norm_l2=0.00047360713 local_gate_l2=0.0081173135
+errors static B next_max_abs=0.025362253 next_l2=0.0059213907 ffn_l2=0.0082121275 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0081989454 norm_l2=0.00047360713 local_gate_l2=0.008152273
+swap static min_output_change_rms=0.84515613 delta_l2=0.0081860679
+time dynamic A compiles=1 prep_ms=14.4240 compile_load_ms=65.5853 run_ms=9.2297 eval_ms=6.3995 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.9895 compile_load_ms=0.0000 run_ms=9.0944 eval_ms=6.3953 release_ms=3.3628
+total dynamic ms=115.6865
+errors dynamic A next_max_abs=0.024924874 next_l2=0.0058865853 ffn_l2=0.0081621188 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.0081353839 norm_l2=6.8965326e-08 local_gate_l2=0.0081168178
+errors dynamic B next_max_abs=0.025437772 next_l2=0.0059030075 ffn_l2=0.0081866326 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.0081692942 norm_l2=6.8965326e-08 local_gate_l2=0.0081526003
+swap dynamic min_output_change_rms=0.84529136 delta_l2=0.0081627624
+pair_speedup=8.30344x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=13.8060 compile_load_ms=88.5460 run_ms=8.9845 eval_ms=6.1889 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=14.1129 compile_load_ms=0.0000 run_ms=8.8367 eval_ms=6.1936 release_ms=3.3335
+total dynamic ms=137.6208
+errors dynamic A next_max_abs=0.025639772 next_l2=0.0058933799 ffn_l2=0.0082296359 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.0081832914 norm_l2=7.3715786e-08 local_gate_l2=0.0081663471
+errors dynamic B next_max_abs=0.026260138 next_l2=0.0059093358 ffn_l2=0.0082533364 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.008204196 norm_l2=7.3715786e-08 local_gate_l2=0.0081876618
+swap dynamic min_output_change_rms=0.83885747 delta_l2=0.0082223466
+time static A compiles=1 prep_ms=0.3685 compile_load_ms=473.7783 run_ms=6.9741 eval_ms=5.2112 release_ms=3.2962
+time static B compiles=1 prep_ms=0.3467 compile_load_ms=333.5174 run_ms=7.1826 eval_ms=5.3864 release_ms=3.3401
+total static ms=828.8132
+errors static A next_max_abs=0.026522875 next_l2=0.0059077611 ffn_l2=0.008249718 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0082166538 norm_l2=0.00047286797 local_gate_l2=0.0081671371
+errors static B next_max_abs=0.026630521 next_l2=0.0059264251 ffn_l2=0.0082772044 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.008237534 norm_l2=0.00047286797 local_gate_l2=0.0081880641
+swap static min_output_change_rms=0.83871493 delta_l2=0.0082454407
+pair_speedup=6.02244x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.3688 compile_load_ms=297.8198 run_ms=7.0629 eval_ms=5.2239 release_ms=3.1029
+time static B compiles=1 prep_ms=0.4626 compile_load_ms=554.7310 run_ms=7.4876 eval_ms=5.5804 release_ms=3.5703
+total static ms=874.6157
+errors static A next_max_abs=0.025204003 next_l2=0.005912595 ffn_l2=0.0082544737 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0082051536 norm_l2=0.0004736719 local_gate_l2=0.0081532817
+errors static B next_max_abs=0.024352148 next_l2=0.0059151874 ffn_l2=0.0082257504 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.008218842 norm_l2=0.0004736719 local_gate_l2=0.0081700532
+swap static min_output_change_rms=0.84238687 delta_l2=0.008237026
+time dynamic A compiles=1 prep_ms=14.9138 compile_load_ms=278.8732 run_ms=8.7891 eval_ms=6.0066 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=14.0214 compile_load_ms=0.0000 run_ms=8.9207 eval_ms=6.2231 release_ms=3.0556
+total dynamic ms=328.5747
+errors dynamic A next_max_abs=0.025998414 next_l2=0.0058897505 ffn_l2=0.0082225807 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.008168055 norm_l2=7.7164383e-08 local_gate_l2=0.0081517861
+errors dynamic B next_max_abs=0.024610117 next_l2=0.0058988117 ffn_l2=0.0082029782 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.0081875771 norm_l2=7.7164383e-08 local_gate_l2=0.0081700725
+swap dynamic min_output_change_rms=0.84246774 delta_l2=0.0082042599
+pair_speedup=2.66185x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=14.3708 compile_load_ms=190.2558 run_ms=9.0530 eval_ms=6.2317 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=14.0317 compile_load_ms=0.0000 run_ms=8.7554 eval_ms=6.1767 release_ms=3.2710
+total dynamic ms=239.7388
+errors dynamic A next_max_abs=0.025708795 next_l2=0.0058974335 ffn_l2=0.0081884576 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.0081375607 norm_l2=7.5474184e-08 local_gate_l2=0.0081200001
+errors dynamic B next_max_abs=0.025036365 next_l2=0.0058779269 ffn_l2=0.008167165 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.0081285995 norm_l2=7.5474184e-08 local_gate_l2=0.0081110146
+swap dynamic min_output_change_rms=0.84844613 delta_l2=0.0081357888
+time static A compiles=1 prep_ms=0.4168 compile_load_ms=345.3105 run_ms=7.5150 eval_ms=5.7080 release_ms=3.3936
+time static B compiles=1 prep_ms=0.3640 compile_load_ms=291.4032 run_ms=7.2704 eval_ms=5.5059 release_ms=3.4011
+total static ms=659.0828
+errors static A next_max_abs=0.025343418 next_l2=0.0059116599 ffn_l2=0.0082082107 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0081682856 norm_l2=0.00047691747 local_gate_l2=0.0081192087
+errors static B next_max_abs=0.025318414 next_l2=0.005896698 ffn_l2=0.0081932468 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.008160265 norm_l2=0.00047691747 local_gate_l2=0.008111225
+swap static min_output_change_rms=0.84829983 delta_l2=0.0081616174
+pair_speedup=2.74917x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3628 compile_load_ms=151.4856 run_ms=7.1470 eval_ms=5.3198 release_ms=3.2354
+time static B compiles=1 prep_ms=0.4569 compile_load_ms=296.5776 run_ms=7.3776 eval_ms=5.6289 release_ms=3.1771
+total static ms=469.8282
+errors static A next_max_abs=0.024508595 next_l2=0.0059113352 ffn_l2=0.0082490213 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0082113484 norm_l2=0.00047396778 local_gate_l2=0.0081621745
+errors static B next_max_abs=0.024126023 next_l2=0.0059124315 ffn_l2=0.0082364697 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0082072913 norm_l2=0.00047396778 local_gate_l2=0.008158141
+swap static min_output_change_rms=0.84200512 delta_l2=0.0082230317
+time dynamic A compiles=1 prep_ms=14.4705 compile_load_ms=192.7837 run_ms=9.0401 eval_ms=6.2159 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.6350 compile_load_ms=0.0000 run_ms=9.2025 eval_ms=6.5282 release_ms=3.2678
+total dynamic ms=242.4002
+errors dynamic A next_max_abs=0.02445817 next_l2=0.0058946543 ffn_l2=0.0082270358 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.008179793 norm_l2=7.2619848e-08 local_gate_l2=0.0081618156
+errors dynamic B next_max_abs=0.024166241 next_l2=0.0058979841 ffn_l2=0.0082163434 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.0081760406 norm_l2=7.2619848e-08 local_gate_l2=0.0081582461
+swap dynamic min_output_change_rms=0.84207476 delta_l2=0.0081993799
+pair_speedup=1.93823x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=14.1916 compile_load_ms=315.6334 run_ms=9.7695 eval_ms=6.8619 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.7861 compile_load_ms=0.0000 run_ms=8.6762 eval_ms=6.0820 release_ms=3.3090
+total dynamic ms=365.3700
+errors dynamic A next_max_abs=0.02511853 next_l2=0.0058692088 ffn_l2=0.00814798 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.0081242986 norm_l2=7.2002836e-08 local_gate_l2=0.0081064685
+errors dynamic B next_max_abs=0.02616787 next_l2=0.0058806618 ffn_l2=0.0081813818 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.0081364945 norm_l2=7.2002836e-08 local_gate_l2=0.0081196992
+swap dynamic min_output_change_rms=0.84617396 delta_l2=0.0081572389
+time static A compiles=1 prep_ms=0.4189 compile_load_ms=554.7905 run_ms=7.4926 eval_ms=5.6204 release_ms=3.3846
+time static B compiles=1 prep_ms=0.3849 compile_load_ms=303.5252 run_ms=7.2241 eval_ms=5.3890 release_ms=3.4382
+total static ms=880.6676
+errors static A next_max_abs=0.025459588 next_l2=0.0058843925 ffn_l2=0.0081779004 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0081581889 norm_l2=0.0004758609 local_gate_l2=0.0081071367
+errors static B next_max_abs=0.025941372 next_l2=0.0058999062 ffn_l2=0.0082085231 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0081706147 norm_l2=0.0004758609 local_gate_l2=0.0081196833
+swap static min_output_change_rms=0.84611392 delta_l2=0.0081808091
+pair_speedup=2.41034x
+summary static_ms=4673.6035 dynamic_ms=1429.3911 speedup=3.26965x static_run_ms=93.0047 dynamic_run_ms=108.3517
+accuracy_and_compile_counts=FAIL compiles=18 program_ms=7314.129
+tanh=1 reuse_across_pairs=0 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.8637 compile_load_ms=317.2870 run_ms=10.8712 eval_ms=6.1303 release_ms=3.6205
+time static B compiles=1 prep_ms=0.5675 compile_load_ms=323.9014 run_ms=12.2897 eval_ms=5.9926 release_ms=3.3028
+total static ms=672.7163
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.2916 compile_load_ms=384.7431 run_ms=9.3492 eval_ms=6.5507 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4309 compile_load_ms=0.0000 run_ms=8.6700 eval_ms=5.9864 release_ms=3.1580
+total dynamic ms=409.6440
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=1.64220x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=2.3166 compile_load_ms=174.7996 run_ms=9.7856 eval_ms=6.7800 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4117 compile_load_ms=0.0000 run_ms=8.4962 eval_ms=5.8765 release_ms=3.3701
+total dynamic ms=200.1814
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.4165 compile_load_ms=307.6159 run_ms=7.8581 eval_ms=6.0560 release_ms=3.2164
+time static B compiles=1 prep_ms=0.4022 compile_load_ms=222.1323 run_ms=7.8056 eval_ms=6.0477 release_ms=3.3405
+total static ms=552.7967
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=2.76148x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.3980 compile_load_ms=369.0734 run_ms=8.1935 eval_ms=6.3797 release_ms=3.6628
+time static B compiles=1 prep_ms=0.5706 compile_load_ms=390.4869 run_ms=7.8455 eval_ms=5.9746 release_ms=3.6632
+total static ms=783.9066
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=1 prep_ms=2.1278 compile_load_ms=291.6080 run_ms=9.3918 eval_ms=6.5489 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4203 compile_load_ms=0.0000 run_ms=8.8694 eval_ms=6.0854 release_ms=3.2228
+total dynamic ms=316.6417
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=2.47569x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=1.9152 compile_load_ms=234.3526 run_ms=9.1166 eval_ms=6.3129 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3902 compile_load_ms=0.0000 run_ms=8.7057 eval_ms=5.9963 release_ms=3.1279
+total dynamic ms=258.6102
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4744 compile_load_ms=249.1989 run_ms=7.7089 eval_ms=5.8552 release_ms=3.2736
+time static B compiles=1 prep_ms=0.4018 compile_load_ms=491.3453 run_ms=7.6889 eval_ms=5.9085 release_ms=3.2523
+total static ms=763.3532
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=2.95175x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3802 compile_load_ms=439.2860 run_ms=7.7616 eval_ms=5.9522 release_ms=3.3282
+time static B compiles=1 prep_ms=0.5368 compile_load_ms=202.2646 run_ms=8.0912 eval_ms=6.3354 release_ms=3.3554
+total static ms=665.0134
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=1 prep_ms=2.2005 compile_load_ms=388.9192 run_ms=9.2791 eval_ms=6.4355 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3084 compile_load_ms=0.0000 run_ms=8.6069 eval_ms=5.9499 release_ms=3.1203
+total dynamic ms=413.4365
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=1.60850x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=2.0677 compile_load_ms=203.6396 run_ms=9.1013 eval_ms=6.3168 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3589 compile_load_ms=0.0000 run_ms=9.4512 eval_ms=6.7065 release_ms=3.1155
+total dynamic ms=228.7362
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4392 compile_load_ms=237.6708 run_ms=7.6120 eval_ms=5.8436 release_ms=3.2823
+time static B compiles=1 prep_ms=0.3975 compile_load_ms=292.2335 run_ms=7.9429 eval_ms=6.2175 release_ms=3.3775
+total static ms=552.9647
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=2.41748x
+summary static_ms=3990.7508 dynamic_ms=1827.2500 speedup=2.18402x static_run_ms=101.6691 dynamic_run_ms=108.8232
+accuracy_and_compile_counts=PASS compiles=18 program_ms=7024.284
+tanh=1 reuse_across_pairs=1 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=1.0997 compile_load_ms=309.0730 run_ms=8.0331 eval_ms=6.1446 release_ms=3.4593
+time static B compiles=1 prep_ms=0.5862 compile_load_ms=399.1146 run_ms=7.6974 eval_ms=5.8606 release_ms=3.3964
+total static ms=732.4685
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.2901 compile_load_ms=194.2407 run_ms=8.9970 eval_ms=6.2556 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3765 compile_load_ms=0.0000 run_ms=8.5935 eval_ms=5.8972 release_ms=0.0000
+total dynamic ms=215.4994
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=3.39894x
+pair=2 seed=43
+time dynamic A compiles=0 prep_ms=1.8560 compile_load_ms=0.0000 run_ms=9.1958 eval_ms=6.5228 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3164 compile_load_ms=0.0000 run_ms=8.4731 eval_ms=5.7235 release_ms=0.0000
+total dynamic ms=20.8418
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.6192 compile_load_ms=470.8374 run_ms=7.7231 eval_ms=5.9170 release_ms=3.3343
+time static B compiles=1 prep_ms=0.3843 compile_load_ms=344.4934 run_ms=7.9540 eval_ms=6.2310 release_ms=3.1840
+total static ms=838.5390
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=40.23346x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.4098 compile_load_ms=194.4173 run_ms=7.7170 eval_ms=5.9951 release_ms=3.3475
+time static B compiles=1 prep_ms=0.4686 compile_load_ms=229.7503 run_ms=7.7312 eval_ms=5.8395 release_ms=3.2955
+total static ms=447.1490
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=0 prep_ms=1.7347 compile_load_ms=0.0000 run_ms=9.8198 eval_ms=7.0457 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3458 compile_load_ms=0.0000 run_ms=8.7725 eval_ms=6.0814 release_ms=0.0000
+total dynamic ms=21.6732
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=20.63138x
+pair=4 seed=45
+time dynamic A compiles=0 prep_ms=1.6281 compile_load_ms=0.0000 run_ms=9.6295 eval_ms=6.8819 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3855 compile_load_ms=0.0000 run_ms=8.7382 eval_ms=6.0209 release_ms=0.0000
+total dynamic ms=21.3817
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4695 compile_load_ms=198.8425 run_ms=7.6632 eval_ms=5.9342 release_ms=3.3224
+time static B compiles=1 prep_ms=0.4165 compile_load_ms=308.2862 run_ms=7.6507 eval_ms=5.8827 release_ms=3.3637
+total static ms=530.0236
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=24.78860x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.4365 compile_load_ms=451.4801 run_ms=7.6877 eval_ms=5.8455 release_ms=3.3361
+time static B compiles=1 prep_ms=0.4420 compile_load_ms=258.6297 run_ms=8.0536 eval_ms=6.1912 release_ms=3.2893
+total static ms=733.3632
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=0 prep_ms=1.3474 compile_load_ms=0.0000 run_ms=9.4095 eval_ms=6.6189 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3417 compile_load_ms=0.0000 run_ms=8.5399 eval_ms=5.8503 release_ms=0.0000
+total dynamic ms=20.6389
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=35.53310x
+pair=6 seed=47
+time dynamic A compiles=0 prep_ms=1.6467 compile_load_ms=0.0000 run_ms=9.5735 eval_ms=6.8015 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3681 compile_load_ms=0.0000 run_ms=8.6090 eval_ms=5.8869 release_ms=3.2922
+total dynamic ms=24.4900
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4563 compile_load_ms=252.7917 run_ms=7.6310 eval_ms=5.8850 release_ms=3.3681
+time static B compiles=1 prep_ms=0.4144 compile_load_ms=275.1359 run_ms=8.0508 eval_ms=6.2116 release_ms=3.3546
+total static ms=551.2111
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=22.50756x
+summary static_ms=3832.7544 dynamic_ms=324.5251 speedup=11.81035x static_run_ms=93.5926 dynamic_run_ms=108.3514
+accuracy_and_compile_counts=PASS compiles=13 program_ms=5361.295
+tanh=1 reuse_across_pairs=0 vdsp=0
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=1.0243 compile_load_ms=437.6280 run_ms=9.5954 eval_ms=6.5879 release_ms=3.4349
+time static B compiles=1 prep_ms=0.6473 compile_load_ms=271.8168 run_ms=10.0450 eval_ms=6.0569 release_ms=3.4396
+total static ms=737.6503
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=15.0234 compile_load_ms=285.0856 run_ms=9.1505 eval_ms=6.2711 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=12.9839 compile_load_ms=0.0000 run_ms=8.9384 eval_ms=6.3352 release_ms=3.1544
+total dynamic ms=334.3385
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=2.20630x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=14.0298 compile_load_ms=189.7569 run_ms=9.4551 eval_ms=6.6582 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.7764 compile_load_ms=0.0000 run_ms=9.5260 eval_ms=6.7745 release_ms=3.3432
+total dynamic ms=239.8897
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.4988 compile_load_ms=479.6977 run_ms=7.8259 eval_ms=5.9283 release_ms=3.3341
+time static B compiles=1 prep_ms=0.3909 compile_load_ms=189.9301 run_ms=8.1316 eval_ms=6.2773 release_ms=3.3741
+total static ms=693.1910
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=2.88962x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.3771 compile_load_ms=342.6327 run_ms=8.1296 eval_ms=6.3016 release_ms=4.1043
+time static B compiles=1 prep_ms=0.5258 compile_load_ms=341.0398 run_ms=7.9487 eval_ms=5.9770 release_ms=3.4193
+total static ms=708.1857
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=1 prep_ms=14.3698 compile_load_ms=193.4299 run_ms=9.7340 eval_ms=6.9079 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.8452 compile_load_ms=0.0000 run_ms=9.3510 eval_ms=6.7732 release_ms=3.3018
+total dynamic ms=244.0332
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=2.90201x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=14.4032 compile_load_ms=385.6174 run_ms=9.6760 eval_ms=6.8564 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.7496 compile_load_ms=0.0000 run_ms=9.3642 eval_ms=6.7561 release_ms=3.1354
+total dynamic ms=435.9479
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4627 compile_load_ms=203.5705 run_ms=8.1261 eval_ms=6.2818 release_ms=3.4788
+time static B compiles=1 prep_ms=0.4016 compile_load_ms=512.1805 run_ms=7.7082 eval_ms=5.9564 release_ms=3.3113
+total static ms=739.2483
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=1.69573x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.4474 compile_load_ms=323.7181 run_ms=8.0729 eval_ms=6.2654 release_ms=3.4262
+time static B compiles=1 prep_ms=0.5062 compile_load_ms=177.6669 run_ms=7.7265 eval_ms=5.8663 release_ms=3.3661
+total static ms=524.9378
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=1 prep_ms=14.7750 compile_load_ms=297.1392 run_ms=9.5274 eval_ms=6.5999 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.7447 compile_load_ms=0.0000 run_ms=9.6957 eval_ms=6.9063 release_ms=3.3272
+total dynamic ms=348.2111
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=1.50753x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=14.3012 compile_load_ms=290.4008 run_ms=9.2240 eval_ms=6.4009 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=13.6141 compile_load_ms=0.0000 run_ms=9.2710 eval_ms=6.6005 release_ms=3.2851
+total dynamic ms=340.0982
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4531 compile_load_ms=297.9413 run_ms=8.0805 eval_ms=6.3135 release_ms=3.3589
+time static B compiles=1 prep_ms=0.3938 compile_load_ms=497.0254 run_ms=7.4988 eval_ms=5.7737 release_ms=3.5340
+total static ms=818.2939
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=2.40605x
+summary static_ms=4221.5070 dynamic_ms=1942.5185 speedup=2.17321x static_run_ms=98.8890 dynamic_run_ms=112.9134
+accuracy_and_compile_counts=PASS compiles=18 program_ms=7363.180
+tanh=1 reuse_across_pairs=0 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.9663 compile_load_ms=260.3979 run_ms=8.0699 eval_ms=6.1098 release_ms=3.4241
+time static B compiles=1 prep_ms=0.5667 compile_load_ms=412.3235 run_ms=9.9917 eval_ms=5.9644 release_ms=3.3720
+total static ms=699.1240
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.7849 compile_load_ms=229.5635 run_ms=9.9262 eval_ms=6.9399 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.8620 compile_load_ms=0.0000 run_ms=8.7736 eval_ms=6.1941 release_ms=3.2564
+total dynamic ms=256.1677
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=2.72917x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=2.0340 compile_load_ms=288.9843 run_ms=9.6990 eval_ms=6.8580 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.2969 compile_load_ms=0.0000 run_ms=8.5214 eval_ms=5.8939 release_ms=3.2749
+total dynamic ms=313.8120
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.4410 compile_load_ms=246.8939 run_ms=9.7375 eval_ms=5.9602 release_ms=3.5109
+time static B compiles=1 prep_ms=0.5193 compile_load_ms=405.1431 run_ms=10.3765 eval_ms=5.9848 release_ms=3.4832
+total static ms=680.1147
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=2.16727x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.4447 compile_load_ms=340.7101 run_ms=7.5978 eval_ms=5.8733 release_ms=3.4638
+time static B compiles=1 prep_ms=0.4878 compile_load_ms=454.7037 run_ms=7.7181 eval_ms=5.9647 release_ms=3.4493
+total static ms=818.5855
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=1 prep_ms=2.1599 compile_load_ms=331.9625 run_ms=9.4920 eval_ms=6.6682 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3814 compile_load_ms=0.0000 run_ms=8.6104 eval_ms=6.0730 release_ms=3.2875
+total dynamic ms=356.8951
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=2.29363x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=2.0495 compile_load_ms=188.6911 run_ms=9.4408 eval_ms=6.6277 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3948 compile_load_ms=0.0000 run_ms=8.5682 eval_ms=5.9413 release_ms=3.2730
+total dynamic ms=213.4192
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4107 compile_load_ms=304.6365 run_ms=7.7762 eval_ms=6.0043 release_ms=4.4164
+time static B compiles=1 prep_ms=0.3935 compile_load_ms=455.2537 run_ms=7.9273 eval_ms=6.1814 release_ms=3.3902
+total static ms=784.2145
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=3.67453x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3776 compile_load_ms=418.5347 run_ms=7.7339 eval_ms=5.8919 release_ms=3.4684
+time static B compiles=1 prep_ms=0.5078 compile_load_ms=155.5515 run_ms=8.0086 eval_ms=6.2165 release_ms=3.1633
+total static ms=597.3571
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=1 prep_ms=2.0875 compile_load_ms=399.6476 run_ms=9.4561 eval_ms=6.6423 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3269 compile_load_ms=0.0000 run_ms=8.6587 eval_ms=5.9736 release_ms=3.2743
+total dynamic ms=424.4532
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=1.40736x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=2.1240 compile_load_ms=248.7056 run_ms=9.5674 eval_ms=6.7539 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3718 compile_load_ms=0.0000 run_ms=8.6211 eval_ms=5.9016 release_ms=3.1136
+total dynamic ms=273.5051
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4542 compile_load_ms=404.0472 run_ms=7.8103 eval_ms=6.0913 release_ms=3.3380
+time static B compiles=1 prep_ms=0.3928 compile_load_ms=344.5561 run_ms=7.8021 eval_ms=5.9807 release_ms=3.3641
+total static ms=771.7735
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=2.82179x
+summary static_ms=4351.1693 dynamic_ms=1838.2523 speedup=2.36701x static_run_ms=100.5500 dynamic_run_ms=109.3349
+accuracy_and_compile_counts=PASS compiles=18 program_ms=7392.826
+tanh=1 reuse_across_pairs=1 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.8532 compile_load_ms=349.6475 run_ms=8.0686 eval_ms=6.2948 release_ms=3.4473
+time static B compiles=1 prep_ms=0.5012 compile_load_ms=282.2775 run_ms=7.7818 eval_ms=5.8708 release_ms=3.3402
+total static ms=655.9305
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.3025 compile_load_ms=404.0053 run_ms=9.4439 eval_ms=6.6388 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3436 compile_load_ms=0.0000 run_ms=8.5915 eval_ms=5.9286 release_ms=0.0000
+total dynamic ms=425.6893
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=1.54087x
+pair=2 seed=43
+time dynamic A compiles=0 prep_ms=1.6645 compile_load_ms=0.0000 run_ms=9.2948 eval_ms=6.5669 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4070 compile_load_ms=0.0000 run_ms=8.2466 eval_ms=5.6787 release_ms=0.0000
+total dynamic ms=20.6135
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.4365 compile_load_ms=279.0294 run_ms=7.6217 eval_ms=5.8933 release_ms=3.3759
+time static B compiles=1 prep_ms=0.4071 compile_load_ms=407.8336 run_ms=7.6658 eval_ms=5.8998 release_ms=3.4606
+total static ms=709.8397
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=34.43567x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.3975 compile_load_ms=312.6404 run_ms=7.8273 eval_ms=6.0105 release_ms=3.3534
+time static B compiles=1 prep_ms=0.5026 compile_load_ms=392.4934 run_ms=8.1469 eval_ms=6.3732 release_ms=3.5910
+total static ms=728.9622
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=0 prep_ms=1.3631 compile_load_ms=0.0000 run_ms=9.2734 eval_ms=6.6215 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3853 compile_load_ms=0.0000 run_ms=8.6321 eval_ms=6.0396 release_ms=0.0000
+total dynamic ms=20.6542
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=35.29364x
+pair=4 seed=45
+time dynamic A compiles=0 prep_ms=1.6478 compile_load_ms=0.0000 run_ms=9.1924 eval_ms=6.5734 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3809 compile_load_ms=0.0000 run_ms=8.7012 eval_ms=6.0180 release_ms=0.0000
+total dynamic ms=20.9230
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4780 compile_load_ms=303.7800 run_ms=8.1089 eval_ms=6.2773 release_ms=3.2853
+time static B compiles=1 prep_ms=0.4113 compile_load_ms=524.7283 run_ms=8.1144 eval_ms=6.0498 release_ms=3.5012
+total static ms=852.4161
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=40.74063x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3769 compile_load_ms=296.6208 run_ms=7.6720 eval_ms=5.8815 release_ms=3.2867
+time static B compiles=1 prep_ms=0.5911 compile_load_ms=198.9739 run_ms=7.7607 eval_ms=5.8827 release_ms=3.2595
+total static ms=518.5534
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=0 prep_ms=1.7650 compile_load_ms=0.0000 run_ms=9.6105 eval_ms=6.6155 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3080 compile_load_ms=0.0000 run_ms=8.5747 eval_ms=5.9179 release_ms=0.0000
+total dynamic ms=21.2587
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=24.39256x
+pair=6 seed=47
+time dynamic A compiles=0 prep_ms=1.5777 compile_load_ms=0.0000 run_ms=9.2070 eval_ms=6.4896 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3918 compile_load_ms=0.0000 run_ms=8.5120 eval_ms=5.8900 release_ms=3.2655
+total dynamic ms=23.9543
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4143 compile_load_ms=254.3557 run_ms=7.9089 eval_ms=6.1126 release_ms=3.2934
+time static B compiles=1 prep_ms=0.3943 compile_load_ms=399.1338 run_ms=7.6127 eval_ms=5.8252 release_ms=3.4055
+total static ms=676.5310
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=28.24253x
+summary static_ms=4142.2330 dynamic_ms=533.0930 speedup=7.77019x static_run_ms=94.2896 dynamic_run_ms=107.2800
+accuracy_and_compile_counts=PASS compiles=13 program_ms=5875.194
+tanh=1 reuse_across_pairs=0 vdsp=1
+Stories110M D=768 H=2048 S=256 pairs=6 steps_per_set=10 limit=0.0050
+pair=1 seed=42
+time static A compiles=1 prep_ms=0.8826 compile_load_ms=185.4264 run_ms=7.9994 eval_ms=6.2323 release_ms=3.3956
+time static B compiles=1 prep_ms=0.5779 compile_load_ms=430.6001 run_ms=7.8799 eval_ms=5.9780 release_ms=3.2740
+total static ms=640.0451
+errors static A next_max_abs=0.005459547 next_l2=0.00092566401 ffn_l2=0.0012830998 h1_l2=0.0005631243 h3_l2=0.00056289053 gate_l2=0.0011989572 norm_l2=0.00047360713 local_gate_l2=0.00076261003
+errors static B next_max_abs=0.0051596165 next_l2=0.00092115721 ffn_l2=0.0012773969 h1_l2=0.00056378891 h3_l2=0.00056303518 gate_l2=0.0011945573 norm_l2=0.00047360713 local_gate_l2=0.00076274115
+swap static min_output_change_rms=0.84497066 delta_l2=0.0012813675
+time dynamic A compiles=1 prep_ms=2.4498 compile_load_ms=354.0982 run_ms=9.1992 eval_ms=6.3246 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4104 compile_load_ms=0.0000 run_ms=8.6007 eval_ms=5.9074 release_ms=3.3062
+total dynamic ms=379.0664
+errors dynamic A next_max_abs=0.0036158562 next_l2=0.00078023694 ffn_l2=0.0010837091 h1_l2=0.0003643626 h3_l2=0.00036439991 gate_l2=0.00092952119 norm_l2=6.8965326e-08 local_gate_l2=0.00076173271
+errors dynamic B next_max_abs=0.0033791065 next_l2=0.0007805777 ffn_l2=0.0010842896 h1_l2=0.00036442176 h3_l2=0.00036392695 gate_l2=0.00093239296 norm_l2=6.8965326e-08 local_gate_l2=0.00076262112
+swap dynamic min_output_change_rms=0.84510667 delta_l2=0.001064408
+pair_speedup=1.68848x
+pair=2 seed=43
+time dynamic A compiles=1 prep_ms=2.5554 compile_load_ms=356.8197 run_ms=9.7418 eval_ms=6.9409 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4425 compile_load_ms=0.0000 run_ms=8.6594 eval_ms=6.0101 release_ms=3.1552
+total dynamic ms=382.3759
+errors dynamic A next_max_abs=0.0035319328 next_l2=0.00077673866 ffn_l2=0.0010840386 h1_l2=0.00036500234 h3_l2=0.0003642166 gate_l2=0.00092813801 norm_l2=7.3715786e-08 local_gate_l2=0.00076264039
+errors dynamic B next_max_abs=0.0036215782 next_l2=0.00077840335 ffn_l2=0.0010853699 h1_l2=0.00036436377 h3_l2=0.00036438951 gate_l2=0.00093025456 norm_l2=7.3715786e-08 local_gate_l2=0.00076226102
+swap dynamic min_output_change_rms=0.83871384 delta_l2=0.0010631565
+time static A compiles=1 prep_ms=0.6912 compile_load_ms=325.1881 run_ms=7.6194 eval_ms=5.8481 release_ms=3.3260
+time static B compiles=1 prep_ms=0.4003 compile_load_ms=324.5935 run_ms=7.7009 eval_ms=5.8513 release_ms=3.3401
+total static ms=672.8703
+errors static A next_max_abs=0.0051236153 next_l2=0.00092558256 ffn_l2=0.0012910214 h1_l2=0.00056249904 h3_l2=0.00056270168 gate_l2=0.0012012487 norm_l2=0.00047286797 local_gate_l2=0.00076323833
+errors static B next_max_abs=0.005015254 next_l2=0.00092595844 ffn_l2=0.0012932497 h1_l2=0.00056230182 h3_l2=0.00056218653 gate_l2=0.0012029705 norm_l2=0.00047286797 local_gate_l2=0.00076129144
+swap static min_output_change_rms=0.83857292 delta_l2=0.0012914572
+pair_speedup=1.75971x
+pair=3 seed=44
+time static A compiles=1 prep_ms=0.4358 compile_load_ms=359.6044 run_ms=7.7297 eval_ms=5.9461 release_ms=3.3910
+time static B compiles=1 prep_ms=0.5685 compile_load_ms=218.8412 run_ms=7.6538 eval_ms=5.9450 release_ms=3.4229
+total static ms=601.6561
+errors static A next_max_abs=0.0051722527 next_l2=0.00092810861 ffn_l2=0.0012952405 h1_l2=0.00056338067 h3_l2=0.0005623015 gate_l2=0.0012065366 norm_l2=0.0004736719 local_gate_l2=0.0007608714
+errors static B next_max_abs=0.0055422783 next_l2=0.00093121407 ffn_l2=0.0012961376 h1_l2=0.0005627626 h3_l2=0.00056304808 gate_l2=0.0012120666 norm_l2=0.0004736719 local_gate_l2=0.00076178601
+swap static min_output_change_rms=0.84221979 delta_l2=0.0012929416
+time dynamic A compiles=1 prep_ms=2.1306 compile_load_ms=278.5901 run_ms=9.1367 eval_ms=6.3608 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4005 compile_load_ms=0.0000 run_ms=8.6298 eval_ms=5.9797 release_ms=3.1276
+total dynamic ms=303.0171
+errors dynamic A next_max_abs=0.0035165548 next_l2=0.00077976681 ffn_l2=0.0010868526 h1_l2=0.0003644184 h3_l2=0.00036406775 gate_l2=0.00093010398 norm_l2=7.7164383e-08 local_gate_l2=0.00076181728
+errors dynamic B next_max_abs=0.0035960674 next_l2=0.00077879562 ffn_l2=0.001083614 h1_l2=0.00036487697 h3_l2=0.00036410916 gate_l2=0.00093063385 norm_l2=7.7164383e-08 local_gate_l2=0.00076035387
+swap dynamic min_output_change_rms=0.84230246 delta_l2=0.0010628301
+pair_speedup=1.98555x
+pair=4 seed=45
+time dynamic A compiles=1 prep_ms=2.0129 compile_load_ms=168.5352 run_ms=9.1634 eval_ms=6.3862 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.4396 compile_load_ms=0.0000 run_ms=8.7815 eval_ms=6.1330 release_ms=3.1424
+total dynamic ms=193.0772
+errors dynamic A next_max_abs=0.0034554005 next_l2=0.00078203225 ffn_l2=0.0010858347 h1_l2=0.00036383228 h3_l2=0.0003643217 gate_l2=0.00093282321 norm_l2=7.5474184e-08 local_gate_l2=0.00076260054
+errors dynamic B next_max_abs=0.0035700798 next_l2=0.00078099429 ffn_l2=0.0010828692 h1_l2=0.0003637546 h3_l2=0.00036386597 gate_l2=0.00092808729 norm_l2=7.5474184e-08 local_gate_l2=0.00076006701
+swap dynamic min_output_change_rms=0.84828131 delta_l2=0.0010625623
+time static A compiles=1 prep_ms=0.4610 compile_load_ms=359.4421 run_ms=7.7260 eval_ms=5.9329 release_ms=3.2118
+time static B compiles=1 prep_ms=0.3965 compile_load_ms=354.6025 run_ms=7.8093 eval_ms=5.9485 release_ms=3.3445
+total static ms=737.0034
+errors static A next_max_abs=0.0055878162 next_l2=0.00092805872 ffn_l2=0.0012851973 h1_l2=0.00056388472 h3_l2=0.00056497678 gate_l2=0.0012000819 norm_l2=0.00047691747 local_gate_l2=0.00076346206
+errors static B next_max_abs=0.0059120655 next_l2=0.00092556238 ffn_l2=0.0012826368 h1_l2=0.00056443001 h3_l2=0.00056492054 gate_l2=0.0011977032 norm_l2=0.00047691747 local_gate_l2=0.00075969888
+swap static min_output_change_rms=0.84813773 delta_l2=0.0012834465
+pair_speedup=3.81714x
+pair=5 seed=46
+time static A compiles=1 prep_ms=0.3732 compile_load_ms=246.7272 run_ms=7.6336 eval_ms=5.7423 release_ms=3.3070
+time static B compiles=1 prep_ms=0.5492 compile_load_ms=86.8617 run_ms=7.7276 eval_ms=5.9100 release_ms=3.3260
+total static ms=356.5159
+errors static A next_max_abs=0.0055317879 next_l2=0.00092150594 ffn_l2=0.0012782264 h1_l2=0.00056296885 h3_l2=0.00056296884 gate_l2=0.0011924528 norm_l2=0.00047396778 local_gate_l2=0.00076212045
+errors static B next_max_abs=0.0051784515 next_l2=0.00092353325 ffn_l2=0.0012834903 h1_l2=0.00056478904 h3_l2=0.00056352589 gate_l2=0.0011951746 norm_l2=0.00047396778 local_gate_l2=0.00076241918
+swap static min_output_change_rms=0.84186002 delta_l2=0.0012815394
+time dynamic A compiles=1 prep_ms=2.1215 compile_load_ms=211.5000 run_ms=9.5445 eval_ms=6.6710 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3797 compile_load_ms=0.0000 run_ms=8.4886 eval_ms=5.9048 release_ms=3.2798
+total dynamic ms=236.3164
+errors dynamic A next_max_abs=0.0034518242 next_l2=0.00078129717 ffn_l2=0.0010849955 h1_l2=0.00036417402 h3_l2=0.00036442084 gate_l2=0.0009297978 norm_l2=7.2619848e-08 local_gate_l2=0.00076131115
+errors dynamic B next_max_abs=0.0034632683 next_l2=0.00078001606 ffn_l2=0.0010843262 h1_l2=0.00036432193 h3_l2=0.00036414919 gate_l2=0.00093077363 norm_l2=7.2619848e-08 local_gate_l2=0.00076248104
+swap dynamic min_output_change_rms=0.841929 delta_l2=0.00106242
+pair_speedup=1.50864x
+pair=6 seed=47
+time dynamic A compiles=1 prep_ms=2.1332 compile_load_ms=350.2569 run_ms=9.6017 eval_ms=6.6525 release_ms=0.0000
+time dynamic B compiles=0 prep_ms=1.3962 compile_load_ms=0.0000 run_ms=8.5353 eval_ms=5.8803 release_ms=4.1269
+total dynamic ms=376.0524
+errors dynamic A next_max_abs=0.0037744045 next_l2=0.00078058461 ffn_l2=0.0010848262 h1_l2=0.00036389889 h3_l2=0.00036447781 gate_l2=0.00092948203 norm_l2=7.2002836e-08 local_gate_l2=0.0007605321
+errors dynamic B next_max_abs=0.0034556389 next_l2=0.00078064608 ffn_l2=0.0010839293 h1_l2=0.00036471701 h3_l2=0.00036392364 gate_l2=0.00093169666 norm_l2=7.2002836e-08 local_gate_l2=0.0007606662
+swap dynamic min_output_change_rms=0.84599998 delta_l2=0.0010607943
+time static A compiles=1 prep_ms=0.4491 compile_load_ms=262.7673 run_ms=7.6912 eval_ms=5.9511 release_ms=3.3444
+time static B compiles=1 prep_ms=0.3991 compile_load_ms=274.1820 run_ms=7.9733 eval_ms=6.2244 release_ms=3.3448
+total static ms=560.1607
+errors static A next_max_abs=0.0056228638 next_l2=0.00092070389 ffn_l2=0.0012741751 h1_l2=0.00056401992 h3_l2=0.00056470715 gate_l2=0.0011830785 norm_l2=0.0004758609 local_gate_l2=0.00076114285
+errors static B next_max_abs=0.0060381889 next_l2=0.00092258696 ffn_l2=0.0012796943 h1_l2=0.00056473663 h3_l2=0.00056457415 gate_l2=0.0011879835 norm_l2=0.0004758609 local_gate_l2=0.00076088277
+swap static min_output_change_rms=0.84594072 delta_l2=0.0012739068
+pair_speedup=1.48958x
+summary static_ms=3568.2514 dynamic_ms=1869.9054 speedup=1.90825x static_run_ms=93.1440 dynamic_run_ms=108.0827
+accuracy_and_compile_counts=PASS compiles=18 program_ms=6641.358

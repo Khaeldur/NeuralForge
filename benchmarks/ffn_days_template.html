@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="lt"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NeuralForge · ANE matavimai</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f7;color:#152f41;font:15px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1110px,94%);margin:32px auto 70px}header{border-top:5px solid #0a8273;padding:22px 0 4px}small,.tag{font-size:12px;letter-spacing:1.6px;font-weight:650;text-transform:uppercase}
+h1,h2,p{margin:0 0 12px}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.04em;line-height:1.12;margin-top:12px}h2{font-size:23px;letter-spacing:-.02em}
+.note{color:#425d6c;max-width:90ch}.row,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+section{margin-top:22px;padding:24px;background:white;border:1px solid #dfe6ea;border-radius:12px}
+a{color:#056e66;text-underline-offset:3px}nav{justify-content:flex-start;font-size:14px;gap:18px}
+select{font:inherit;background:white;border:1px solid #aebdc6;border-radius:5px;padding:7px;color:inherit}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);margin:18px 0;gap:14px}
+.kpi{padding:15px;background:#f2f6f7;border-radius:7px}.kpi b{display:block;font-size:26px;letter-spacing:-.03em}.kpi span{color:#415a68;font-size:13px}
+.overflow{overflow:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{text-align:right;border-bottom:1px solid #e8edf0;padding:9px 12px}td:first-child,th:first-child{text-align:left}
+th{font-size:13px;font-weight:600;background:#eff4f6}.group td{font-weight:650;background:#e6eeef;color:#19485a;padding:9px 12px}.latest{color:#006e62;background:#edf8f4;font-weight:600}
+.bar{margin:13px 0;display:grid;grid-template-columns:150px 1fr 90px;align-items:center;gap:10px;font-size:14px}
+.rail{display:flex;border-radius:4px;overflow:hidden;background:#eff3f5;height:26px}.bar b{text-align:right}
+.key{display:inline-flex;align-items:center;margin:0 16px 3px 0;font-size:13px;gap:6px}.key i{width:11px;height:11px;border-radius:2px}
+details{margin-top:18px}summary{cursor:pointer;font-weight:650;margin-bottom:12px}footer{margin-top:24px;color:#425d6c}
+@media(max-width:720px){.kpis{grid-template-columns:1fr}.bar{grid-template-columns:92px 1fr 70px;gap:6px;font-size:12px}section{padding:14px}td,th{padding:7px;font-size:13px}}
+@media print{body{background:white}main{width:100%;margin:0}section{border:0;padding:8px}nav{display:none}tr,.bar{break-inside:avoid}.rail,.key{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+<main>
+<header><div class="row"><small>NeuralForge / Apple M3 Ultra</small><small>2026-12-16</small></div>
+<h1>FFN mokymas per „Apple Neural Engine“</h1>
+<p class="note">„Stories110M“ · 12 sluoksnių · 56 623 104 atnaujinami parametrai · 1 024 kontroliniai žetonai. Visų trijų variantų dėmesio sluoksniai ir klasifikatorius vienodi.</p>
+<nav><a href="#palyginimas">Trukmė</a><a href="#profilis">Žingsniai</a><a href="#parametrai">Visi parametrai</a><a href="ffn-parameters-2026-12-16.csv">CSV ↓</a></nav></header>
+<section id="palyginimas">
+<div class="row"><label>Kaupimas <select id="cadence"><option value="1">10 langų · 1 atnaujinimas</option><option value="0">12 langų · 12 atnaujinimų</option></select></label><label>Palyginti gruodžio 16 d. su
+<select id="base"><option value="0">„GitHub“ · 859c77f</option><option value="1">gruodžio 15 d. · shared16</option></select></label></div>
+<p id="cadenceNote" class="note"></p><p class="note">Kiekvienas variantas pradėjo darbą atskirame procese. Rodomos trijų serijų medianos. Į bendrą trukmę įeina FFN programų paruošimas, mokymas ir programų atlaisvinimas.</p>
+<div id="kpi" class="kpis" aria-live="polite"></div><div id="legend"></div><div id="time"></div>
+<p class="note">Juostose pavaizduota kiekvieno varianto vidurinė serija pagal bendrą trukmę. Valdymo procesų paleidimai, laikinas būsenos saugojimas, tikslumo patikros ir teksto generavimas neįskaičiuoti.</p>
+<details><summary>Visų devynių paleidimų duomenys</summary><div id="trials" class="overflow"></div></details>
+</section>
+<section id="profilis">
+<div class="row"><h2>Kur praleidžiamas laikas</h2><label>Porinis matavimas <select id="step"><option value="0">Visų žingsnių vidurkis</option></select></label></div>
+<p class="note">Atskirame 12 atnaujinimų bandyme abu dinaminiai variantai vykdyti paeiliui keturis kartus. Žemiau matoma vieno žingsnio trukmė be kompiliavimo. Abu variantai pasiekė identiškas kontrolines prognozes.</p>
+<div id="profileLegend"></div><div id="steps"></div><div id="breakdown" class="overflow"></div><p id="fraction" class="note" aria-live="polite"></p>
+<a href="ffn-steps-2026-12-16.csv">Visi 12 žingsnių ir laiko dalys CSV ↓</a>
+</section>
+<section id="parametrai"><h2>Parametrų suvestinė</h2>
+<p class="note">Pirmosios lentelės eilutės rodo 10 langų kaupimą. Toliau lyginami 12 atnaujinimų ir atskiri blokų bandymai. Neigiamas pokytis reiškia mažesnę skaitinę reikšmę. Brūkšnys žymi neatliktą arba netaikomą palyginimą. „GitHub“ stulpelyje pateiktos iš patikrinto kodo paimtos FFN operacijos. Visos programos našumui šių skaičių priskirti negalima.</p>
+<div id="matrix" class="overflow"></div></section>
+<footer>„GitHub“ šaltinis <a href="https://github.com/Khaeldur/NeuralForge/blob/859c77f19d7070ae26d29e65ccc68331e558fd7d/cli/main.m">cli/main.m · 859c77f</a>. „GitHub“ tiesioginės eigos komanda su 1 024 žetonais yra atskiras matavimas. <a href="ffn-days.md">Metodika ir ribos</a>.</footer>
+</main>
+<script>
+const {matrix,profiles,runs,accumulated}=/*DATA*/;
+const el=id=>document.getElementById(id);
+const fmt=(x,n=3)=>x.toLocaleString('lt-LT',{maximumFractionDigits:n});
+const labels=['GitHub','Gruodžio 15 d.','Gruodžio 16 d.'];
+const parts=['Pirmas įkėlimas','Pirma eiga','Pakartotinis įkėlimas','Pakartotinė eiga','FFN atgalinė eiga','Adam','Kita'];
+const colors=['#829cb1','#1c4866','#d88732','#b44d33','#008575','#64b9ac','#c3d0d5'];
+function legend(id,names,palette){
+ el(id).innerHTML=names.map((n,i)=>'<span class="key"><i style="background:'+palette[i]+'"></i>'+n+'</span>').join('');
+}
+function bars(id,rows,names,palette,unit){
+ const totals=rows.map(r=>r.values.reduce((a,b)=>a+b,0)),max=Math.max(...totals);
+ el(id).innerHTML=rows.map((r,j)=>'<div class="bar"><span>'+r.label+'</span><div class="rail">'+r.values.map((x,i)=>'<div title="'+names[i]+' · '+fmt(x)+unit+'" style="background:'+palette[i]+';width:'+x*100/max+'%"></div>').join('')+'</div><b>'+fmt(totals[j])+unit+'</b></div>').join('');
+}
+function table(id,head,rows){
+ el(id).innerHTML='<table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>typeof r==='string'?'<tr class="group"><td colspan="'+head.length+'">'+r+'</td></tr>':'<tr>'+r.map((v,i)=>'<td class="'+(i===head.length-1?'latest':'')+'">'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+}
+const processColors=['#d88732','#008575','#829cb1'],processParts=['Paruošimas','Mokymas','Atlaisvinimas'];
+legend('legend',processParts,processColors);
+function compare(){
+ const acc=+el('cadence').value===1;
+ const batch=acc?accumulated:runs;
+ el('cadenceNote').textContent=acc?'„GitHub“ numatytas kaupimas. Vienas „Adam“ atnaujinimas po 2 560 žetonų.':'Vienas „Adam“ atnaujinimas po kiekvieno 256 žetonų lango, iš viso 3 072 žetonai.';
+const ordered=batch.map(series=>[...series].sort((a,b)=>a.total-b.total)[1]);
+bars('time',ordered.map((r,i)=>({label:labels[i],values:[r.compile_ms/1000,r.step_ms/1000,r.release_ms/1000]})),processParts,processColors,' s');
+table('trials',['Variantas','Serija','Paruošimas, s','Mokymas, s','Atlaisvinimas, s','Iš viso, s'],batch.flatMap((rows,i)=>rows.map((r,j)=>[labels[i],j+1,...[r.compile_ms,r.step_ms,r.release_ms,r.total].map(x=>fmt(x/1000))])));
+ const i=+el('base').value,a=ordered[i],b=ordered[2];
+ const trainMedian=j=>batch[j].map(r=>r.step_ms).sort((a,b)=>a-b)[1];
+ const card=(title,val,note)=>'<div class="kpi">'+title+'<b>'+val+'</b><span>'+note+'</span></div>';
+ el('kpi').innerHTML=card('Bendros trukmės santykis',fmt(a.total/b.total,3)+'×',fmt(a.total/1000)+' → '+fmt(b.total/1000)+' s')+
+ card('Mokymo trukmės pokytis',fmt(100*(trainMedian(2)/trainMedian(i)-1),2)+' %','Be kompiliavimo ir atlaisvinimo')+
+ card('FFN kompiliavimai',a.compiles+' → '+b.compiles,acc?'Per vieną atnaujinimą':'Per 12 atnaujinimų');
+ let data=[],last='';
+ matrix.forEach(([g,title,u,x,y,z,gh,prev])=>{
+  if(last!==g)data.push(last=g);
+  const number=v=>v==null?'–':typeof v==='string'?v:fmt(v,u==='ms'?4:7);
+  const change=i?prev:gh;
+  data.push([title,u,number(x),number(y),number(z),change===''?'–':fmt(change,2)+' %']);
+ });
+ table('matrix',['Parametras','Vnt.',...labels,'Pokytis nuo '+labels[i]],data);
+}
+el('cadence').onchange=el('base').onchange=compare;compare();
+legend('profileLegend',parts,colors);
+for(let i=1;i<=12;i++)el('step').add(new Option(i+' žingsnis',i));
+function detail(){
+ const step=+el('step').value;
+ const q=['shared16','dyband16'].map((m,i)=>{
+  const rows=profiles.filter(r=>r[1]===m&&(!step||r[0]===step));
+  return {label:labels[i+1],values:parts.map((_,j)=>rows.reduce((s,r)=>s+r[4+j],0)/rows.length)};
+ });
+ bars('steps',q,parts,colors,' ms');
+ const a=q[0].values,b=q[1].values;
+ table('breakdown',['Veiksmas','Gruodžio 15 d., ms','Gruodžio 16 d., ms','Sutaupyta, ms'],parts.map((n,i)=>[n,fmt(a[i]),fmt(b[i]),fmt(a[i]-b[i])]));
+ const cost=b[2]+b[3],total=b.reduce((s,v)=>s+v,0);
+ el('fraction').textContent='Gruodžio 16 d. pakartotinis įkėlimas ir perskaičiavimas sudaro '+fmt(cost)+' ms ('+fmt(cost*100/total,2)+' % žingsnio).';
+}
+el('step').onchange=detail;detail();
+</script></html>

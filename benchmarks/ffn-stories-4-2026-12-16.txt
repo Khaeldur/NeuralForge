@@ -1,0 +1,301 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+setup_ms=1255.925209 compile_ms=1114.336209 params=56623104 lr=9.99999975e-06 target_drop=0.010000
+first_ane_nll=0.466312390
+block layer=11 pair=0 mode=dyread16 passes=2 splits=1 stage_ms=1.704500 prep_ms=0.108000 total_ms=6.720250
+block layer=11 pair=0 mode=dyband16 passes=2 splits=1 stage_ms=1.708583 prep_ms=0.100500 total_ms=6.725917
+block layer=11 pair=1 mode=dyread16 passes=2 splits=1 stage_ms=1.805209 prep_ms=0.110668 total_ms=6.882166
+block layer=11 pair=1 mode=dyband16 passes=2 splits=1 stage_ms=1.747917 prep_ms=0.112791 total_ms=6.913208
+block layer=11 pair=2 mode=dyread16 passes=2 splits=1 stage_ms=1.696708 prep_ms=0.111250 total_ms=6.886708
+block layer=11 pair=2 mode=dyband16 passes=2 splits=1 stage_ms=1.782792 prep_ms=0.109500 total_ms=6.817167
+block layer=11 pair=3 mode=dyread16 passes=2 splits=1 stage_ms=1.862375 prep_ms=0.108583 total_ms=6.953583
+block layer=11 pair=3 mode=dyband16 passes=2 splits=1 stage_ms=1.679583 prep_ms=0.110292 total_ms=6.880209
+block layer=11 pair=4 mode=dyread16 passes=2 splits=1 stage_ms=1.627291 prep_ms=0.103376 total_ms=6.720333
+block layer=11 pair=4 mode=dyband16 passes=2 splits=1 stage_ms=1.837042 prep_ms=0.111000 total_ms=6.888666
+block layer=11 pair=5 mode=dyread16 passes=2 splits=1 stage_ms=1.805333 prep_ms=0.117083 total_ms=6.859459
+block layer=11 pair=5 mode=dyband16 passes=2 splits=1 stage_ms=1.728208 prep_ms=0.078833 total_ms=6.629250
+error layer=11 tensor=dx l2=0.000924113722 max_abs=1.28627289e-06
+error layer=11 tensor=dh1 l2=0.00105762553 max_abs=3.85430758e-06
+error layer=11 tensor=dh3 l2=0.000814556888 max_abs=2.80980021e-06
+error layer=11 tensor=dw1 l2=0.00110629872 max_abs=3.25869769e-05
+error layer=11 tensor=dw2 l2=0.00125554096 max_abs=1.03267375e-05
+error layer=11 tensor=dw3 l2=0.000906935285 max_abs=2.95906793e-05
+error layer=11 tensor=residual_dx l2=0.000722244892 max_abs=8.79037543e-07
+error layer=11 tensor=next l2=0.000498260865 max_abs=0.0250701904
+attention_layer=11 directional_rel=1.71027818e-05
+block layer=10 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=2.019417 prep_ms=0.034375 total_ms=5.393459
+block layer=10 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.612875 prep_ms=0.031583 total_ms=5.421666
+block layer=10 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.935083 prep_ms=0.036166 total_ms=4.941667
+block layer=10 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.671042 prep_ms=0.033416 total_ms=4.699750
+block layer=10 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.678917 prep_ms=0.040291 total_ms=4.669917
+block layer=10 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.744542 prep_ms=0.036167 total_ms=4.788417
+block layer=10 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.962291 prep_ms=0.036625 total_ms=4.949791
+block layer=10 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.832291 prep_ms=0.040041 total_ms=4.907334
+block layer=10 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.852958 prep_ms=0.040416 total_ms=5.076000
+block layer=10 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.877875 prep_ms=0.035875 total_ms=5.009166
+block layer=10 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.634208 prep_ms=0.036292 total_ms=4.688333
+block layer=10 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.752334 prep_ms=0.038167 total_ms=4.829875
+error layer=10 tensor=dx l2=0.000950802608 max_abs=6.56902557e-07
+error layer=10 tensor=dh1 l2=0.000861079456 max_abs=4.54392284e-06
+error layer=10 tensor=dh3 l2=0.000961224891 max_abs=1.45763624e-06
+error layer=10 tensor=dw1 l2=0.000881229984 max_abs=2.64942646e-05
+error layer=10 tensor=dw2 l2=0.00114741284 max_abs=9.00309533e-06
+error layer=10 tensor=dw3 l2=0.000996468561 max_abs=1.28233805e-05
+error layer=10 tensor=residual_dx l2=0.000547359738 max_abs=4.67814971e-07
+error layer=10 tensor=next l2=0.000544055279 max_abs=0.0835876465
+block layer=9 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.764250 prep_ms=0.040167 total_ms=5.599375
+block layer=9 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.713208 prep_ms=0.036416 total_ms=4.784167
+block layer=9 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.573084 prep_ms=0.036917 total_ms=4.606416
+block layer=9 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.748666 prep_ms=0.039208 total_ms=4.833625
+block layer=9 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.581792 prep_ms=0.033666 total_ms=4.594625
+block layer=9 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.742333 prep_ms=0.039209 total_ms=5.600792
+block layer=9 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.689291 prep_ms=0.031917 total_ms=4.791208
+block layer=9 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.705459 prep_ms=0.031459 total_ms=5.319000
+block layer=9 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.703333 prep_ms=0.039375 total_ms=4.624291
+block layer=9 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.835583 prep_ms=0.035583 total_ms=4.828792
+block layer=9 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.825958 prep_ms=0.039000 total_ms=4.815583
+block layer=9 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.720750 prep_ms=0.088125 total_ms=4.730917
+error layer=9 tensor=dx l2=0.0010278036 max_abs=6.44577085e-07
+error layer=9 tensor=dh1 l2=0.000846702328 max_abs=1.30420085e-06
+error layer=9 tensor=dh3 l2=0.00106294415 max_abs=1.68581028e-06
+error layer=9 tensor=dw1 l2=0.000846950045 max_abs=8.35396349e-06
+error layer=9 tensor=dw2 l2=0.00125633987 max_abs=8.63615423e-06
+error layer=9 tensor=dw3 l2=0.00105596615 max_abs=8.54767859e-06
+error layer=9 tensor=residual_dx l2=0.000530084991 max_abs=4.68993676e-07
+error layer=9 tensor=next l2=0.000536465645 max_abs=0.103393555
+block layer=8 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.711541 prep_ms=0.034667 total_ms=5.706750
+block layer=8 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.799500 prep_ms=0.036333 total_ms=4.725375
+block layer=8 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.706250 prep_ms=0.034125 total_ms=5.526250
+block layer=8 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.801666 prep_ms=0.039834 total_ms=4.817333
+block layer=8 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.980125 prep_ms=0.038958 total_ms=5.641542
+block layer=8 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.865083 prep_ms=0.038292 total_ms=5.709250
+block layer=8 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.755417 prep_ms=0.034125 total_ms=5.828583
+block layer=8 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.784417 prep_ms=0.038625 total_ms=5.540000
+block layer=8 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.746125 prep_ms=0.036542 total_ms=5.525500
+block layer=8 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.941625 prep_ms=0.037583 total_ms=5.753458
+block layer=8 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.879500 prep_ms=0.035792 total_ms=5.745417
+block layer=8 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.686041 prep_ms=0.036250 total_ms=5.592917
+error layer=8 tensor=dx l2=0.00102699233 max_abs=8.20225978e-07
+error layer=8 tensor=dh1 l2=0.00084909047 max_abs=2.79815868e-06
+error layer=8 tensor=dh3 l2=0.00104919992 max_abs=1.2210221e-06
+error layer=8 tensor=dw1 l2=0.000818924676 max_abs=1.274026e-05
+error layer=8 tensor=dw2 l2=0.00126937262 max_abs=1.68287661e-05
+error layer=8 tensor=dw3 l2=0.00104928762 max_abs=8.25338066e-06
+error layer=8 tensor=residual_dx l2=0.000538472279 max_abs=6.76533091e-07
+error layer=8 tensor=next l2=0.000558615612 max_abs=0.120574951
+block layer=7 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.770584 prep_ms=0.034334 total_ms=5.697750
+block layer=7 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.854917 prep_ms=0.036125 total_ms=5.788833
+block layer=7 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.890291 prep_ms=0.035000 total_ms=5.299041
+block layer=7 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.723583 prep_ms=0.039916 total_ms=5.123875
+block layer=7 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.556917 prep_ms=0.035083 total_ms=4.780166
+block layer=7 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.708166 prep_ms=0.035250 total_ms=4.809542
+block layer=7 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.755166 prep_ms=0.035500 total_ms=4.914417
+block layer=7 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.620417 prep_ms=0.031250 total_ms=4.797166
+block layer=7 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.707875 prep_ms=0.037750 total_ms=4.763833
+block layer=7 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.844834 prep_ms=0.036083 total_ms=4.874417
+block layer=7 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.599375 prep_ms=0.031625 total_ms=4.717458
+block layer=7 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.775792 prep_ms=0.034125 total_ms=4.942666
+error layer=7 tensor=dx l2=0.00108463139 max_abs=7.57048838e-07
+error layer=7 tensor=dh1 l2=0.000862466244 max_abs=2.35636253e-06
+error layer=7 tensor=dh3 l2=0.00112955272 max_abs=1.30431727e-06
+error layer=7 tensor=dw1 l2=0.000826438349 max_abs=1.32990535e-05
+error layer=7 tensor=dw2 l2=0.00134714834 max_abs=1.51104759e-05
+error layer=7 tensor=dw3 l2=0.00112302951 max_abs=1.13062561e-05
+error layer=7 tensor=residual_dx l2=0.000563796021 max_abs=8.33009835e-07
+error layer=7 tensor=next l2=0.000524442104 max_abs=0.0609588623
+block layer=6 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.663875 prep_ms=0.032458 total_ms=4.633625
+block layer=6 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.601334 prep_ms=0.038417 total_ms=4.759459
+block layer=6 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.748375 prep_ms=0.033125 total_ms=4.851000
+block layer=6 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.653250 prep_ms=0.038958 total_ms=4.707750
+block layer=6 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.689875 prep_ms=0.041625 total_ms=4.630083
+block layer=6 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.776792 prep_ms=0.033375 total_ms=4.881791
+block layer=6 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.824334 prep_ms=0.063583 total_ms=4.941625
+block layer=6 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.471458 prep_ms=0.033750 total_ms=4.449042
+block layer=6 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.907334 prep_ms=0.035667 total_ms=4.953416
+block layer=6 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.660750 prep_ms=0.036667 total_ms=4.730709
+block layer=6 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.717375 prep_ms=0.033500 total_ms=4.792334
+block layer=6 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.387167 prep_ms=0.031750 total_ms=4.404875
+error layer=6 tensor=dx l2=0.00116742876 max_abs=1.12596899e-06
+error layer=6 tensor=dh1 l2=0.000918520769 max_abs=3.10555333e-06
+error layer=6 tensor=dh3 l2=0.00125891008 max_abs=4.62424941e-06
+error layer=6 tensor=dw1 l2=0.000862311235 max_abs=2.5503803e-05
+error layer=6 tensor=dw2 l2=0.00157270362 max_abs=2.65492126e-05
+error layer=6 tensor=dw3 l2=0.00124758524 max_abs=2.18059868e-05
+error layer=6 tensor=residual_dx l2=0.000610184518 max_abs=1.21863559e-06
+error layer=6 tensor=next l2=0.000519636497 max_abs=0.0207977295
+block layer=5 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.669708 prep_ms=0.029958 total_ms=4.633041
+block layer=5 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.773917 prep_ms=0.034458 total_ms=4.860042
+block layer=5 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.764666 prep_ms=0.032042 total_ms=4.789334
+block layer=5 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.679875 prep_ms=0.038542 total_ms=4.712083
+block layer=5 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.498000 prep_ms=0.030958 total_ms=4.625250
+block layer=5 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.749541 prep_ms=0.038416 total_ms=4.981292
+block layer=5 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.806708 prep_ms=0.031750 total_ms=4.747917
+block layer=5 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.668792 prep_ms=0.032417 total_ms=4.668875
+block layer=5 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.771125 prep_ms=0.032167 total_ms=4.795875
+block layer=5 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.803292 prep_ms=0.031000 total_ms=4.766458
+block layer=5 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.644459 prep_ms=0.034250 total_ms=4.634083
+block layer=5 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.608958 prep_ms=0.033417 total_ms=4.625209
+error layer=5 tensor=dx l2=0.00125130094 max_abs=8.50704964e-07
+error layer=5 tensor=dh1 l2=0.00091011364 max_abs=2.41934322e-06
+error layer=5 tensor=dh3 l2=0.00135472392 max_abs=1.29977707e-06
+error layer=5 tensor=dw1 l2=0.000842874768 max_abs=1.11926347e-05
+error layer=5 tensor=dw2 l2=0.0015845263 max_abs=1.98460184e-05
+error layer=5 tensor=dw3 l2=0.00135373846 max_abs=2.17370689e-05
+error layer=5 tensor=residual_dx l2=0.000646762827 max_abs=1.08859967e-06
+error layer=5 tensor=next l2=0.000530713911 max_abs=0.0221557617
+block layer=4 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.720542 prep_ms=0.034583 total_ms=4.840959
+block layer=4 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.680708 prep_ms=0.031125 total_ms=4.793250
+block layer=4 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.748125 prep_ms=0.034958 total_ms=4.895125
+block layer=4 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.708083 prep_ms=0.038875 total_ms=5.539208
+block layer=4 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.511375 prep_ms=0.030500 total_ms=4.415291
+block layer=4 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.729208 prep_ms=0.033500 total_ms=4.666833
+block layer=4 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.755916 prep_ms=0.031583 total_ms=4.635208
+block layer=4 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.665791 prep_ms=0.031583 total_ms=4.683708
+block layer=4 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.696750 prep_ms=0.035209 total_ms=4.676417
+block layer=4 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.757250 prep_ms=0.036250 total_ms=4.833875
+block layer=4 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.581542 prep_ms=0.030167 total_ms=4.402000
+block layer=4 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.636834 prep_ms=0.039666 total_ms=4.603542
+error layer=4 tensor=dx l2=0.00130340772 max_abs=7.52101187e-07
+error layer=4 tensor=dh1 l2=0.000893700166 max_abs=1.72649743e-06
+error layer=4 tensor=dh3 l2=0.00145943882 max_abs=1.78511254e-06
+error layer=4 tensor=dw1 l2=0.000816455013 max_abs=1.22888014e-05
+error layer=4 tensor=dw2 l2=0.00155202099 max_abs=2.1494925e-05
+error layer=4 tensor=dw3 l2=0.00149326555 max_abs=1.95382163e-05
+error layer=4 tensor=residual_dx l2=0.000688387829 max_abs=1.04639889e-06
+error layer=4 tensor=next l2=0.000541915609 max_abs=0.0291595459
+block layer=3 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.729125 prep_ms=0.034750 total_ms=5.343541
+block layer=3 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.574833 prep_ms=0.033333 total_ms=4.606208
+block layer=3 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.817125 prep_ms=0.035917 total_ms=4.875292
+block layer=3 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.692500 prep_ms=0.030875 total_ms=4.715292
+block layer=3 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.664042 prep_ms=0.036250 total_ms=4.646334
+block layer=3 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.752375 prep_ms=0.033458 total_ms=4.821875
+block layer=3 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.808916 prep_ms=0.038375 total_ms=4.796292
+block layer=3 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.655542 prep_ms=0.032500 total_ms=4.730708
+block layer=3 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.705334 prep_ms=0.034375 total_ms=4.640041
+block layer=3 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.727459 prep_ms=0.033125 total_ms=4.725292
+block layer=3 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.606834 prep_ms=0.033458 total_ms=4.651292
+block layer=3 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.665000 prep_ms=0.031250 total_ms=4.638250
+error layer=3 tensor=dx l2=0.00130786522 max_abs=7.3882984e-07
+error layer=3 tensor=dh1 l2=0.000882331082 max_abs=1.55373709e-06
+error layer=3 tensor=dh3 l2=0.00147740953 max_abs=1.36275776e-06
+error layer=3 tensor=dw1 l2=0.000826863819 max_abs=1.33649446e-05
+error layer=3 tensor=dw2 l2=0.001478138 max_abs=1.67409889e-05
+error layer=3 tensor=dw3 l2=0.00148668084 max_abs=1.76429749e-05
+error layer=3 tensor=residual_dx l2=0.000720877985 max_abs=1.12211637e-06
+error layer=3 tensor=next l2=0.000594201088 max_abs=0.0270385742
+block layer=2 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.697625 prep_ms=0.030875 total_ms=4.729042
+block layer=2 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.658750 prep_ms=0.031167 total_ms=4.597334
+block layer=2 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.856000 prep_ms=0.038416 total_ms=4.965459
+block layer=2 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.806291 prep_ms=0.037666 total_ms=4.754916
+block layer=2 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.665042 prep_ms=0.037042 total_ms=4.596709
+block layer=2 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.838792 prep_ms=0.031792 total_ms=4.821417
+block layer=2 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.824584 prep_ms=0.031000 total_ms=4.851667
+block layer=2 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.684875 prep_ms=0.030167 total_ms=4.741416
+block layer=2 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.531541 prep_ms=0.035042 total_ms=4.548583
+block layer=2 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.764833 prep_ms=0.036500 total_ms=4.746042
+block layer=2 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.712083 prep_ms=0.030708 total_ms=4.764750
+block layer=2 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.689708 prep_ms=0.033000 total_ms=4.739875
+error layer=2 tensor=dx l2=0.00126184769 max_abs=7.72255589e-07
+error layer=2 tensor=dh1 l2=0.000896792306 max_abs=2.34297477e-06
+error layer=2 tensor=dh3 l2=0.0014243675 max_abs=1.83386146e-06
+error layer=2 tensor=dw1 l2=0.000848183018 max_abs=9.12742689e-06
+error layer=2 tensor=dw2 l2=0.00125159841 max_abs=1.94981694e-05
+error layer=2 tensor=dw3 l2=0.00141944927 max_abs=1.40839256e-05
+error layer=2 tensor=residual_dx l2=0.000777957074 max_abs=1.54222653e-06
+error layer=2 tensor=next l2=0.00067388768 max_abs=0.00891876221
+block layer=1 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.757667 prep_ms=0.035083 total_ms=4.749833
+block layer=1 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.752750 prep_ms=0.032500 total_ms=4.715541
+block layer=1 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.815917 prep_ms=0.030750 total_ms=4.900834
+block layer=1 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.748667 prep_ms=0.034917 total_ms=4.785792
+block layer=1 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.723625 prep_ms=0.030958 total_ms=4.658084
+block layer=1 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.819250 prep_ms=0.030833 total_ms=4.897292
+block layer=1 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.818375 prep_ms=0.036667 total_ms=4.749292
+block layer=1 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.685542 prep_ms=0.030209 total_ms=4.686208
+block layer=1 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.646292 prep_ms=0.032250 total_ms=4.695667
+block layer=1 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.815416 prep_ms=0.038166 total_ms=4.920625
+block layer=1 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.709875 prep_ms=0.030750 total_ms=4.749750
+block layer=1 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.748791 prep_ms=0.033000 total_ms=4.774417
+error layer=1 tensor=dx l2=0.00137193842 max_abs=6.66681444e-07
+error layer=1 tensor=dh1 l2=0.000914761401 max_abs=1.4307152e-06
+error layer=1 tensor=dh3 l2=0.00140291115 max_abs=1.29055115e-06
+error layer=1 tensor=dw1 l2=0.000877359043 max_abs=7.7575678e-06
+error layer=1 tensor=dw2 l2=0.00117123115 max_abs=1.38678588e-05
+error layer=1 tensor=dw3 l2=0.00136302651 max_abs=1.15344301e-05
+error layer=1 tensor=residual_dx l2=0.00103971732 max_abs=1.92441075e-06
+error layer=1 tensor=next l2=0.000994009959 max_abs=0.00574207306
+block layer=0 pair=0 mode=dyread16 passes=1 splits=0 stage_ms=1.735833 prep_ms=0.032042 total_ms=5.445625
+block layer=0 pair=0 mode=dyband16 passes=1 splits=0 stage_ms=1.689417 prep_ms=0.035167 total_ms=4.598583
+block layer=0 pair=1 mode=dyread16 passes=1 splits=0 stage_ms=1.770667 prep_ms=0.033084 total_ms=4.716625
+block layer=0 pair=1 mode=dyband16 passes=1 splits=0 stage_ms=1.720958 prep_ms=0.046958 total_ms=4.676333
+block layer=0 pair=2 mode=dyread16 passes=1 splits=0 stage_ms=1.656417 prep_ms=0.030333 total_ms=4.682250
+block layer=0 pair=2 mode=dyband16 passes=1 splits=0 stage_ms=1.786042 prep_ms=0.034292 total_ms=4.804250
+block layer=0 pair=3 mode=dyread16 passes=1 splits=0 stage_ms=1.766125 prep_ms=0.031542 total_ms=4.809125
+block layer=0 pair=3 mode=dyband16 passes=1 splits=0 stage_ms=1.749791 prep_ms=0.034333 total_ms=4.747084
+block layer=0 pair=4 mode=dyread16 passes=1 splits=0 stage_ms=1.850792 prep_ms=0.035375 total_ms=4.795958
+block layer=0 pair=4 mode=dyband16 passes=1 splits=0 stage_ms=1.805917 prep_ms=0.032959 total_ms=4.807833
+block layer=0 pair=5 mode=dyread16 passes=1 splits=0 stage_ms=1.663959 prep_ms=0.032125 total_ms=4.658708
+block layer=0 pair=5 mode=dyband16 passes=1 splits=0 stage_ms=1.668709 prep_ms=0.031667 total_ms=4.493000
+error layer=0 tensor=dx l2=0.00102669282 max_abs=6.01576176e-07
+error layer=0 tensor=dh1 l2=0.000926769862 max_abs=1.72032742e-06
+error layer=0 tensor=dh3 l2=0.00103470907 max_abs=1.2521632e-06
+error layer=0 tensor=dw1 l2=0.00091498249 max_abs=5.44311479e-06
+error layer=0 tensor=dw2 l2=0.00114862171 max_abs=2.41962261e-05
+error layer=0 tensor=dw3 l2=0.00102175889 max_abs=4.94049164e-06
+error layer=0 tensor=residual_dx l2=0.000902131247 max_abs=9.897165e-06
+error layer=0 tensor=next l2=0.00184149239 max_abs=0.00398671627
+attention_layer=0 directional_rel=9.0962999e-06
+blocks_ms=1143.052042
+step=0 state_equal=1 logits_equal=1 nll=0.661987213
+step=1 state_equal=1 logits_equal=1 nll=0.662212308
+step=2 state_equal=1 logits_equal=1 nll=0.662386372
+step=3 state_equal=1 logits_equal=1 nll=0.662420746
+step=4 state_equal=1 logits_equal=1 nll=0.662404846
+step=5 state_equal=1 logits_equal=1 nll=0.662384961
+step=6 state_equal=1 logits_equal=1 nll=0.662275161
+step=7 state_equal=1 logits_equal=1 nll=0.662254998
+step=8 state_equal=1 logits_equal=1 nll=0.662268171
+step=9 state_equal=1 logits_equal=1 nll=0.662284844
+step=10 state_equal=1 logits_equal=1 nll=0.662245388
+step=11 state_equal=1 logits_equal=1 nll=0.662183945
+step=12 state_equal=1 logits_equal=1 nll=0.662120258
+mode=dyread16 train_ms=2226.660916 eval_ms=2507.207921 hit=0 hit_train_ms=0.000000
+mode=dyband16 train_ms=2201.077874 eval_ms=2489.758378 hit=0 hit_train_ms=0.000000
+choice id=0 mode=dyread16 correct=1 logp_yes=-3.142409358 logp_no=-8.340208282
+choice id=0 mode=dyband16 correct=1 logp_yes=-3.142409358 logp_no=-8.340208282
+choice id=1 mode=dyread16 correct=1 logp_yes=-6.203695608 logp_no=-9.201755112
+choice id=1 mode=dyband16 correct=1 logp_yes=-6.203695608 logp_no=-9.201755112
+choice id=2 mode=dyread16 correct=1 logp_yes=-1.451191590 logp_no=-4.821084664
+choice id=2 mode=dyband16 correct=1 logp_yes=-1.451191590 logp_no=-4.821084664
+choice id=3 mode=dyread16 correct=1 logp_yes=-1.088709418 logp_no=-8.245621268
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.088709418 logp_no=-8.245621268
+choice id=4 mode=dyread16 correct=1 logp_yes=-1.122363670 logp_no=-5.016048058
+choice id=4 mode=dyband16 correct=1 logp_yes=-1.122363670 logp_no=-5.016048058
+choice id=5 mode=dyread16 correct=1 logp_yes=-3.156983962 logp_no=-14.691739669
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.156983962 logp_no=-14.691739669
+choice id=6 mode=dyread16 correct=0 logp_yes=-37.581154103 logp_no=-25.431009761
+choice id=6 mode=dyband16 correct=0 logp_yes=-37.581154103 logp_no=-25.431009761
+choice id=7 mode=dyread16 correct=0 logp_yes=-28.861423013 logp_no=-24.450504624
+choice id=7 mode=dyband16 correct=0 logp_yes=-28.861423013 logp_no=-24.450504624
+generation id=0 mode=dyread16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyread16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=dyread16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=dyread16 tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297
+generation id=3 mode=dyband16 tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297
+compiles=4 program_ms=14811.186875 result=PASS

@@ -1,0 +1,83 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+MLX 0.32.3 Device(gpu, 0) ffn_compile_ms 3685.763250000775
+compiling attention_forward.mil
+compiling attention_compact.mil
+attention_compile_ms=1129.672583 stage_ms=6.434917 compiles=6
+attention_setup_ms 1136.1500419974327
+first_ane 1 initial 0.6619872131700102 797
+warmup mlx_gpu 0.4664444327354431 0.6622108841877921 797
+warmup dyband16 0.46631238979996353 0.6622123083168712 797
+warmup mixed 0.4662515559534927 0.6622127616891625 797
+series 1 dyband16 2324.355957 0.6621202579517866 799
+answers dyband16
+choice id=0 mode=dyband16 correct=1 logp_yes=-3.142409358 logp_no=-8.340208282
+choice id=1 mode=dyband16 correct=1 logp_yes=-6.203695608 logp_no=-9.201755112
+choice id=2 mode=dyband16 correct=1 logp_yes=-1.451191590 logp_no=-4.821084664
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.088709418 logp_no=-8.245621268
+choice id=4 mode=dyband16 correct=1 logp_yes=-1.122363670 logp_no=-5.016048058
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.156983962 logp_no=-14.691739669
+choice id=6 mode=dyband16 correct=0 logp_yes=-37.581154103 logp_no=-25.431009761
+choice id=7 mode=dyband16 correct=0 logp_yes=-28.861423013 logp_no=-24.450504624
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=dyband16 tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297
+series 1 mixed 2341.089584 0.6621230089383956 799
+answers mixed
+choice id=0 mode=mixed correct=1 logp_yes=-3.142279288 logp_no=-8.340202401
+choice id=1 mode=mixed correct=1 logp_yes=-6.203667196 logp_no=-9.201565923
+choice id=2 mode=mixed correct=1 logp_yes=-1.451078713 logp_no=-4.821189224
+choice id=3 mode=mixed correct=1 logp_yes=-1.088774831 logp_no=-8.245787770
+choice id=4 mode=mixed correct=1 logp_yes=-1.122399757 logp_no=-5.015869568
+choice id=5 mode=mixed correct=1 logp_yes=-3.156554380 logp_no=-14.692138830
+choice id=6 mode=mixed correct=0 logp_yes=-37.581057806 logp_no=-25.430941063
+choice id=7 mode=mixed correct=0 logp_yes=-28.861219239 logp_no=-24.450632237
+generation id=0 mode=mixed tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=mixed tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=mixed tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=mixed tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297
+series 1 mlx_gpu 252.843541 0.6621167024290557 799
+answers mlx_gpu
+choice id=0 mode=mlx_gpu correct=1 logp_yes=-3.141926750 logp_no=-8.340358841
+choice id=1 mode=mlx_gpu correct=1 logp_yes=-6.203932062 logp_no=-9.201276138
+choice id=2 mode=mlx_gpu correct=1 logp_yes=-1.450891390 logp_no=-4.820466891
+choice id=3 mode=mlx_gpu correct=1 logp_yes=-1.088768811 logp_no=-8.245713086
+choice id=4 mode=mlx_gpu correct=1 logp_yes=-1.122340310 logp_no=-5.016337026
+choice id=5 mode=mlx_gpu correct=1 logp_yes=-3.156645492 logp_no=-14.692537025
+choice id=6 mode=mlx_gpu correct=0 logp_yes=-37.580858565 logp_no=-25.431009259
+choice id=7 mode=mlx_gpu correct=0 logp_yes=-28.863019421 logp_no=-24.451921657
+generation id=0 mode=mlx_gpu tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=mlx_gpu tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=mlx_gpu tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=mlx_gpu tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297
+series 2 mlx_gpu 252.978082 0.6621167024290557 799
+series 2 mixed 2354.358 0.6621230089383956 799
+series 2 dyband16 2324.245833 0.6621202579517866 799
+series 3 mixed 2344.32575 0.6621230089383956 799
+series 3 mlx_gpu 250.55812600000002 0.6621167024290557 799
+series 3 dyband16 2247.945499 0.6621202579517866 799
+series 4 dyband16 2134.121377 0.6621202579517866 799
+series 4 mlx_gpu 249.963792 0.6621167024290557 799
+series 4 mixed 2328.960665 0.6621230089383956 799
+series 5 mlx_gpu 251.2785 0.6621167024290557 799
+series 5 dyband16 2260.406749 0.6621202579517866 799
+series 5 mixed 2365.003043 0.6621230089383956 799
+series 6 mixed 2361.7565 0.6621230089383956 799
+series 6 dyband16 2332.5695 0.6621202579517866 799
+series 6 mlx_gpu 253.439916 0.6621167024290557 799
+PASS

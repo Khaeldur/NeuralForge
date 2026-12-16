@@ -1,0 +1,73 @@
+grupe,parametras,vienetas,github,shared16,dyband16,pokytis_nuo_github_pct,pokytis_nuo_shared16_pct
+10 langų · 1 atnaujinimas,FFN kompiliavimai,vnt.,24.0,4.0,4.0,-83.3333333333,0.0
+10 langų · 1 atnaujinimas,Paruošimas,ms,10885.889916,1517.417166,1479.57425,-86.4083298525,-2.4939032488
+10 langų · 1 atnaujinimas,Mokymas,ms,906.680875,1848.254666,1645.760958,81.5149082085,-10.955941934
+10 langų · 1 atnaujinimas,Atlaisvinimas,ms,84.001625,10.670667,10.5785,-87.4067912377,-0.8637416949
+10 langų · 1 atnaujinimas,Bendra trukmė,ms,11868.200791,3376.342499,3146.433334,-73.4885397592,-6.8094147755
+10 langų · 1 atnaujinimas,NLL,,0.6621107285,0.6617953923,0.6617953923,-0.047625901,0.0
+10 langų · 1 atnaujinimas,PPL,,1.9388804687,1.9382691658,1.9382691658,-0.0315286533,0.0
+10 langų · 1 atnaujinimas,Teisinga prognozė,iš 1024,797.0,796.0,796.0,-0.1254705144,0.0
+Sąlygos,Sluoksniai,vnt.,12,12,12,0.0,0.0
+Sąlygos,D,vnt.,768,768,768,0.0,0.0
+Sąlygos,H,vnt.,2048,2048,2048,0.0,0.0
+Sąlygos,Sekos ilgis,žetonai,256,256,256,0.0,0.0
+Sąlygos,Žodynas,žetonai,32000,32000,32000,0.0,0.0
+Sąlygos,Atnaujinami FFN parametrai,vnt.,56623104,56623104,56623104,0.0,0.0
+Sąlygos,Žingsniai,vnt.,12,12,12,0.0,0.0
+Sąlygos,Mokymo žetonai,vnt.,3072,3072,3072,0.0,0.0
+Sąlygos,Kontroliniai žetonai,vnt.,1024,1024,1024,0.0,0.0
+Sąlygos,Adam mokymosi sparta,,1e-05,1e-05,1e-05,0.0,0.0
+FFN,Svoriai,,Statiniai,Dinaminiai,Dinaminiai,,
+FFN,"dW1, dW2, dW3",,CPU Accelerate,ANE,ANE,,
+FFN,dy mastelis,,Nėra,Iki 4 grupių,Iki 4 grupių,,
+FFN,Paslėptos aktyvacijos,,FP16 kopija,Per FP32,Bendras FP16,,
+FFN,ANE kvietimai per 12 žingsnių,vnt.,288,822,822,185.4166666667,0.0
+Atskiri procesai · mediana,Kompiliavimai,vnt.,288.0,4.0,4.0,-98.6111111111,0.0
+Atskiri procesai · mediana,Programų paruošimas,ms,120139.069915,1509.853208,1708.254958,-98.5781020619,13.1404661691
+Atskiri procesai · mediana,12 žingsnių be kompiliavimo,ms,1464.597249,2378.481457,2162.238542,47.6336613002,-9.091637623
+Atskiri procesai · mediana,Iš jų Adam,ms,298.986998,292.537408,300.216383,0.4111834321,2.6249548912
+Atskiri procesai · mediana,Atlaisvinimas,ms,1045.315333,10.790542,10.490708,-98.9964073358,-2.7786741389
+Atskiri procesai · mediana,12 žingsnių su programų paruošimu ir atlaisvinimu,ms,122648.982497,3899.063873,3880.4545,-96.8361298879,-0.4772779725
+Atskiri procesai · mediana,Papildomai įtraukus 13 kokybės patikrų,ms,125140.420335,6396.419411,6360.21704,-94.9175358186,-0.5659786933
+Atskiri procesai · mediana,Sparta su paruošimu,žet./s,25.0470891601,787.8814248909,791.6598429385,3060.6860097702,0.4795668394
+Didžiausia L2 prieš FP32,dx,%,99.8938751,0.137193842,0.137193842,-99.8626604065,0.0
+Didžiausia L2 prieš FP32,dh1,%,97.4300223,0.105762553,0.105762553,-99.8914476765,0.0
+Didžiausia L2 prieš FP32,dh3,%,97.8469077,0.147740953,0.147740953,-99.849008051,0.0
+Didžiausia L2 prieš FP32,dw1,%,97.6131055,0.110629872,0.110629872,-99.8866649397,0.0
+Didžiausia L2 prieš FP32,dw2,%,1.79075452,0.15845263,0.15845263,-91.1516275274,0.0
+Didžiausia L2 prieš FP32,dw3,%,97.5952248,0.149326555,0.149326555,-99.8469939945,0.0
+Didžiausia L2 prieš FP32,residual_dx,%,93.5514489,0.103971732,0.103971732,-99.8888614412,0.0
+Didžiausia L2 prieš FP32,next,%,1.03571026,0.184149239,0.184149239,-82.2200043669,0.0
+Blokas · paruoštos programos,Be kompiliavimo,ms,2.7403192361,,5.0689550602,84.9768082999,
+Diagnostika,Nulinių dx reikšmių dalis,%,98.6045413547,,0.4556443956,-99.5379072917,
+Diagnostika,Atskira kontrolė · GitHub su masteliu,%,0.7868872748,,,,
+Kokybė,NLL,,0.6630428982,0.662120258,0.662120258,-0.1391524142,0.0
+Kokybė,PPL,,1.940688677,1.9388989452,1.9388989452,-0.092221479,0.0
+Kokybė,Teisinga prognozė,iš 1024,797.0,799.0,799.0,0.2509410289,0.0
+Kokybė,Pradinė NLL,,0.6619872132,0.6619872132,0.6619872132,0.0,0.0
+Kokybė,Pasirinkimai,iš 8,6,6,6,0.0,0.0
+Kokybė,Tęsiniai sutampa su gruodžio 16 d.,iš 4,3,4,4,33.3333333333,0.0
+Sintetinis FFN,Visos grupės,ms,,7.3233328346,5.5458712461,,-24.2712113279
+Sintetinis FFN,1 gr.,ms,,5.0239146189,3.8455137708,,-23.4558295169
+Sintetinis FFN,2 gr.,ms,,8.7330204177,6.5916110248,,-24.5208334625
+Sintetinis FFN,4 gr.,ms,,15.8508654792,11.8285525972,,-25.375982701
+Sintetinis FFN,forward_ms,ms,,1.501517806,1.4166536827,,-5.6518892367
+Sintetinis FFN,grad_setup_ms,ms,,0.7832155013,0.0800296632,,-89.7819102072
+Sintetinis FFN,grad_ane_ms,ms,,3.4290251415,3.249496658,,-5.2355545993
+Sintetinis FFN,accumulate_ms,ms,,1.0293391042,0.7743942578,,-24.7678190134
+Sintetinis FFN,dw_scratch_bytes,B,,12582912,0,,-100.0
+Sintetinis FFN,dy_group_scratch_bytes,B,,786432,0,,-100.0
+Sintetinis FFN,gate_copy_bytes,B,,1048576,0,,-100.0
+Porinis FFN · realus,Visas blokas,ms,,7.2819731736,5.7750740903,,-20.6935544448
+Porinis mokymas · vidurkis žingsniui,Pirmas įkėlimas,ms,,24.6455086667,23.2334834375,,-5.7293409857
+Porinis mokymas · vidurkis žingsniui,Pirma tiesioginė eiga,ms,,16.3955163333,16.4926152708,,0.592228604
+Porinis mokymas · vidurkis žingsniui,Pakartotinis įkėlimas,ms,,21.7186273125,20.1569422292,,-7.1905330888
+Porinis mokymas · vidurkis žingsniui,Pakartotinė eiga,ms,,17.8075211667,16.4504417917,,-7.6208213501
+Porinis mokymas · vidurkis žingsniui,FFN atgalinė eiga,ms,,50.6184833125,35.1737719792,,-30.5119994173
+Porinis mokymas · vidurkis žingsniui,Adam,ms,,23.5175667083,23.7292910833,,0.900281809
+Porinis mokymas · vidurkis žingsniui,Kita,ms,,48.6731888333,48.7437754167,,0.1450214893
+Porinis mokymas · vidurkis žingsniui,Visas žingsnis,ms,,203.3764123333,183.9803212083,,-9.5370406541
+Porinis mokymas,12 žingsnių vidurkis,ms,,2440.516948,2207.7638545,,-9.5370406541
+Žingsnio dalis,Pakartotinis įkėlimas,%,,10.6790296197,10.9560316542,,2.5938876887
+Žingsnio dalis,Perskaičiavimas,%,,8.7559422267,8.9414137793,,2.1182363674
+Žingsnio dalis,Abu veiksmai,%,,19.4349718464,19.8974454335,,2.3795948396

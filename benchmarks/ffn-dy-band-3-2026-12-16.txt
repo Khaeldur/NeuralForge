@@ -1,0 +1,18 @@
+shared_and_dyread16_setup_ms=969.092459
+seed=42 set=A measured=192
+seed=42 set=B measured=384
+seed=43 set=A measured=576
+seed=43 set=B measured=768
+seed=44 set=A measured=960
+seed=44 set=B measured=1152
+seed=45 set=A measured=1344
+seed=45 set=B measured=1536
+seed=46 set=A measured=1728
+seed=46 set=B measured=1920
+seed=47 set=A measured=2112
+seed=47 set=B measured=2304
+compiles=4 setup_ms=969.098125 stage_ms=24.823209 release_ms=32.010000 warmup_ms=40.479917 program_ms=67934.798541
+dyread16 passed=1152 samples=1152 total_ms=13241.862216
+dyband16 passed=1152 samples=1152 total_ms=13051.542742
+bitwise_equal_peaks_and_scales=1872
+bitwise_equal=1152 comparisons=1152

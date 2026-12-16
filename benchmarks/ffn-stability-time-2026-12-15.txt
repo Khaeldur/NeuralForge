@@ -1,0 +1,4 @@
+compiles=4 setup_ms=2474.315000 stage_ms=23.782502 release_ms=34.556084 warmup_ms=64.510750 program_ms=59882.629667
+boost passed=720 samples=1152 total_ms=6226.507501
+two passed=1080 samples=1152 total_ms=8442.292241
+bands passed=1152 samples=1152 total_ms=9015.431888

@@ -1,0 +1,20 @@
+stacked extra_setup_ms=22.128166
+direct extra_setup_ms=21.808041
+shared_and_separate_setup_ms=2226.200625
+seed=42 set=A measured=288
+seed=42 set=B measured=576
+seed=43 set=A measured=864
+seed=43 set=B measured=1152
+seed=44 set=A measured=1440
+seed=44 set=B measured=1728
+seed=45 set=A measured=2016
+seed=45 set=B measured=2304
+seed=46 set=A measured=2592
+seed=46 set=B measured=2880
+seed=47 set=A measured=3168
+seed=47 set=B measured=3456
+compiles=6 setup_ms=2270.152333 stage_ms=24.224249 release_ms=35.063792 warmup_ms=97.295500 program_ms=63378.629583
+separate passed=1152 samples=1152 total_ms=9063.391879
+stacked passed=1152 samples=1152 total_ms=8480.035677
+direct passed=1152 samples=1152 total_ms=8052.430656
+bitwise_equal=2304 comparisons=2304

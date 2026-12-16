@@ -1,0 +1,70 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+dim=288 hidden=768 layers=6 heads=6 seq=256 vocab=32000 ffn_params=3981312 compile_ms=199.258958
+error layer=5 tensor=dx l2=0.001057014143 max_abs=2.994900569e-06
+error layer=5 tensor=dh1 l2=0.0009045583115 max_abs=9.714392945e-06
+error layer=5 tensor=dh3 l2=0.0009048397071 max_abs=8.95303674e-06
+error layer=5 tensor=dw1 l2=0.0009988967598 max_abs=0.0001231469214
+error layer=5 tensor=dw2 l2=0.000896983961 max_abs=8.022040129e-05
+error layer=5 tensor=dw3 l2=0.0009765531674 max_abs=0.0001193434
+error layer=5 tensor=residual_dx l2=0.0008062616791 max_abs=9.622250218e-06
+error layer=5 tensor=next l2=0.0007497644357 max_abs=0.004324436188
+attention_layer=5 directional_rel=4.36157487e-05
+error layer=4 tensor=dx l2=0.0009592360855 max_abs=1.410953701e-06
+error layer=4 tensor=dh1 l2=0.0007863454491 max_abs=4.195608199e-06
+error layer=4 tensor=dh3 l2=0.0009239282525 max_abs=7.930211723e-06
+error layer=4 tensor=dw1 l2=0.000825753637 max_abs=3.76291573e-05
+error layer=4 tensor=dw2 l2=0.000939588043 max_abs=5.946308374e-05
+error layer=4 tensor=dw3 l2=0.0009512558326 max_abs=7.656216621e-05
+error layer=4 tensor=residual_dx l2=0.0006777887313 max_abs=6.913440302e-06
+error layer=4 tensor=next l2=0.0006872731843 max_abs=0.002264022827
+error layer=3 tensor=dx l2=0.001048940496 max_abs=1.58653711e-06
+error layer=3 tensor=dh1 l2=0.0008245653065 max_abs=6.249640137e-06
+error layer=3 tensor=dh3 l2=0.0009431891745 max_abs=6.104819477e-06
+error layer=3 tensor=dw1 l2=0.0008524213588 max_abs=6.441771984e-05
+error layer=3 tensor=dw2 l2=0.001115502877 max_abs=9.177811444e-05
+error layer=3 tensor=dw3 l2=0.0009527145012 max_abs=9.344518185e-05
+error layer=3 tensor=residual_dx l2=0.0007329712661 max_abs=9.852286894e-06
+error layer=3 tensor=next l2=0.0007842059279 max_abs=0.003469467163
+error layer=2 tensor=dx l2=0.001202534487 max_abs=2.359505743e-06
+error layer=2 tensor=dh1 l2=0.0008448447826 max_abs=5.498994142e-06
+error layer=2 tensor=dh3 l2=0.001050021053 max_abs=6.025191396e-06
+error layer=2 tensor=dw1 l2=0.0008293341084 max_abs=7.238611579e-05
+error layer=2 tensor=dw2 l2=0.001195931682 max_abs=0.0001299418509
+error layer=2 tensor=dw3 l2=0.001089987659 max_abs=0.0001204125583
+error layer=2 tensor=residual_dx l2=0.0009289550146 max_abs=2.583675086e-05
+error layer=2 tensor=next l2=0.00102451363 max_abs=0.001725435257
+error layer=1 tensor=dx l2=0.00120909329 max_abs=2.811430022e-06
+error layer=1 tensor=dh1 l2=0.0008486594636 max_abs=7.318332791e-06
+error layer=1 tensor=dh3 l2=0.001167403781 max_abs=1.358333975e-05
+error layer=1 tensor=dw1 l2=0.0008277592569 max_abs=8.618086576e-05
+error layer=1 tensor=dw2 l2=0.00110659981 max_abs=0.0001164451241
+error layer=1 tensor=dw3 l2=0.001137516257 max_abs=0.0001419112086
+error layer=1 tensor=residual_dx l2=0.0009877012398 max_abs=4.259496927e-05
+error layer=1 tensor=next l2=0.001431555312 max_abs=0.008919715881
+error layer=0 tensor=dx l2=0.001217597119 max_abs=2.633663826e-06
+error layer=0 tensor=dh1 l2=0.0008427306309 max_abs=8.106231689e-06
+error layer=0 tensor=dh3 l2=0.001002025749 max_abs=9.43383202e-06
+error layer=0 tensor=dw1 l2=0.0008558212465 max_abs=6.184913218e-05
+error layer=0 tensor=dw2 l2=0.001218730943 max_abs=0.0002688989043
+error layer=0 tensor=dw3 l2=0.001010974742 max_abs=9.64589417e-05
+error layer=0 tensor=residual_dx l2=0.001050215176 max_abs=7.700547576e-05
+error layer=0 tensor=next l2=0.002745812174 max_abs=0.001671165228
+attention_layer=0 directional_rel=1.52483157e-05
+real_exact=6
+cases=192 passed=192 exact=192
+compiles=4 program_ms=1792.277959 result=PASS

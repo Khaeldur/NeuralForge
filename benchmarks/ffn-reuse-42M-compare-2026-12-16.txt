@@ -1,0 +1,293 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+dim=512 hidden=1376 layers=8 heads=8 seq=256 vocab=32000 ffn_params=16908288 compile_ms=3838.119791
+error layer=7 tensor=dx l2=0.001072363513 max_abs=2.166605555e-06
+error layer=7 tensor=dh1 l2=0.001083091278 max_abs=8.889124729e-06
+error layer=7 tensor=dh3 l2=0.0009429186315 max_abs=3.228720743e-06
+error layer=7 tensor=dw1 l2=0.001100276521 max_abs=7.108430145e-05
+error layer=7 tensor=dw2 l2=0.0009097976825 max_abs=3.357417881e-05
+error layer=7 tensor=dw3 l2=0.0009904026369 max_abs=3.422424197e-05
+error layer=7 tensor=residual_dx l2=0.0007666680563 max_abs=2.563669113e-06
+error layer=7 tensor=next l2=0.0006246555666 max_abs=0.01953315735
+attention_layer=7 directional_rel=4.46823325e-05
+error layer=6 tensor=dx l2=0.0009285321447 max_abs=1.108215656e-06
+error layer=6 tensor=dh1 l2=0.0007937162055 max_abs=4.595145583e-06
+error layer=6 tensor=dh3 l2=0.00094610357 max_abs=4.44916077e-06
+error layer=6 tensor=dw1 l2=0.0008444383958 max_abs=3.860983998e-05
+error layer=6 tensor=dw2 l2=0.001018392671 max_abs=1.603923738e-05
+error layer=6 tensor=dw3 l2=0.0009771062026 max_abs=2.560578287e-05
+error layer=6 tensor=residual_dx l2=0.0005741200094 max_abs=1.453387085e-06
+error layer=6 tensor=next l2=0.0005717211714 max_abs=0.04557800293
+error layer=5 tensor=dx l2=0.0009878790149 max_abs=1.262116712e-06
+error layer=5 tensor=dh1 l2=0.000814967153 max_abs=4.01539728e-06
+error layer=5 tensor=dh3 l2=0.001003720067 max_abs=2.46881973e-06
+error layer=5 tensor=dw1 l2=0.0008439819873 max_abs=2.632755786e-05
+error layer=5 tensor=dw2 l2=0.001026692621 max_abs=2.520345151e-05
+error layer=5 tensor=dw3 l2=0.001009275715 max_abs=3.422051668e-05
+error layer=5 tensor=residual_dx l2=0.0005864523052 max_abs=2.082437277e-06
+error layer=5 tensor=next l2=0.000585486737 max_abs=0.01962280273
+error layer=4 tensor=dx l2=0.00101472562 max_abs=1.572596375e-06
+error layer=4 tensor=dh1 l2=0.0008086015219 max_abs=2.321088687e-06
+error layer=4 tensor=dh3 l2=0.001034486025 max_abs=3.417022526e-06
+error layer=4 tensor=dw1 l2=0.0008245127657 max_abs=2.005137503e-05
+error layer=4 tensor=dw2 l2=0.001152679666 max_abs=2.556899562e-05
+error layer=4 tensor=dw3 l2=0.001043508684 max_abs=4.225224257e-05
+error layer=4 tensor=residual_dx l2=0.0006081441313 max_abs=2.927612513e-06
+error layer=4 tensor=next l2=0.0005919904394 max_abs=0.009845733643
+error layer=3 tensor=dx l2=0.001132919729 max_abs=1.164327841e-06
+error layer=3 tensor=dh1 l2=0.0008600413646 max_abs=2.619461156e-06
+error layer=3 tensor=dh3 l2=0.001167349814 max_abs=3.626104444e-06
+error layer=3 tensor=dw1 l2=0.0008544947687 max_abs=3.098323941e-05
+error layer=3 tensor=dw2 l2=0.00124411193 max_abs=2.304743975e-05
+error layer=3 tensor=dw3 l2=0.001159863355 max_abs=4.488695413e-05
+error layer=3 tensor=residual_dx l2=0.0006894621797 max_abs=3.155553713e-06
+error layer=3 tensor=next l2=0.000640321744 max_abs=0.02320098877
+error layer=2 tensor=dx l2=0.001167810645 max_abs=1.664535375e-06
+error layer=2 tensor=dh1 l2=0.0008685668086 max_abs=3.343913704e-06
+error layer=2 tensor=dh3 l2=0.001187508767 max_abs=3.441469744e-06
+error layer=2 tensor=dw1 l2=0.0008565684329 max_abs=2.247978409e-05
+error layer=2 tensor=dw2 l2=0.001143286066 max_abs=0.0001317635179
+error layer=2 tensor=dw3 l2=0.001202535619 max_abs=4.789698869e-05
+error layer=2 tensor=residual_dx l2=0.0007481542927 max_abs=6.483867764e-06
+error layer=2 tensor=next l2=0.00085680415 max_abs=0.06574249268
+error layer=1 tensor=dx l2=0.00118309164 max_abs=1.702457666e-06
+error layer=1 tensor=dh1 l2=0.0008742095477 max_abs=3.199616913e-06
+error layer=1 tensor=dh3 l2=0.001163309626 max_abs=3.623659723e-06
+error layer=1 tensor=dw1 l2=0.0008662364805 max_abs=2.478249371e-05
+error layer=1 tensor=dw2 l2=0.001254516409 max_abs=6.790086627e-05
+error layer=1 tensor=dw3 l2=0.001177930322 max_abs=3.63457948e-05
+error layer=1 tensor=residual_dx l2=0.0008457433744 max_abs=9.504146874e-06
+error layer=1 tensor=next l2=0.001089172623 max_abs=0.004330158234
+error layer=0 tensor=dx l2=0.001055941943 max_abs=1.841690391e-06
+error layer=0 tensor=dh1 l2=0.0008641589254 max_abs=4.258472472e-06
+error layer=0 tensor=dh3 l2=0.001009841191 max_abs=6.771530025e-06
+error layer=0 tensor=dw1 l2=0.0008728777954 max_abs=2.682767808e-05
+error layer=0 tensor=dw2 l2=0.001209736848 max_abs=0.0001128092408
+error layer=0 tensor=dw3 l2=0.001017168018 max_abs=4.118494689e-05
+error layer=0 tensor=residual_dx l2=0.0009442818114 max_abs=3.471411765e-05
+error layer=0 tensor=next l2=0.001926927518 max_abs=0.004081487656
+attention_layer=0 directional_rel=2.00856687e-05
+real_exact=8
+evaluation round=1 windows=1
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=0 mode=last16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=1 mode=last16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=2 mode=last16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=3 mode=last16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=4 mode=last16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=5 mode=last16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=6 mode=last16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+choice id=7 mode=last16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=1 windows=1 base_ms=933.824459 reuse_ms=915.591709
+evaluation round=1 windows=10
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=0 mode=last16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=1 mode=last16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=2 mode=last16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=3 mode=last16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=4 mode=last16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=5 mode=last16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=6 mode=last16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+choice id=7 mode=last16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=1 windows=10 base_ms=720.423750 reuse_ms=706.345250
+evaluation round=2 windows=1
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=0 mode=last16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=1 mode=last16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=2 mode=last16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=3 mode=last16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=4 mode=last16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=5 mode=last16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=6 mode=last16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+choice id=7 mode=last16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=2 windows=1 base_ms=930.866334 reuse_ms=936.310876
+evaluation round=2 windows=10
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=0 mode=last16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=1 mode=last16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=2 mode=last16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=3 mode=last16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=4 mode=last16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=5 mode=last16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=6 mode=last16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+choice id=7 mode=last16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=2 windows=10 base_ms=722.586459 reuse_ms=711.010375
+evaluation round=3 windows=1
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=0 mode=last16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=1 mode=last16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=2 mode=last16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=3 mode=last16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=4 mode=last16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=5 mode=last16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=6 mode=last16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+choice id=7 mode=last16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=3 windows=1 base_ms=927.656960 reuse_ms=921.539417
+evaluation round=3 windows=10
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=0 mode=last16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=1 mode=last16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=2 mode=last16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=3 mode=last16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=4 mode=last16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=5 mode=last16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=6 mode=last16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+choice id=7 mode=last16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=3 windows=10 base_ms=736.040791 reuse_ms=716.584667
+evaluation round=4 windows=1
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=0 mode=last16 correct=1 logp_yes=-2.020372079 logp_no=-7.106766181
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=1 mode=last16 correct=1 logp_yes=-3.570752533 logp_no=-8.301708542
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=2 mode=last16 correct=1 logp_yes=-0.814315111 logp_no=-2.321992189
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=3 mode=last16 correct=1 logp_yes=-1.784313742 logp_no=-7.429429118
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=4 mode=last16 correct=1 logp_yes=-6.242059712 logp_no=-10.656880383
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=5 mode=last16 correct=1 logp_yes=-3.517445623 logp_no=-12.173475324
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=6 mode=last16 correct=0 logp_yes=-47.015661648 logp_no=-26.766178053
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+choice id=7 mode=last16 correct=0 logp_yes=-26.922733978 logp_no=-24.980735678
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=4 windows=1 base_ms=948.677459 reuse_ms=915.406290
+evaluation round=4 windows=10
+choice id=0 mode=dyband16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=0 mode=last16 correct=1 logp_yes=-2.017155800 logp_no=-7.178004928
+choice id=1 mode=dyband16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=1 mode=last16 correct=1 logp_yes=-3.614053104 logp_no=-8.351788935
+choice id=2 mode=dyband16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=2 mode=last16 correct=1 logp_yes=-0.828413113 logp_no=-2.330958470
+choice id=3 mode=dyband16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=3 mode=last16 correct=1 logp_yes=-1.788903830 logp_no=-7.440225241
+choice id=4 mode=dyband16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=4 mode=last16 correct=1 logp_yes=-6.228874806 logp_no=-10.668896321
+choice id=5 mode=dyband16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=5 mode=last16 correct=1 logp_yes=-3.535160263 logp_no=-12.278756340
+choice id=6 mode=dyband16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=6 mode=last16 correct=0 logp_yes=-47.069851501 logp_no=-26.826410638
+choice id=7 mode=dyband16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+choice id=7 mode=last16 correct=0 logp_yes=-26.922773733 logp_no=-25.003871146
+generation id=0 mode=dyband16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=0 mode=last16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=dyband16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=1 mode=last16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-4446-263-4802-29892
+generation id=2 mode=dyband16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=2 mode=last16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-1018-304-17346
+generation id=3 mode=dyband16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+generation id=3 mode=last16 tokens=365-2354-29889-365-2354-18012-304-1708-411-902-304-952-322-17545-343-11770
+complete round=4 windows=10 base_ms=719.669042 reuse_ms=711.252750
+compiles=4 program_ms=39463.596750 result=PASS

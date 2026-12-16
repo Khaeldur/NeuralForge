@@ -1,0 +1,19 @@
+name,D,H,L,Q,K,A,V,tied,qk_norm,source
+Qwen3 0.6B,1024,3072,28,16,8,128,151936,1,1,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+TinyLlama 1.1B Chat v1.0,2048,5632,22,32,4,64,32000,0,0,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+Llama 3.2 1B,2048,8192,16,32,8,64,128256,1,0,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+SmolLM2 1.7B,2048,8192,24,32,32,64,49152,1,0,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+Qwen3 1.7B,2048,6144,28,16,8,128,151936,1,1,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Llama 3.2 3B,3072,8192,28,24,8,128,128256,1,0,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Qwen3 4B,2560,9728,36,32,8,128,151936,1,1,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Mistral 7B v0.3,4096,14336,32,32,8,128,32768,0,0,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Llama 3.1 8B,4096,14336,32,32,8,128,128256,0,0,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Ministral 8B 2410,4096,12288,36,32,8,128,131072,0,0,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Qwen3 8B,4096,12288,36,32,8,128,151936,0,1,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Mistral NeMo 12B,5120,14336,40,32,8,128,131072,0,0,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Qwen3 14B,5120,17408,40,40,8,128,151936,0,1,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Mistral Small 24B 2501,5120,32768,40,32,8,128,131072,0,0,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Qwen3 32B,5120,25600,64,64,8,128,151936,0,1,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Llama 3.1 70B,8192,28672,80,64,8,128,128256,0,0,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Mistral Large 2411,12288,28672,88,96,8,128,32768,0,0,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Llama 3.1 405B Instruct,16384,53248,126,128,8,128,128256,0,0,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json

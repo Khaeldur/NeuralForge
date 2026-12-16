@@ -1,0 +1,29 @@
+window=0 offset=0 split=train
+window=1 offset=2219 split=train
+window=2 offset=4193 split=train
+window=3 offset=6215 split=train
+window=4 offset=8395 split=train
+window=5 offset=10412 split=train
+window=6 offset=12481 split=train
+window=7 offset=14476 split=train
+window=8 offset=16399 split=train
+window=9 offset=18466 split=train
+window=10 offset=20572 split=train
+window=11 offset=22589 split=train
+window=12 offset=10329575 split=eval
+window=13 offset=10331651 split=eval
+window=14 offset=10333638 split=eval
+window=15 offset=10335736 split=eval
+resume step=0 nll=0.6619872132 correct=797 eval_ms=196.942124
+choice id=0 mode=shared16 correct=1 logp_yes=-3.142409358 logp_no=-8.340208282
+choice id=1 mode=shared16 correct=1 logp_yes=-6.203695608 logp_no=-9.201755112
+choice id=2 mode=shared16 correct=1 logp_yes=-1.451191590 logp_no=-4.821084664
+choice id=3 mode=shared16 correct=1 logp_yes=-1.088709418 logp_no=-8.245621268
+choice id=4 mode=shared16 correct=1 logp_yes=-1.122363670 logp_no=-5.016048058
+choice id=5 mode=shared16 correct=1 logp_yes=-3.156983962 logp_no=-14.691739669
+choice id=6 mode=shared16 correct=0 logp_yes=-37.581154103 logp_no=-25.431009761
+choice id=7 mode=shared16 correct=0 logp_yes=-28.861423013 logp_no=-24.450504624
+generation id=0 mode=shared16 tokens=18012-304-1708-5377-297-278-6575-845-457-29889-3118-2462-29892-1183-4446-263
+generation id=1 mode=shared16 tokens=304-1708-411-670-304-29891-18647-29889-3118-2462-29892-540-1476-263-4802-29892
+generation id=2 mode=shared16 tokens=19372-29889-2688-1925-697-2908-373-2246-310-1790-2908-29889-2688-526-9796-29889
+generation id=3 mode=shared16 tokens=365-2354-29889-2296-750-263-4802-29892-4964-6592-393-1183-18012-304-8709-297

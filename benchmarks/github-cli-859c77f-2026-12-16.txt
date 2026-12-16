@@ -1,0 +1,7 @@
+  Model: dim=768 hidden=2048 layers=12 heads=12 vocab=32000 seq=1024
+  Loaded pretrained weights
+Compiling forward kernels for benchmark...
+Running 12 forward passes...
+real 8.12
+user 0.49
+sys 0.47

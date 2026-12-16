@@ -1,0 +1,824 @@
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=1 loss_scale=1
+pair=1 seed=42 fd_max_abs=1.61832002e-06
+weight dW1 A first_l2=0.000907642162 worst_l2=0.000913337362 max_abs=0.0212659836 sum_l2=0.000910926453 sum_max_abs=0.0500297546 PASS
+weight dW2 A first_l2=0.000967110877 worst_l2=0.000969929402 max_abs=0.0328788757 sum_l2=0.000967021954 sum_max_abs=0.0824813843 PASS
+weight dW3 A first_l2=0.00102914596 worst_l2=0.00102989482 max_abs=0.0222415924 sum_l2=0.00102628901 sum_max_abs=0.0604400635 PASS
+weight dW1 B first_l2=0.000905417489 worst_l2=0.000914529935 max_abs=0.022652626 sum_l2=0.000910501161 sum_max_abs=0.0519351959 PASS
+weight dW2 B first_l2=0.000974060469 worst_l2=0.000974060469 max_abs=0.0326385498 sum_l2=0.000965836646 sum_max_abs=0.0843200684 PASS
+weight dW3 B first_l2=0.00102400634 worst_l2=0.00102841215 max_abs=0.0220479965 sum_l2=0.00102322242 sum_max_abs=0.0596113205 PASS
+gradient fused dx_ffn A_l2=0.00118817365 B_l2=0.0011862643 first_B_l2=0.0011716929 max_abs=0.00308787823 delta_l2=0.00118590623 min_change_rms=0.69909976 PASS
+gradient fused dh1 A_l2=0.0008670685 B_l2=0.000867718007 first_B_l2=0.000858745277 max_abs=0.00544118881 delta_l2=0.00086652039 min_change_rms=0.307698929 PASS
+gradient fused dh3 A_l2=0.000988496896 B_l2=0.000987188221 first_B_l2=0.000983501798 max_abs=0.00519824028 delta_l2=0.00098788887 min_change_rms=0.296899427 PASS
+pair=2 seed=43 fd_max_abs=1.77475149e-06
+weight dW1 A first_l2=0.000911958509 worst_l2=0.000914810498 max_abs=0.0212489367 sum_l2=0.0009100008 sum_max_abs=0.0568885803 PASS
+weight dW2 A first_l2=0.000967819493 worst_l2=0.000967819493 max_abs=0.0335993767 sum_l2=0.000965134488 sum_max_abs=0.0869560242 PASS
+weight dW3 A first_l2=0.00102830511 worst_l2=0.00103018896 max_abs=0.0220966339 sum_l2=0.00102701703 sum_max_abs=0.055059433 PASS
+weight dW1 B first_l2=0.000907859074 worst_l2=0.000911230629 max_abs=0.0197725296 sum_l2=0.000908394939 sum_max_abs=0.0508594513 PASS
+weight dW2 B first_l2=0.000969971665 worst_l2=0.000969971665 max_abs=0.0371437073 sum_l2=0.000965348467 sum_max_abs=0.0854263306 PASS
+weight dW3 B first_l2=0.00102853543 worst_l2=0.00102853543 max_abs=0.0246868134 sum_l2=0.00102494817 sum_max_abs=0.057972908 PASS
+gradient fused dx_ffn A_l2=0.00118838192 B_l2=0.00118471214 first_B_l2=0.00117695956 max_abs=0.00307536125 delta_l2=0.00118496979 min_change_rms=0.696783853 PASS
+gradient fused dh1 A_l2=0.00086886441 B_l2=0.000864257124 first_B_l2=0.00086245932 max_abs=0.00611615181 delta_l2=0.000866132727 min_change_rms=0.306177761 PASS
+gradient fused dh3 A_l2=0.000989170753 B_l2=0.000985516359 first_B_l2=0.000985516359 max_abs=0.00501775742 delta_l2=0.000987366355 min_change_rms=0.296269894 PASS
+pair=3 seed=44 fd_max_abs=1.34601523e-06
+weight dW1 A first_l2=0.000908391882 worst_l2=0.000914808433 max_abs=0.0224914551 sum_l2=0.000908511116 sum_max_abs=0.0516219139 PASS
+weight dW2 A first_l2=0.000969214496 worst_l2=0.000970201956 max_abs=0.0352058411 sum_l2=0.000967300697 sum_max_abs=0.0827178955 PASS
+weight dW3 A first_l2=0.00103450367 worst_l2=0.00103450367 max_abs=0.0232410431 sum_l2=0.00102686888 sum_max_abs=0.0624241829 PASS
+weight dW1 B first_l2=0.00091177 worst_l2=0.000913867793 max_abs=0.0220975876 sum_l2=0.000909794732 sum_max_abs=0.0547494888 PASS
+weight dW2 B first_l2=0.000969273092 worst_l2=0.000971353537 max_abs=0.0322990417 sum_l2=0.000966935177 sum_max_abs=0.0851345062 PASS
+weight dW3 B first_l2=0.00102590305 worst_l2=0.00103061752 max_abs=0.0225286484 sum_l2=0.00102648431 sum_max_abs=0.0581607819 PASS
+gradient fused dx_ffn A_l2=0.0011862075 B_l2=0.00119050848 first_B_l2=0.0011846939 max_abs=0.00307452679 delta_l2=0.00118869702 min_change_rms=0.69686373 PASS
+gradient fused dh1 A_l2=0.000866936702 B_l2=0.000867694453 first_B_l2=0.000864177539 max_abs=0.00641274452 delta_l2=0.000866141869 min_change_rms=0.306902716 PASS
+gradient fused dh3 A_l2=0.000991887595 B_l2=0.000989987527 first_B_l2=0.000983947122 max_abs=0.00523543358 delta_l2=0.000987141786 min_change_rms=0.29714512 PASS
+pair=4 seed=45 fd_max_abs=1.14627221e-06
+weight dW1 A first_l2=0.000913423195 worst_l2=0.000913423195 max_abs=0.0207653046 sum_l2=0.000907163105 sum_max_abs=0.0532779694 PASS
+weight dW2 A first_l2=0.000973368259 worst_l2=0.000973368259 max_abs=0.0352859497 sum_l2=0.000966567405 sum_max_abs=0.0874786377 PASS
+weight dW3 A first_l2=0.00103574957 worst_l2=0.00103574957 max_abs=0.0225696564 sum_l2=0.00102627152 sum_max_abs=0.0544009209 PASS
+weight dW1 B first_l2=0.000904271122 worst_l2=0.000911359095 max_abs=0.0201048851 sum_l2=0.000908399982 sum_max_abs=0.0600662231 PASS
+weight dW2 B first_l2=0.000967569972 worst_l2=0.000967569972 max_abs=0.034324646 sum_l2=0.000965858441 sum_max_abs=0.0971260071 PASS
+weight dW3 B first_l2=0.00102462372 worst_l2=0.00102755829 max_abs=0.0257253647 sum_l2=0.00102471733 sum_max_abs=0.0624275208 PASS
+gradient fused dx_ffn A_l2=0.00118863629 B_l2=0.00118346563 first_B_l2=0.00117524508 max_abs=0.00313442945 delta_l2=0.00118371106 min_change_rms=0.70194917 PASS
+gradient fused dh1 A_l2=0.000866523415 B_l2=0.00086430713 first_B_l2=0.000857142791 max_abs=0.00532317162 delta_l2=0.000863106815 min_change_rms=0.308807101 PASS
+gradient fused dh3 A_l2=0.000993413307 B_l2=0.000985863266 first_B_l2=0.000982814987 max_abs=0.00532150269 delta_l2=0.000988112155 min_change_rms=0.299111378 PASS
+pair=5 seed=46 fd_max_abs=1.2288397e-06
+weight dW1 A first_l2=0.000911795523 worst_l2=0.000914466572 max_abs=0.0221004486 sum_l2=0.0009116966 sum_max_abs=0.0525121689 PASS
+weight dW2 A first_l2=0.000968105241 worst_l2=0.000970717986 max_abs=0.0334949493 sum_l2=0.000967800414 sum_max_abs=0.0854377747 PASS
+weight dW3 A first_l2=0.00102504699 worst_l2=0.00102818321 max_abs=0.0232114792 sum_l2=0.00102567948 sum_max_abs=0.0552959442 PASS
+weight dW1 B first_l2=0.000909514253 worst_l2=0.000911769374 max_abs=0.0228757858 sum_l2=0.000909935911 sum_max_abs=0.055700779 PASS
+weight dW2 B first_l2=0.000963908542 worst_l2=0.000970589024 max_abs=0.034529686 sum_l2=0.000965941444 sum_max_abs=0.0920920372 PASS
+weight dW3 B first_l2=0.00103032903 worst_l2=0.00103032903 max_abs=0.0228424072 sum_l2=0.0010266364 sum_max_abs=0.0550689697 PASS
+gradient fused dx_ffn A_l2=0.00118612813 B_l2=0.00118688135 first_B_l2=0.00117879603 max_abs=0.00307659805 delta_l2=0.00118326928 min_change_rms=0.699669452 PASS
+gradient fused dh1 A_l2=0.000867373086 B_l2=0.000864911487 first_B_l2=0.000861706871 max_abs=0.00660514832 delta_l2=0.000866219008 min_change_rms=0.307656691 PASS
+gradient fused dh3 A_l2=0.000986429535 B_l2=0.000988945692 first_B_l2=0.000988247247 max_abs=0.00497961044 delta_l2=0.000986968796 min_change_rms=0.297324262 PASS
+pair=6 seed=47 fd_max_abs=1.2848956e-06
+weight dW1 A first_l2=0.000907306868 worst_l2=0.000914985284 max_abs=0.0215435028 sum_l2=0.000908104627 sum_max_abs=0.0530481339 PASS
+weight dW2 A first_l2=0.000965877811 worst_l2=0.000969244429 max_abs=0.0351810455 sum_l2=0.000965603534 sum_max_abs=0.0906715393 PASS
+weight dW3 A first_l2=0.00102270191 worst_l2=0.00102672778 max_abs=0.0232982635 sum_l2=0.00102344439 sum_max_abs=0.060503006 PASS
+weight dW1 B first_l2=0.000907126389 worst_l2=0.000914619596 max_abs=0.0209932327 sum_l2=0.000909394227 sum_max_abs=0.0538444519 PASS
+weight dW2 B first_l2=0.000970853519 worst_l2=0.000970853519 max_abs=0.0344238281 sum_l2=0.000964982745 sum_max_abs=0.0866518021 PASS
+weight dW3 B first_l2=0.00102401238 worst_l2=0.0010291201 max_abs=0.0214700699 sum_l2=0.00102403839 sum_max_abs=0.0568714142 PASS
+gradient fused dx_ffn A_l2=0.00118527201 B_l2=0.00118551684 first_B_l2=0.00118060695 max_abs=0.00316494703 delta_l2=0.00118156663 min_change_rms=0.700478037 PASS
+gradient fused dh1 A_l2=0.000867721663 B_l2=0.000868490186 first_B_l2=0.000861119118 max_abs=0.00536561012 delta_l2=0.000864349959 min_change_rms=0.30755803 PASS
+gradient fused dh3 A_l2=0.000985981498 B_l2=0.000987905973 first_B_l2=0.000982797438 max_abs=0.00521397591 delta_l2=0.000986579434 min_change_rms=0.298365829 PASS
+chain_compiles=4
+result=PASS program_ms=4442.242
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=256 loss_scale=1
+pair=1 seed=42 fd_max_abs=6.32156257e-09
+weight dW1 A first_l2=0.169899665 worst_l2=0.170492965 max_abs=0.0144520346 sum_l2=0.169737245 sum_max_abs=0.0392368808 FAIL
+weight dW2 A first_l2=0.00442057112 worst_l2=0.00444589485 max_abs=0.000524938107 sum_l2=0.00442458612 sum_max_abs=0.001486063 PASS
+weight dW3 A first_l2=0.16972105 worst_l2=0.172013849 max_abs=0.0143374633 sum_l2=0.170154532 sum_max_abs=0.0382667826 FAIL
+weight dW1 B first_l2=0.168818122 worst_l2=0.170777249 max_abs=0.0140397009 sum_l2=0.169984968 sum_max_abs=0.0360150971 FAIL
+weight dW2 B first_l2=0.00444486431 worst_l2=0.00444486431 max_abs=0.000529708341 sum_l2=0.00442738721 sum_max_abs=0.00149822235 PASS
+weight dW3 B first_l2=0.169405795 worst_l2=0.170763504 max_abs=0.0143672975 sum_l2=0.169958564 sum_max_abs=0.0361288488 FAIL
+gradient fused dx_ffn A_l2=0.30132257 B_l2=0.301174234 first_B_l2=0.297843128 max_abs=0.0030249086 delta_l2=0.301381149 min_change_rms=0.00262737924 FAIL
+gradient fused dh1 A_l2=0.170511746 B_l2=0.170697237 first_B_l2=0.168886917 max_abs=0.00300724246 delta_l2=0.170449401 min_change_rms=0.00118944222 FAIL
+gradient fused dh3 A_l2=0.171832686 B_l2=0.170596614 first_B_l2=0.169251413 max_abs=0.00315491389 delta_l2=0.170590556 min_change_rms=0.00114867544 FAIL
+pair=2 seed=43 fd_max_abs=6.93262303e-09
+weight dW1 A first_l2=0.169484765 worst_l2=0.170503302 max_abs=0.0149003007 sum_l2=0.169654744 sum_max_abs=0.0369580314 FAIL
+weight dW2 A first_l2=0.00445902036 worst_l2=0.00447268812 max_abs=0.000539116561 sum_l2=0.00445490982 sum_max_abs=0.00149206817 PASS
+weight dW3 A first_l2=0.169953646 worst_l2=0.171136669 max_abs=0.0149585847 sum_l2=0.169748508 sum_max_abs=0.0353446007 FAIL
+weight dW1 B first_l2=0.169235258 worst_l2=0.171416564 max_abs=0.0164112765 sum_l2=0.169778005 sum_max_abs=0.0417023674 FAIL
+weight dW2 B first_l2=0.00445514391 worst_l2=0.00448541166 max_abs=0.000511454418 sum_l2=0.00446344444 sum_max_abs=0.00143058226 PASS
+weight dW3 B first_l2=0.169989023 worst_l2=0.171660488 max_abs=0.0136481039 sum_l2=0.16955804 sum_max_abs=0.0354022682 FAIL
+gradient fused dx_ffn A_l2=0.303171811 B_l2=0.302104174 first_B_l2=0.300524037 max_abs=0.00352129503 delta_l2=0.302231483 min_change_rms=0.0026158694 FAIL
+gradient fused dh1 A_l2=0.170373665 B_l2=0.171064012 first_B_l2=0.169291072 max_abs=0.00287244376 delta_l2=0.170610249 min_change_rms=0.00118361781 FAIL
+gradient fused dh3 A_l2=0.170978953 B_l2=0.171341665 first_B_l2=0.16983094 max_abs=0.00293456845 delta_l2=0.170871152 min_change_rms=0.00114605074 FAIL
+pair=3 seed=44 fd_max_abs=5.25787198e-09
+weight dW1 A first_l2=0.169691338 worst_l2=0.170630876 max_abs=0.0137531962 sum_l2=0.169290917 sum_max_abs=0.0397929549 FAIL
+weight dW2 A first_l2=0.00444547808 worst_l2=0.00446083704 max_abs=0.000528254546 sum_l2=0.00443965155 sum_max_abs=0.00148963928 PASS
+weight dW3 A first_l2=0.169361272 worst_l2=0.170436444 max_abs=0.0145573523 sum_l2=0.169492177 sum_max_abs=0.0389949307 FAIL
+weight dW1 B first_l2=0.168750845 worst_l2=0.170922513 max_abs=0.0144148469 sum_l2=0.16916458 sum_max_abs=0.0377276894 FAIL
+weight dW2 B first_l2=0.00443565439 worst_l2=0.00446213222 max_abs=0.000509848818 sum_l2=0.00443704549 sum_max_abs=0.00147408433 PASS
+weight dW3 B first_l2=0.169099993 worst_l2=0.170336752 max_abs=0.0147004351 sum_l2=0.169474525 sum_max_abs=0.0382172037 FAIL
+gradient fused dx_ffn A_l2=0.301313267 B_l2=0.303350611 first_B_l2=0.299747818 max_abs=0.00315187615 delta_l2=0.301332025 min_change_rms=0.00261726162 FAIL
+gradient fused dh1 A_l2=0.170497853 B_l2=0.170701314 first_B_l2=0.168806025 max_abs=0.00291054416 delta_l2=0.170000465 min_change_rms=0.00118658508 FAIL
+gradient fused dh3 A_l2=0.170133177 B_l2=0.170428204 first_B_l2=0.169111974 max_abs=0.00347109394 delta_l2=0.169977525 min_change_rms=0.00114879224 FAIL
+pair=4 seed=45 fd_max_abs=4.47762582e-09
+weight dW1 A first_l2=0.169907635 worst_l2=0.170953734 max_abs=0.0144441836 sum_l2=0.16982506 sum_max_abs=0.0391329639 FAIL
+weight dW2 A first_l2=0.00442278667 worst_l2=0.00442278667 max_abs=0.000542114023 sum_l2=0.00440452764 sum_max_abs=0.00150328875 PASS
+weight dW3 A first_l2=0.1701288 worst_l2=0.170416954 max_abs=0.0146859307 sum_l2=0.169937758 sum_max_abs=0.0372463837 FAIL
+weight dW1 B first_l2=0.168855163 worst_l2=0.170719139 max_abs=0.014633982 sum_l2=0.169145587 sum_max_abs=0.038129203 FAIL
+weight dW2 B first_l2=0.00440927674 worst_l2=0.00441151361 max_abs=0.000552729703 sum_l2=0.00439508301 sum_max_abs=0.00156604499 PASS
+weight dW3 B first_l2=0.168884367 worst_l2=0.170817825 max_abs=0.0142864734 sum_l2=0.169268952 sum_max_abs=0.0365175456 FAIL
+gradient fused dx_ffn A_l2=0.301735452 B_l2=0.301601088 first_B_l2=0.29953492 max_abs=0.00309593836 delta_l2=0.300744152 min_change_rms=0.00263912112 FAIL
+gradient fused dh1 A_l2=0.17079683 B_l2=0.17083536 first_B_l2=0.168852923 max_abs=0.00287334202 delta_l2=0.170488738 min_change_rms=0.00119415674 FAIL
+gradient fused dh3 A_l2=0.170199478 B_l2=0.170749365 first_B_l2=0.168869664 max_abs=0.00323424186 delta_l2=0.170442481 min_change_rms=0.00115610085 FAIL
+pair=5 seed=46 fd_max_abs=4.80015506e-09
+weight dW1 A first_l2=0.169644918 worst_l2=0.170700014 max_abs=0.0148468362 sum_l2=0.170064694 sum_max_abs=0.0377470478 FAIL
+weight dW2 A first_l2=0.00442040399 worst_l2=0.00447596764 max_abs=0.000519119203 sum_l2=0.00443719109 sum_max_abs=0.00150953606 PASS
+weight dW3 A first_l2=0.16816111 worst_l2=0.170066922 max_abs=0.0151126301 sum_l2=0.169554154 sum_max_abs=0.0385168865 FAIL
+weight dW1 B first_l2=0.170342985 worst_l2=0.170342985 max_abs=0.0142222848 sum_l2=0.169480767 sum_max_abs=0.0418184325 FAIL
+weight dW2 B first_l2=0.0044174898 worst_l2=0.00445399668 max_abs=0.000530680642 sum_l2=0.00443138046 sum_max_abs=0.0015155375 PASS
+weight dW3 B first_l2=0.170628143 worst_l2=0.170628143 max_abs=0.0146374367 sum_l2=0.169492184 sum_max_abs=0.04012895 FAIL
+gradient fused dx_ffn A_l2=0.301475004 B_l2=0.301227392 first_B_l2=0.300358659 max_abs=0.00317680882 delta_l2=0.300881632 min_change_rms=0.0026268007 FAIL
+gradient fused dh1 A_l2=0.170411145 B_l2=0.170278632 first_B_l2=0.170278632 max_abs=0.00354513619 delta_l2=0.170260531 min_change_rms=0.00118940191 FAIL
+gradient fused dh3 A_l2=0.170007524 B_l2=0.170445844 first_B_l2=0.170192414 max_abs=0.00340384152 delta_l2=0.169945772 min_change_rms=0.00114964859 FAIL
+pair=6 seed=47 fd_max_abs=5.01912345e-09
+weight dW1 A first_l2=0.168345239 worst_l2=0.170187971 max_abs=0.0147761786 sum_l2=0.16926882 sum_max_abs=0.0393170249 FAIL
+weight dW2 A first_l2=0.0044169317 worst_l2=0.00443110511 max_abs=0.000505835284 sum_l2=0.00441320966 sum_max_abs=0.00150151551 PASS
+weight dW3 A first_l2=0.1687254 worst_l2=0.170138585 max_abs=0.0148313309 sum_l2=0.169151148 sum_max_abs=0.036330048 FAIL
+weight dW1 B first_l2=0.168845012 worst_l2=0.170314372 max_abs=0.0150764722 sum_l2=0.169607393 sum_max_abs=0.0413587242 FAIL
+weight dW2 B first_l2=0.00443797733 worst_l2=0.00443797733 max_abs=0.000540307723 sum_l2=0.00441314093 sum_max_abs=0.00152300298 PASS
+weight dW3 B first_l2=0.168843357 worst_l2=0.170242703 max_abs=0.0144565566 sum_l2=0.16938609 sum_max_abs=0.0360403489 FAIL
+gradient fused dx_ffn A_l2=0.301602426 B_l2=0.301273609 first_B_l2=0.298664016 max_abs=0.00313777395 delta_l2=0.300245481 min_change_rms=0.00263082347 FAIL
+gradient fused dh1 A_l2=0.170206049 B_l2=0.169946563 first_B_l2=0.168837241 max_abs=0.00320524443 delta_l2=0.16993608 min_change_rms=0.00118914403 FAIL
+gradient fused dh3 A_l2=0.16994245 B_l2=0.170203273 first_B_l2=0.168762625 max_abs=0.0032097591 delta_l2=0.16990487 min_change_rms=0.00115381034 FAIL
+chain_compiles=4
+result=FAIL program_ms=3957.777
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=65536 loss_scale=1
+pair=1 seed=42 fd_max_abs=2.46936038e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000334124081 sum_l2=1 sum_max_abs=0.000880217471 FAIL
+weight dW2 A first_l2=0.467584488 worst_l2=0.46943182 max_abs=0.000208958823 sum_l2=0.46793779 sum_max_abs=0.000614053453 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.000353749754 sum_l2=1 sum_max_abs=0.000858914689 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.000311558717 sum_l2=1 sum_max_abs=0.000920560036 FAIL
+weight dW2 B first_l2=0.469303909 worst_l2=0.469303909 max_abs=0.000256855987 sum_l2=0.468237929 sum_max_abs=0.000680955302 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000317167462 sum_l2=1 sum_max_abs=0.000933020958 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=3.96683718e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=8.8772882e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.61594492e-05 delta_l2=1 min_change_rms=0 FAIL
+pair=2 seed=43 fd_max_abs=2.70805587e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000308275747 sum_l2=1 sum_max_abs=0.000853447011 FAIL
+weight dW2 A first_l2=0.470095323 worst_l2=0.472213015 max_abs=0.000226555028 sum_l2=0.47002679 sum_max_abs=0.000653696246 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.000323232292 sum_l2=1 sum_max_abs=0.000845517439 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.000351831113 sum_l2=1 sum_max_abs=0.000867123017 FAIL
+weight dW2 B first_l2=0.469073475 worst_l2=0.47132605 max_abs=0.000242369264 sum_l2=0.469696217 sum_max_abs=0.000652296818 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000316555524 sum_l2=1 sum_max_abs=0.000857489998 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=3.74055089e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.08453226e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.97900429e-05 delta_l2=1 min_change_rms=0 FAIL
+pair=3 seed=44 fd_max_abs=2.05385624e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000313980825 sum_l2=1 sum_max_abs=0.000919920043 FAIL
+weight dW2 A first_l2=0.469732398 worst_l2=0.470638332 max_abs=0.000230117192 sum_l2=0.468307487 sum_max_abs=0.00063722115 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.00033334273 sum_l2=1 sum_max_abs=0.00087755837 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.000344389468 sum_l2=1 sum_max_abs=0.00100353966 FAIL
+weight dW2 B first_l2=0.468353442 worst_l2=0.470316369 max_abs=0.00020947454 sum_l2=0.468259154 sum_max_abs=0.000657087687 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000327140762 sum_l2=1 sum_max_abs=0.000830316159 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=3.90290879e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.10618406e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.3708361e-05 delta_l2=1 min_change_rms=0 FAIL
+pair=4 seed=45 fd_max_abs=1.74907258e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000322018779 sum_l2=1 sum_max_abs=0.000905187568 FAIL
+weight dW2 A first_l2=0.468316297 worst_l2=0.468645728 max_abs=0.000224366799 sum_l2=0.466060008 sum_max_abs=0.000590110532 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.000335152814 sum_l2=1 sum_max_abs=0.000873432611 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.00033965765 sum_l2=1 sum_max_abs=0.000980197452 FAIL
+weight dW2 B first_l2=0.466573358 worst_l2=0.467677034 max_abs=0.000222572024 sum_l2=0.466004036 sum_max_abs=0.000656955468 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000335442019 sum_l2=1 sum_max_abs=0.000900601619 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=3.93284754e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=6.99123193e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.31581895e-05 delta_l2=1 min_change_rms=0 FAIL
+pair=5 seed=46 fd_max_abs=1.87506057e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000335516466 sum_l2=1 sum_max_abs=0.000935086515 FAIL
+weight dW2 A first_l2=0.467059622 worst_l2=0.471247458 max_abs=0.000220027476 sum_l2=0.468395206 sum_max_abs=0.00061905515 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.000328111026 sum_l2=1 sum_max_abs=0.00090650015 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.000336591998 sum_l2=1 sum_max_abs=0.000862751389 FAIL
+weight dW2 B first_l2=0.466927497 worst_l2=0.470090852 max_abs=0.000217598179 sum_l2=0.468071899 sum_max_abs=0.000625540619 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000324024673 sum_l2=1 sum_max_abs=0.000876888633 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=4.10628672e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.12277542e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.57533562e-05 delta_l2=1 min_change_rms=0 FAIL
+pair=6 seed=47 fd_max_abs=1.9605951e-11
+weight dW1 A first_l2=1 worst_l2=1 max_abs=0.000360363512 sum_l2=1 sum_max_abs=0.00087698712 FAIL
+weight dW2 A first_l2=0.466977731 worst_l2=0.468642434 max_abs=0.00022503786 sum_l2=0.466707864 sum_max_abs=0.000653946074 FAIL
+weight dW3 A first_l2=1 worst_l2=1 max_abs=0.000332123687 sum_l2=1 sum_max_abs=0.00093118049 FAIL
+weight dW1 B first_l2=1 worst_l2=1 max_abs=0.000379784557 sum_l2=1 sum_max_abs=0.000942206534 FAIL
+weight dW2 B first_l2=0.469052756 worst_l2=0.469052756 max_abs=0.00021270728 sum_l2=0.466311413 sum_max_abs=0.000649193098 FAIL
+weight dW3 B first_l2=1 worst_l2=1 max_abs=0.000348165253 sum_l2=1 sum_max_abs=0.00088992744 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=1 max_abs=3.87254258e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.15583956e-05 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=1 max_abs=7.03832411e-05 delta_l2=1 min_change_rms=0 FAIL
+chain_compiles=4
+result=FAIL program_ms=3975.376
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=65536 loss_scale=256
+pair=1 seed=42 fd_max_abs=2.46936038e-11
+weight dW1 A first_l2=0.169899665 worst_l2=0.170492965 max_abs=5.64532602e-05 sum_l2=0.169737245 sum_max_abs=0.000153269066 FAIL
+weight dW2 A first_l2=0.00442057112 worst_l2=0.00444589485 max_abs=2.05053948e-06 sum_l2=0.00442458612 sum_max_abs=5.80493361e-06 PASS
+weight dW3 A first_l2=0.16972105 worst_l2=0.172013849 max_abs=5.6005716e-05 sum_l2=0.170154532 sum_max_abs=0.00014947962 FAIL
+weight dW1 B first_l2=0.168818122 worst_l2=0.170777249 max_abs=5.48425814e-05 sum_l2=0.169984968 sum_max_abs=0.000140683973 FAIL
+weight dW2 B first_l2=0.00444486431 worst_l2=0.00444486431 max_abs=2.06917321e-06 sum_l2=0.00442738721 sum_max_abs=5.85243106e-06 PASS
+weight dW3 B first_l2=0.169405795 worst_l2=0.170763504 max_abs=5.6122256e-05 sum_l2=0.169958564 sum_max_abs=0.000141128316 FAIL
+gradient fused dx_ffn A_l2=0.30132257 B_l2=0.301174234 first_B_l2=0.297843128 max_abs=1.18160492e-05 delta_l2=0.301381149 min_change_rms=1.02632002e-05 FAIL
+gradient fused dh1 A_l2=0.170511746 B_l2=0.170697237 first_B_l2=0.168886917 max_abs=1.17470408e-05 delta_l2=0.170449401 min_change_rms=4.64625868e-06 FAIL
+gradient fused dh3 A_l2=0.171832686 B_l2=0.170596614 first_B_l2=0.169251413 max_abs=1.23238824e-05 delta_l2=0.170590556 min_change_rms=4.48701345e-06 FAIL
+pair=2 seed=43 fd_max_abs=2.70805587e-11
+weight dW1 A first_l2=0.169484765 worst_l2=0.170503302 max_abs=5.82042994e-05 sum_l2=0.169654744 sum_max_abs=0.00014436731 FAIL
+weight dW2 A first_l2=0.00445902036 worst_l2=0.00447268812 max_abs=2.10592407e-06 sum_l2=0.00445490982 sum_max_abs=5.82839129e-06 PASS
+weight dW3 A first_l2=0.169953646 worst_l2=0.171136669 max_abs=5.84319714e-05 sum_l2=0.169748508 sum_max_abs=0.000138064846 FAIL
+weight dW1 B first_l2=0.169235258 worst_l2=0.171416564 max_abs=6.4106549e-05 sum_l2=0.169778005 sum_max_abs=0.000162899873 FAIL
+weight dW2 B first_l2=0.00445514391 worst_l2=0.00448541166 max_abs=1.99786882e-06 sum_l2=0.00446344444 sum_max_abs=5.58821193e-06 PASS
+weight dW3 B first_l2=0.169989023 worst_l2=0.171660488 max_abs=5.33129059e-05 sum_l2=0.16955804 sum_max_abs=0.00013829011 FAIL
+gradient fused dx_ffn A_l2=0.303171811 B_l2=0.302104174 first_B_l2=0.300524037 max_abs=1.37550587e-05 delta_l2=0.302231483 min_change_rms=1.02182398e-05 FAIL
+gradient fused dh1 A_l2=0.170373665 B_l2=0.171064012 first_B_l2=0.169291072 max_abs=1.12204834e-05 delta_l2=0.170610249 min_change_rms=4.62350707e-06 FAIL
+gradient fused dh3 A_l2=0.170978953 B_l2=0.171341665 first_B_l2=0.16983094 max_abs=1.1463158e-05 delta_l2=0.170871152 min_change_rms=4.47676071e-06 FAIL
+pair=3 seed=44 fd_max_abs=2.05385624e-11
+weight dW1 A first_l2=0.169691338 worst_l2=0.170630876 max_abs=5.37234228e-05 sum_l2=0.169290917 sum_max_abs=0.00015544123 FAIL
+weight dW2 A first_l2=0.00444547808 worst_l2=0.00446083704 max_abs=2.06349432e-06 sum_l2=0.00443965155 sum_max_abs=5.81890345e-06 PASS
+weight dW3 A first_l2=0.169361272 worst_l2=0.170436444 max_abs=5.68646574e-05 sum_l2=0.169492177 sum_max_abs=0.000152323948 FAIL
+weight dW1 B first_l2=0.168750845 worst_l2=0.170922513 max_abs=5.63079957e-05 sum_l2=0.16916458 sum_max_abs=0.000147373787 FAIL
+weight dW2 B first_l2=0.00443565439 worst_l2=0.00446213222 max_abs=1.99159695e-06 sum_l2=0.00443704549 sum_max_abs=5.75814192e-06 PASS
+weight dW3 B first_l2=0.169099993 worst_l2=0.170336752 max_abs=5.74235746e-05 sum_l2=0.169474525 sum_max_abs=0.000149285952 FAIL
+gradient fused dx_ffn A_l2=0.301313267 B_l2=0.303350611 first_B_l2=0.299747818 max_abs=1.23120162e-05 delta_l2=0.301332025 min_change_rms=1.02236782e-05 FAIL
+gradient fused dh1 A_l2=0.170497853 B_l2=0.170701314 first_B_l2=0.168806025 max_abs=1.13693131e-05 delta_l2=0.170000465 min_change_rms=4.63509798e-06 FAIL
+gradient fused dh3 A_l2=0.170133177 B_l2=0.170428204 first_B_l2=0.169111974 max_abs=1.35589607e-05 delta_l2=0.169977525 min_change_rms=4.48746969e-06 FAIL
+pair=4 seed=45 fd_max_abs=1.74907258e-11
+weight dW1 A first_l2=0.169907635 worst_l2=0.170953734 max_abs=5.6422592e-05 sum_l2=0.16982506 sum_max_abs=0.00015286314 FAIL
+weight dW2 A first_l2=0.00442278667 worst_l2=0.00442278667 max_abs=2.1176329e-06 sum_l2=0.00440452764 sum_max_abs=5.87222166e-06 PASS
+weight dW3 A first_l2=0.1701288 worst_l2=0.170416954 max_abs=5.73669167e-05 sum_l2=0.169937758 sum_max_abs=0.000145493686 FAIL
+weight dW1 B first_l2=0.168855163 worst_l2=0.170719139 max_abs=5.71639921e-05 sum_l2=0.169145587 sum_max_abs=0.000148942199 FAIL
+weight dW2 B first_l2=0.00440927674 worst_l2=0.00441151361 max_abs=2.1591004e-06 sum_l2=0.00439508301 sum_max_abs=6.11736323e-06 PASS
+weight dW3 B first_l2=0.168884367 worst_l2=0.170817825 max_abs=5.58065367e-05 sum_l2=0.169268952 sum_max_abs=0.000142646662 FAIL
+gradient fused dx_ffn A_l2=0.301735452 B_l2=0.301601088 first_B_l2=0.29953492 max_abs=1.20935092e-05 delta_l2=0.300744152 min_change_rms=1.03090669e-05 FAIL
+gradient fused dh1 A_l2=0.17079683 B_l2=0.17083536 first_B_l2=0.168852923 max_abs=1.12239923e-05 delta_l2=0.170488738 min_change_rms=4.66467477e-06 FAIL
+gradient fused dh3 A_l2=0.170199478 B_l2=0.170749365 first_B_l2=0.168869664 max_abs=1.26337573e-05 delta_l2=0.170442481 min_change_rms=4.51601895e-06 FAIL
+pair=5 seed=46 fd_max_abs=1.87506057e-11
+weight dW1 A first_l2=0.169644918 worst_l2=0.170700014 max_abs=5.7995454e-05 sum_l2=0.170064694 sum_max_abs=0.000147449406 FAIL
+weight dW2 A first_l2=0.00442040399 worst_l2=0.00447596764 max_abs=2.02780939e-06 sum_l2=0.00443719109 sum_max_abs=5.89662523e-06 PASS
+weight dW3 A first_l2=0.16816111 worst_l2=0.170066922 max_abs=5.90337113e-05 sum_l2=0.169554154 sum_max_abs=0.000150456588 FAIL
+weight dW1 B first_l2=0.170342985 worst_l2=0.170342985 max_abs=5.55557999e-05 sum_l2=0.169480767 sum_max_abs=0.000163353252 FAIL
+weight dW2 B first_l2=0.0044174898 worst_l2=0.00445399668 max_abs=2.07297126e-06 sum_l2=0.00443138046 sum_max_abs=5.92006836e-06 PASS
+weight dW3 B first_l2=0.170628143 worst_l2=0.170628143 max_abs=5.71774872e-05 sum_l2=0.169492184 sum_max_abs=0.000156753711 FAIL
+gradient fused dx_ffn A_l2=0.301475004 B_l2=0.301227392 first_B_l2=0.300358659 max_abs=1.24094095e-05 delta_l2=0.300881632 min_change_rms=1.02609402e-05 FAIL
+gradient fused dh1 A_l2=0.170411145 B_l2=0.170278632 first_B_l2=0.170278632 max_abs=1.38481882e-05 delta_l2=0.170260531 min_change_rms=4.64610119e-06 FAIL
+gradient fused dh3 A_l2=0.170007524 B_l2=0.170445844 first_B_l2=0.170192414 max_abs=1.32962559e-05 delta_l2=0.169945772 min_change_rms=4.49081481e-06 FAIL
+pair=6 seed=47 fd_max_abs=1.9605951e-11
+weight dW1 A first_l2=0.168345239 worst_l2=0.170187971 max_abs=5.77194478e-05 sum_l2=0.16926882 sum_max_abs=0.000153582128 FAIL
+weight dW2 A first_l2=0.0044169317 worst_l2=0.00443110511 max_abs=1.97591908e-06 sum_l2=0.00441320966 sum_max_abs=5.86529495e-06 PASS
+weight dW3 A first_l2=0.1687254 worst_l2=0.170138585 max_abs=5.79348862e-05 sum_l2=0.169151148 sum_max_abs=0.00014191425 FAIL
+weight dW1 B first_l2=0.168845012 worst_l2=0.170314372 max_abs=5.88924695e-05 sum_l2=0.169607393 sum_max_abs=0.000161557517 FAIL
+weight dW2 B first_l2=0.00443797733 worst_l2=0.00443797733 max_abs=2.11057704e-06 sum_l2=0.00441314093 sum_max_abs=5.9492304e-06 PASS
+weight dW3 B first_l2=0.168843357 worst_l2=0.170242703 max_abs=5.64709244e-05 sum_l2=0.16938609 sum_max_abs=0.000140782613 FAIL
+gradient fused dx_ffn A_l2=0.301602426 B_l2=0.301273609 first_B_l2=0.298664016 max_abs=1.22569295e-05 delta_l2=0.300245481 min_change_rms=1.02766542e-05 FAIL
+gradient fused dh1 A_l2=0.170206049 B_l2=0.169946563 first_B_l2=0.168837241 max_abs=1.25204861e-05 delta_l2=0.16993608 min_change_rms=4.64509387e-06 FAIL
+gradient fused dh3 A_l2=0.16994245 B_l2=0.170203273 first_B_l2=0.168762625 max_abs=1.25381215e-05 delta_l2=0.16990487 min_change_rms=4.50707163e-06 FAIL
+chain_compiles=4
+result=FAIL program_ms=4134.125
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=256 loss_scale=64
+pair=1 seed=42 fd_max_abs=6.32156257e-09
+weight dW1 A first_l2=0.00168841747 worst_l2=0.00169988334 max_abs=0.000140972435 sum_l2=0.00169090296 sum_max_abs=0.000368714333 PASS
+weight dW2 A first_l2=0.000967814773 worst_l2=0.000970680182 max_abs=0.000128433108 sum_l2=0.00096767754 sum_max_abs=0.000340431929 PASS
+weight dW3 A first_l2=0.00175265304 worst_l2=0.0017602049 max_abs=0.000143606216 sum_l2=0.00174975537 sum_max_abs=0.000396773219 PASS
+weight dW1 B first_l2=0.0016918614 worst_l2=0.00169988623 max_abs=0.000159103423 sum_l2=0.00169392348 sum_max_abs=0.000384428538 PASS
+weight dW2 B first_l2=0.000974486863 worst_l2=0.000974486863 max_abs=0.000127494335 sum_l2=0.000966647285 sum_max_abs=0.000338077545 PASS
+weight dW3 B first_l2=0.00174762055 worst_l2=0.00175704167 max_abs=0.000147351064 sum_l2=0.00174734782 sum_max_abs=0.000403940678 PASS
+gradient fused dx_ffn A_l2=0.00348629116 B_l2=0.00347350953 first_B_l2=0.00344213933 max_abs=3.64579901e-05 delta_l2=0.00347185034 min_change_rms=0.00273116961 PASS
+gradient fused dh1 A_l2=0.00167310632 B_l2=0.00167330266 first_B_l2=0.00166527166 max_abs=3.06814909e-05 delta_l2=0.00167348446 min_change_rms=0.00120201392 PASS
+gradient fused dh3 A_l2=0.00173510074 B_l2=0.00173212362 first_B_l2=0.00172401097 max_abs=3.34884971e-05 delta_l2=0.00173322678 min_change_rms=0.00115981993 PASS
+pair=2 seed=43 fd_max_abs=6.93262303e-09
+weight dW1 A first_l2=0.0016864814 worst_l2=0.00170495867 max_abs=0.000144783407 sum_l2=0.00169375319 sum_max_abs=0.000378292054 PASS
+weight dW2 A first_l2=0.000968546582 worst_l2=0.000968546582 max_abs=0.000126719475 sum_l2=0.000965714894 sum_max_abs=0.000337764621 PASS
+weight dW3 A first_l2=0.00175115845 worst_l2=0.00175274483 max_abs=0.000138612464 sum_l2=0.00174916217 sum_max_abs=0.000358864665 PASS
+weight dW1 B first_l2=0.00168485091 worst_l2=0.00170024004 max_abs=0.000147233717 sum_l2=0.00168636153 sum_max_abs=0.000376209617 PASS
+weight dW2 B first_l2=0.000970736613 worst_l2=0.000970736613 max_abs=0.000145092607 sum_l2=0.000966151023 sum_max_abs=0.000355614349 PASS
+weight dW3 B first_l2=0.001751532 worst_l2=0.00175359838 max_abs=0.000154491514 sum_l2=0.00174406694 sum_max_abs=0.000406111591 PASS
+gradient fused dx_ffn A_l2=0.00348537403 B_l2=0.00348646653 first_B_l2=0.00345760911 max_abs=3.45145818e-05 delta_l2=0.00348698156 min_change_rms=0.002722088 PASS
+gradient fused dh1 A_l2=0.00167808926 B_l2=0.00167312492 first_B_l2=0.00165956841 max_abs=3.15206125e-05 delta_l2=0.00167301848 min_change_rms=0.00119606167 PASS
+gradient fused dh3 A_l2=0.00172959787 B_l2=0.0017275452 first_B_l2=0.00172435406 max_abs=3.29231843e-05 delta_l2=0.00172751006 min_change_rms=0.00115736805 PASS
+pair=3 seed=44 fd_max_abs=5.25787198e-09
+weight dW1 A first_l2=0.00168353011 worst_l2=0.00169307789 max_abs=0.000164352357 sum_l2=0.00168406411 sum_max_abs=0.000379040837 PASS
+weight dW2 A first_l2=0.000969741727 worst_l2=0.000970589309 max_abs=0.000137522817 sum_l2=0.000967874933 sum_max_abs=0.000330343843 PASS
+weight dW3 A first_l2=0.00175227561 worst_l2=0.00175911493 max_abs=0.000155331567 sum_l2=0.0017496721 sum_max_abs=0.000386279076 PASS
+weight dW1 B first_l2=0.00169223778 worst_l2=0.001700944 max_abs=0.000149462372 sum_l2=0.00168906069 sum_max_abs=0.000389695168 PASS
+weight dW2 B first_l2=0.00097012394 worst_l2=0.000972068327 max_abs=0.000126168132 sum_l2=0.000967520232 sum_max_abs=0.000319905579 PASS
+weight dW3 B first_l2=0.00175145163 worst_l2=0.00175646601 max_abs=0.000161702745 sum_l2=0.00174880358 sum_max_abs=0.000365110114 PASS
+gradient fused dx_ffn A_l2=0.00347524061 B_l2=0.00349422002 first_B_l2=0.00346122396 max_abs=3.46063171e-05 delta_l2=0.00348536659 min_change_rms=0.00272240898 PASS
+gradient fused dh1 A_l2=0.00166759196 B_l2=0.00167376605 first_B_l2=0.00166503672 max_abs=3.06135044e-05 delta_l2=0.00166744821 min_change_rms=0.00119890383 PASS
+gradient fused dh3 A_l2=0.00173333913 B_l2=0.00173158985 first_B_l2=0.00172529057 max_abs=3.33571807e-05 delta_l2=0.00172996108 min_change_rms=0.00116078372 PASS
+pair=4 seed=45 fd_max_abs=4.47762582e-09
+weight dW1 A first_l2=0.0016924502 worst_l2=0.00169714597 max_abs=0.000152479857 sum_l2=0.0016876427 sum_max_abs=0.000373154879 PASS
+weight dW2 A first_l2=0.000973911534 worst_l2=0.000973911534 max_abs=0.000126153231 sum_l2=0.000967053599 sum_max_abs=0.000343029387 PASS
+weight dW3 A first_l2=0.00174951876 worst_l2=0.00175626065 max_abs=0.000142129138 sum_l2=0.00174571203 sum_max_abs=0.000426441431 PASS
+weight dW1 B first_l2=0.00168940625 worst_l2=0.00169917285 max_abs=0.000137376133 sum_l2=0.00168668531 sum_max_abs=0.000405434519 PASS
+weight dW2 B first_l2=0.000967992501 worst_l2=0.000968117643 max_abs=0.000133521855 sum_l2=0.000966412617 sum_max_abs=0.000379398465 PASS
+weight dW3 B first_l2=0.00174646943 worst_l2=0.00175805477 max_abs=0.000144873979 sum_l2=0.00174798182 sum_max_abs=0.000386137515 PASS
+gradient fused dx_ffn A_l2=0.00346531269 B_l2=0.00346923839 first_B_l2=0.00344756993 max_abs=3.56091186e-05 delta_l2=0.00346742355 min_change_rms=0.00274225507 PASS
+gradient fused dh1 A_l2=0.00167005122 B_l2=0.00167195532 first_B_l2=0.00166109376 max_abs=3.18146776e-05 delta_l2=0.00166467665 min_change_rms=0.00120633505 PASS
+gradient fused dh3 A_l2=0.00172893328 B_l2=0.00173331279 first_B_l2=0.00172307806 max_abs=4.22373414e-05 delta_l2=0.0017287181 min_change_rms=0.00116846995 PASS
+pair=5 seed=46 fd_max_abs=4.80015506e-09
+weight dW1 A first_l2=0.00169313747 worst_l2=0.00169948146 max_abs=0.000160604715 sum_l2=0.00169043123 sum_max_abs=0.000372909009 PASS
+weight dW2 A first_l2=0.000968530843 worst_l2=0.000971346895 max_abs=0.000130839646 sum_l2=0.000968481983 sum_max_abs=0.000333741307 PASS
+weight dW3 A first_l2=0.00174148549 worst_l2=0.00176021665 max_abs=0.000135919079 sum_l2=0.00174977819 sum_max_abs=0.000387986191 PASS
+weight dW1 B first_l2=0.00169564052 worst_l2=0.00169564052 max_abs=0.000152450055 sum_l2=0.00168930332 sum_max_abs=0.000368814915 PASS
+weight dW2 B first_l2=0.000964662424 worst_l2=0.000971360313 max_abs=0.000134881586 sum_l2=0.000966632923 sum_max_abs=0.000360688195 PASS
+weight dW3 B first_l2=0.00174738558 worst_l2=0.00175079242 max_abs=0.000145526603 sum_l2=0.00174677097 sum_max_abs=0.00037150085 PASS
+gradient fused dx_ffn A_l2=0.00347278011 B_l2=0.00347302699 first_B_l2=0.00346780917 max_abs=3.45014269e-05 delta_l2=0.0034684888 min_change_rms=0.00273339875 PASS
+gradient fused dh1 A_l2=0.00167280135 B_l2=0.00166951471 first_B_l2=0.00166918787 max_abs=2.98498198e-05 delta_l2=0.00166937232 min_change_rms=0.00120185513 PASS
+gradient fused dh3 A_l2=0.00173379711 B_l2=0.00172574718 first_B_l2=0.00172069605 max_abs=3.14079225e-05 delta_l2=0.00172592787 min_change_rms=0.00116148694 PASS
+pair=6 seed=47 fd_max_abs=5.01912345e-09
+weight dW1 A first_l2=0.0016892417 worst_l2=0.00169967309 max_abs=0.000142894685 sum_l2=0.00169348057 sum_max_abs=0.000393170863 PASS
+weight dW2 A first_l2=0.000966700124 worst_l2=0.000969938573 max_abs=0.000137425959 sum_l2=0.000966193303 sum_max_abs=0.000338926911 PASS
+weight dW3 A first_l2=0.0017384489 worst_l2=0.00175573213 max_abs=0.000138343079 sum_l2=0.00174389822 sum_max_abs=0.000413060188 PASS
+weight dW1 B first_l2=0.00167991616 worst_l2=0.00170036213 max_abs=0.000135321636 sum_l2=0.00168967917 sum_max_abs=0.000381127 PASS
+weight dW2 B first_l2=0.000971396454 worst_l2=0.000971396454 max_abs=0.000134468079 sum_l2=0.000965561361 sum_max_abs=0.000321503729 PASS
+weight dW3 B first_l2=0.00174023673 worst_l2=0.00175817337 max_abs=0.000154865906 sum_l2=0.00174689284 sum_max_abs=0.000390388072 PASS
+gradient fused dx_ffn A_l2=0.00348277224 B_l2=0.00347337641 first_B_l2=0.00343967854 max_abs=3.66618624e-05 delta_l2=0.00346550503 min_change_rms=0.0027364617 PASS
+gradient fused dh1 A_l2=0.00167323489 B_l2=0.00167328039 first_B_l2=0.00165650394 max_abs=3.05660069e-05 delta_l2=0.00167070151 min_change_rms=0.00120146311 PASS
+gradient fused dh3 A_l2=0.00173070242 B_l2=0.00173391051 first_B_l2=0.00171485772 max_abs=3.02353874e-05 delta_l2=0.00172984652 min_change_rms=0.00116554717 PASS
+chain_compiles=4
+result=PASS program_ms=4227.081
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=256 loss_scale=128
+pair=1 seed=42 fd_max_abs=6.32156257e-09
+weight dW1 A first_l2=0.00110221606 worst_l2=0.00110828017 max_abs=0.000104982406 sum_l2=0.00110418829 sum_max_abs=0.000268094242 PASS
+weight dW2 A first_l2=0.000967022094 worst_l2=0.000969909396 max_abs=0.000128433108 sum_l2=0.000967099365 sum_max_abs=0.00031837821 PASS
+weight dW3 A first_l2=0.00120091256 worst_l2=0.00120137449 max_abs=9.97986645e-05 sum_l2=0.00119595285 sum_max_abs=0.000254161656 PASS
+weight dW1 B first_l2=0.00109706461 worst_l2=0.00110680834 max_abs=9.13124532e-05 sum_l2=0.00110145175 sum_max_abs=0.000256917439 PASS
+weight dW2 B first_l2=0.00097409464 worst_l2=0.00097409464 max_abs=0.000127494335 sum_l2=0.000965775498 sum_max_abs=0.000329613686 PASS
+weight dW3 B first_l2=0.00119026532 worst_l2=0.00119717542 max_abs=0.000100813806 sum_l2=0.00119295274 sum_max_abs=0.000272102654 PASS
+gradient fused dx_ffn A_l2=0.00182493992 B_l2=0.00182118631 first_B_l2=0.00180196459 max_abs=1.80214411e-05 delta_l2=0.00182103248 min_change_rms=0.0027309749 PASS
+gradient fused dh1 A_l2=0.0010692332 B_l2=0.00106747287 first_B_l2=0.00105865665 max_abs=2.12546438e-05 delta_l2=0.00106661368 min_change_rms=0.00120197255 PASS
+gradient fused dh3 A_l2=0.00116664381 B_l2=0.0011623181 first_B_l2=0.00115564768 max_abs=2.20444053e-05 delta_l2=0.00116488514 min_change_rms=0.00115978109 PASS
+pair=2 seed=43 fd_max_abs=6.93262303e-09
+weight dW1 A first_l2=0.00110041902 worst_l2=0.00110863126 max_abs=0.000102482736 sum_l2=0.00110226622 sum_max_abs=0.000256661326 PASS
+weight dW2 A first_l2=0.000967799871 worst_l2=0.000967799871 max_abs=0.000131247565 sum_l2=0.000965173901 sum_max_abs=0.000332958996 PASS
+weight dW3 A first_l2=0.00119813366 worst_l2=0.00120368246 max_abs=9.75504518e-05 sum_l2=0.00119753132 sum_max_abs=0.00025331974 PASS
+weight dW1 B first_l2=0.00110045618 worst_l2=0.0011063256 max_abs=0.000102387741 sum_l2=0.00110196301 sum_max_abs=0.000240385532 PASS
+weight dW2 B first_l2=0.000970030556 worst_l2=0.000970030556 max_abs=0.000145092607 sum_l2=0.000965546388 sum_max_abs=0.000336557627 PASS
+weight dW3 B first_l2=0.00119802181 worst_l2=0.00120082589 max_abs=0.000102185644 sum_l2=0.00119485742 sum_max_abs=0.000267360359 PASS
+gradient fused dx_ffn A_l2=0.00182788081 B_l2=0.00182623302 first_B_l2=0.00181110947 max_abs=1.76497269e-05 delta_l2=0.00182682346 min_change_rms=0.00272189172 PASS
+gradient fused dh1 A_l2=0.00106830506 B_l2=0.00106714998 first_B_l2=0.00106293651 max_abs=2.42320821e-05 delta_l2=0.00106837714 min_change_rms=0.00119603359 PASS
+gradient fused dh3 A_l2=0.00116799459 B_l2=0.00116498381 first_B_l2=0.00116046683 max_abs=2.2075139e-05 delta_l2=0.00116523224 min_change_rms=0.00115732485 PASS
+pair=3 seed=44 fd_max_abs=5.25787198e-09
+weight dW1 A first_l2=0.00109851145 worst_l2=0.00110438224 max_abs=0.000100748613 sum_l2=0.00109954802 sum_max_abs=0.000231953338 PASS
+weight dW2 A first_l2=0.000969246513 worst_l2=0.00097012951 max_abs=0.000137522817 sum_l2=0.00096723956 sum_max_abs=0.000326558948 PASS
+weight dW3 A first_l2=0.00120116952 worst_l2=0.00120116952 max_abs=0.000100567937 sum_l2=0.00119685832 sum_max_abs=0.000287236646 PASS
+weight dW1 B first_l2=0.00110114499 worst_l2=0.00110725852 max_abs=9.76677984e-05 sum_l2=0.00110233492 sum_max_abs=0.00024805218 PASS
+weight dW2 B first_l2=0.000969193502 worst_l2=0.000971397931 max_abs=0.000126168132 sum_l2=0.000966989515 sum_max_abs=0.000334560871 PASS
+weight dW3 B first_l2=0.00119505702 worst_l2=0.00119911225 max_abs=0.000107164495 sum_l2=0.00119602265 sum_max_abs=0.00026468141 PASS
+gradient fused dx_ffn A_l2=0.00182386352 B_l2=0.00182612125 first_B_l2=0.00181733261 max_abs=1.82697549e-05 delta_l2=0.00182443873 min_change_rms=0.00272221648 PASS
+gradient fused dh1 A_l2=0.00106525986 B_l2=0.00106686108 first_B_l2=0.00106185767 max_abs=2.27699056e-05 delta_l2=0.00106465143 min_change_rms=0.00119886481 PASS
+gradient fused dh3 A_l2=0.00116454895 B_l2=0.00116529342 first_B_l2=0.00115937703 max_abs=2.04890966e-05 delta_l2=0.00116284357 min_change_rms=0.00116074849 PASS
+pair=4 seed=45 fd_max_abs=4.47762582e-09
+weight dW1 A first_l2=0.00110463806 worst_l2=0.00110463806 max_abs=9.45776701e-05 sum_l2=0.00109868241 sum_max_abs=0.000234272331 PASS
+weight dW2 A first_l2=0.000973352108 worst_l2=0.000973352108 max_abs=0.000137835741 sum_l2=0.00096675564 sum_max_abs=0.000337307341 PASS
+weight dW3 A first_l2=0.00120313665 worst_l2=0.00120313665 max_abs=0.00011121179 sum_l2=0.00119711989 sum_max_abs=0.000271089375 PASS
+weight dW1 B first_l2=0.00109724208 worst_l2=0.00110851472 max_abs=0.000122621655 sum_l2=0.00110103466 sum_max_abs=0.000249892473 PASS
+weight dW2 B first_l2=0.000967676628 worst_l2=0.000967676628 max_abs=0.000134080648 sum_l2=0.000965870438 sum_max_abs=0.000377014279 PASS
+weight dW3 B first_l2=0.00119594059 worst_l2=0.00119748127 max_abs=9.48905945e-05 sum_l2=0.00119263654 sum_max_abs=0.000266378716 PASS
+gradient fused dx_ffn A_l2=0.00182052253 B_l2=0.00181552368 first_B_l2=0.00180494797 max_abs=1.8694438e-05 delta_l2=0.00181404419 min_change_rms=0.0027420852 PASS
+gradient fused dh1 A_l2=0.00106445061 B_l2=0.00106867269 first_B_l2=0.00105949003 max_abs=2.2450462e-05 delta_l2=0.00106572347 min_change_rms=0.00120629477 PASS
+gradient fused dh3 A_l2=0.00116713088 B_l2=0.00116254389 first_B_l2=0.00115972056 max_abs=2.2820197e-05 delta_l2=0.00116307701 min_change_rms=0.0011684313 PASS
+pair=5 seed=46 fd_max_abs=4.80015506e-09
+weight dW1 A first_l2=0.00110394029 worst_l2=0.00110732362 max_abs=9.97632742e-05 sum_l2=0.00110406184 sum_max_abs=0.000269250013 PASS
+weight dW2 A first_l2=0.000968077001 worst_l2=0.000970757404 max_abs=0.000130839646 sum_l2=0.00096782033 sum_max_abs=0.000326111913 PASS
+weight dW3 A first_l2=0.00119522001 worst_l2=0.00120007861 max_abs=9.75225121e-05 sum_l2=0.00119591915 sum_max_abs=0.000297486782 PASS
+weight dW1 B first_l2=0.001105293 worst_l2=0.001105293 max_abs=9.69946705e-05 sum_l2=0.00110092871 sum_max_abs=0.00024099648 PASS
+weight dW2 B first_l2=0.000963886512 worst_l2=0.000970501285 max_abs=0.000134881586 sum_l2=0.000965949514 sum_max_abs=0.000358780846 PASS
+weight dW3 B first_l2=0.00119794357 worst_l2=0.00120093118 max_abs=0.00010484457 sum_l2=0.00119607579 sum_max_abs=0.000278368592 PASS
+gradient fused dx_ffn A_l2=0.00182137987 B_l2=0.0018230923 first_B_l2=0.0018165483 max_abs=2.02441588e-05 delta_l2=0.00181852252 min_change_rms=0.00273319009 PASS
+gradient fused dh1 A_l2=0.00106772254 B_l2=0.00106593837 first_B_l2=0.00106563355 max_abs=2.58013606e-05 delta_l2=0.00106684157 min_change_rms=0.00120180794 PASS
+gradient fused dh3 A_l2=0.00116615966 B_l2=0.00116516055 first_B_l2=0.00116016517 max_abs=2.57864594e-05 delta_l2=0.00116222646 min_change_rms=0.00116144013 PASS
+pair=6 seed=47 fd_max_abs=5.01912345e-09
+weight dW1 A first_l2=0.00109826899 worst_l2=0.00110346788 max_abs=9.76249576e-05 sum_l2=0.00110027206 sum_max_abs=0.000280410051 PASS
+weight dW2 A first_l2=0.000965898064 worst_l2=0.000969541133 max_abs=0.000137425959 sum_l2=0.000965635242 sum_max_abs=0.000358000398 PASS
+weight dW3 A first_l2=0.001191467 worst_l2=0.00119657597 max_abs=9.61050391e-05 sum_l2=0.00119120993 sum_max_abs=0.00025121402 PASS
+weight dW1 B first_l2=0.00109903464 worst_l2=0.00110550863 max_abs=0.00011370331 sum_l2=0.00110083313 sum_max_abs=0.000243123621 PASS
+weight dW2 B first_l2=0.00097084334 worst_l2=0.00097084334 max_abs=0.000134468079 sum_l2=0.000965110566 sum_max_abs=0.000342298299 PASS
+weight dW3 B first_l2=0.00119568834 worst_l2=0.00119779299 max_abs=0.000100579113 sum_l2=0.00119474354 sum_max_abs=0.000259928405 PASS
+gradient fused dx_ffn A_l2=0.00182054683 B_l2=0.00181735232 first_B_l2=0.00180463209 max_abs=1.85798854e-05 delta_l2=0.00181637257 min_change_rms=0.00273634661 PASS
+gradient fused dh1 A_l2=0.00106513812 B_l2=0.0010663801 first_B_l2=0.00106117214 max_abs=2.89902091e-05 delta_l2=0.00106499677 min_change_rms=0.00120141866 PASS
+gradient fused dh3 A_l2=0.00116147609 B_l2=0.00116327001 first_B_l2=0.00116007828 max_abs=2.01081857e-05 delta_l2=0.00116147592 min_change_rms=0.00116551536 PASS
+chain_compiles=4
+result=PASS program_ms=4088.558
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=256 loss_scale=256
+pair=1 seed=42 fd_max_abs=6.32156257e-09
+weight dW1 A first_l2=0.000907642162 worst_l2=0.000913337362 max_abs=8.30702484e-05 sum_l2=0.000910926453 sum_max_abs=0.000195428729 PASS
+weight dW2 A first_l2=0.000967110877 worst_l2=0.000969929402 max_abs=0.000128433108 sum_l2=0.000967021954 sum_max_abs=0.000322192907 PASS
+weight dW3 A first_l2=0.00102914596 worst_l2=0.00102989482 max_abs=8.68812203e-05 sum_l2=0.00102628901 sum_max_abs=0.000236093998 PASS
+weight dW1 B first_l2=0.000905417489 worst_l2=0.000914529935 max_abs=8.84868205e-05 sum_l2=0.000910501161 sum_max_abs=0.000202871859 PASS
+weight dW2 B first_l2=0.000974060469 worst_l2=0.000974060469 max_abs=0.000127494335 sum_l2=0.000965836646 sum_max_abs=0.000329375267 PASS
+weight dW3 B first_l2=0.00102400634 worst_l2=0.00102841215 max_abs=8.61249864e-05 sum_l2=0.00102322242 sum_max_abs=0.000232856721 PASS
+gradient fused dx_ffn A_l2=0.00118817365 B_l2=0.0011862643 first_B_l2=0.0011716929 max_abs=1.20620243e-05 delta_l2=0.00118590623 min_change_rms=0.00273085844 PASS
+gradient fused dh1 A_l2=0.0008670685 B_l2=0.000867718007 first_B_l2=0.000858745277 max_abs=2.12546438e-05 delta_l2=0.00086652039 min_change_rms=0.00120194894 PASS
+gradient fused dh3 A_l2=0.000988496896 B_l2=0.000987188221 first_B_l2=0.000983501798 max_abs=2.03056261e-05 delta_l2=0.00098788887 min_change_rms=0.00115976339 PASS
+pair=2 seed=43 fd_max_abs=6.93262303e-09
+weight dW1 A first_l2=0.000911958509 worst_l2=0.000914810498 max_abs=8.30036588e-05 sum_l2=0.0009100008 sum_max_abs=0.000222221017 PASS
+weight dW2 A first_l2=0.000967819493 worst_l2=0.000967819493 max_abs=0.000131247565 sum_l2=0.000965134488 sum_max_abs=0.000339671969 PASS
+weight dW3 A first_l2=0.00102830511 worst_l2=0.00103018896 max_abs=8.63149762e-05 sum_l2=0.00102701703 sum_max_abs=0.00021507591 PASS
+weight dW1 B first_l2=0.000907859074 worst_l2=0.000911230629 max_abs=7.72364438e-05 sum_l2=0.000908394939 sum_max_abs=0.000198669732 PASS
+weight dW2 B first_l2=0.000969971665 worst_l2=0.000969971665 max_abs=0.000145092607 sum_l2=0.000965348467 sum_max_abs=0.000333696604 PASS
+weight dW3 B first_l2=0.00102853543 worst_l2=0.00102853543 max_abs=9.64328647e-05 sum_l2=0.00102494817 sum_max_abs=0.000226456672 PASS
+gradient fused dx_ffn A_l2=0.00118838192 B_l2=0.00118471214 first_B_l2=0.00117695956 max_abs=1.20131299e-05 delta_l2=0.00118496979 min_change_rms=0.00272181193 PASS
+gradient fused dh1 A_l2=0.00086886441 B_l2=0.000864257124 first_B_l2=0.00086245932 max_abs=2.3891218e-05 delta_l2=0.000866132727 min_change_rms=0.00119600688 PASS
+gradient fused dh3 A_l2=0.000989170753 B_l2=0.000985516359 first_B_l2=0.000985516359 max_abs=1.96006149e-05 delta_l2=0.000987366355 min_change_rms=0.00115730427 PASS
+pair=3 seed=44 fd_max_abs=5.25787198e-09
+weight dW1 A first_l2=0.000908391882 worst_l2=0.000914808433 max_abs=8.78572464e-05 sum_l2=0.000908511116 sum_max_abs=0.000201648101 PASS
+weight dW2 A first_l2=0.000969214496 worst_l2=0.000970201956 max_abs=0.000137522817 sum_l2=0.000967300697 sum_max_abs=0.000323116779 PASS
+weight dW3 A first_l2=0.00103450367 worst_l2=0.00103450367 max_abs=9.07853246e-05 sum_l2=0.00102686888 sum_max_abs=0.000243844464 PASS
+weight dW1 B first_l2=0.00091177 worst_l2=0.000913867793 max_abs=8.63187015e-05 sum_l2=0.000909794732 sum_max_abs=0.000213865191 PASS
+weight dW2 B first_l2=0.000969273092 worst_l2=0.000971353537 max_abs=0.000126168132 sum_l2=0.000966935177 sum_max_abs=0.000332556665 PASS
+weight dW3 B first_l2=0.00102590305 worst_l2=0.00103061752 max_abs=8.80025327e-05 sum_l2=0.00102648431 sum_max_abs=0.000227190554 PASS
+gradient fused dx_ffn A_l2=0.0011862075 B_l2=0.00119050848 first_B_l2=0.0011846939 max_abs=1.20098703e-05 delta_l2=0.00118869702 min_change_rms=0.00272212395 PASS
+gradient fused dh1 A_l2=0.000866936702 B_l2=0.000867694453 first_B_l2=0.000864177539 max_abs=2.50497833e-05 delta_l2=0.000866141869 min_change_rms=0.00119883873 PASS
+gradient fused dh3 A_l2=0.000991887595 B_l2=0.000989987527 first_B_l2=0.000983947122 max_abs=2.04509124e-05 delta_l2=0.000987141786 min_change_rms=0.00116072312 PASS
+pair=4 seed=45 fd_max_abs=4.47762582e-09
+weight dW1 A first_l2=0.000913423195 worst_l2=0.000913423195 max_abs=8.1114471e-05 sum_l2=0.000907163105 sum_max_abs=0.000208117068 PASS
+weight dW2 A first_l2=0.000973368259 worst_l2=0.000973368259 max_abs=0.000137835741 sum_l2=0.000966567405 sum_max_abs=0.000341713428 PASS
+weight dW3 A first_l2=0.00103574957 worst_l2=0.00103574957 max_abs=8.81627202e-05 sum_l2=0.00102627152 sum_max_abs=0.000212503597 PASS
+weight dW1 B first_l2=0.000904271122 worst_l2=0.000911359095 max_abs=7.85347074e-05 sum_l2=0.000908399982 sum_max_abs=0.000234633684 PASS
+weight dW2 B first_l2=0.000967569972 worst_l2=0.000967569972 max_abs=0.000134080648 sum_l2=0.000965858441 sum_max_abs=0.000379398465 PASS
+weight dW3 B first_l2=0.00102462372 worst_l2=0.00102755829 max_abs=0.000100489706 sum_l2=0.00102471733 sum_max_abs=0.000243857503 PASS
+gradient fused dx_ffn A_l2=0.00118863629 B_l2=0.00118346563 first_B_l2=0.00117524508 max_abs=1.22438651e-05 delta_l2=0.00118371106 min_change_rms=0.00274198895 PASS
+gradient fused dh1 A_l2=0.000866523415 B_l2=0.00086430713 first_B_l2=0.000857142791 max_abs=2.07936391e-05 delta_l2=0.000863106815 min_change_rms=0.00120627774 PASS
+gradient fused dh3 A_l2=0.000993413307 B_l2=0.000985863266 first_B_l2=0.000982814987 max_abs=2.07871199e-05 delta_l2=0.000988112155 min_change_rms=0.00116840382 PASS
+pair=5 seed=46 fd_max_abs=4.80015506e-09
+weight dW1 A first_l2=0.000911795523 worst_l2=0.000914466572 max_abs=8.63298774e-05 sum_l2=0.0009116966 sum_max_abs=0.00020512566 PASS
+weight dW2 A first_l2=0.000968105241 worst_l2=0.000970717986 max_abs=0.000130839646 sum_l2=0.000967800414 sum_max_abs=0.000333741307 PASS
+weight dW3 A first_l2=0.00102504699 worst_l2=0.00102818321 max_abs=9.06698406e-05 sum_l2=0.00102567948 sum_max_abs=0.000215999782 PASS
+weight dW1 B first_l2=0.000909514253 worst_l2=0.000911769374 max_abs=8.93585384e-05 sum_l2=0.000909935911 sum_max_abs=0.000217581168 PASS
+weight dW2 B first_l2=0.000963908542 worst_l2=0.000970589024 max_abs=0.000134881586 sum_l2=0.000965941444 sum_max_abs=0.00035973452 PASS
+weight dW3 B first_l2=0.00103032903 worst_l2=0.00103032903 max_abs=8.92281532e-05 sum_l2=0.0010266364 sum_max_abs=0.000215113163 PASS
+gradient fused dx_ffn A_l2=0.00118612813 B_l2=0.00118688135 first_B_l2=0.00117879603 max_abs=1.20179611e-05 delta_l2=0.00118326928 min_change_rms=0.0027330838 PASS
+gradient fused dh1 A_l2=0.000867373086 B_l2=0.000864911487 first_B_l2=0.000861706871 max_abs=2.58013606e-05 delta_l2=0.000866219008 min_change_rms=0.00120178395 PASS
+gradient fused dh3 A_l2=0.000986429535 B_l2=0.000988945692 first_B_l2=0.000988247247 max_abs=1.94516033e-05 delta_l2=0.000986968796 min_change_rms=0.0011614229 PASS
+pair=6 seed=47 fd_max_abs=5.01912345e-09
+weight dW1 A first_l2=0.000907306868 worst_l2=0.000914985284 max_abs=8.41543078e-05 sum_l2=0.000908104627 sum_max_abs=0.000207219273 PASS
+weight dW2 A first_l2=0.000965877811 worst_l2=0.000969244429 max_abs=0.000137425959 sum_l2=0.000965603534 sum_max_abs=0.0003541857 PASS
+weight dW3 A first_l2=0.00102270191 worst_l2=0.00102672778 max_abs=9.1008842e-05 sum_l2=0.00102344439 sum_max_abs=0.000236339867 PASS
+weight dW1 B first_l2=0.000907126389 worst_l2=0.000914619596 max_abs=8.20048153e-05 sum_l2=0.000909394227 sum_max_abs=0.00021032989 PASS
+weight dW2 B first_l2=0.000970853519 worst_l2=0.000970853519 max_abs=0.000134468079 sum_l2=0.000964982745 sum_max_abs=0.000338483602 PASS
+weight dW3 B first_l2=0.00102401238 worst_l2=0.0010291201 max_abs=8.38674605e-05 sum_l2=0.00102403839 sum_max_abs=0.000222153962 PASS
+gradient fused dx_ffn A_l2=0.00118527201 B_l2=0.00118551684 first_B_l2=0.00118060695 max_abs=1.23630743e-05 delta_l2=0.00118156663 min_change_rms=0.00273624233 PASS
+gradient fused dh1 A_l2=0.000867721663 B_l2=0.000868490186 first_B_l2=0.000861119118 max_abs=2.09594145e-05 delta_l2=0.000864349959 min_change_rms=0.00120139856 PASS
+gradient fused dh3 A_l2=0.000985981498 B_l2=0.000987905973 first_B_l2=0.000982797438 max_abs=2.03670934e-05 delta_l2=0.000986579434 min_change_rms=0.00116549152 PASS
+chain_compiles=4
+result=PASS program_ms=4409.273
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=65536 loss_scale=32768
+pair=1 seed=42 fd_max_abs=2.46936038e-11
+weight dW1 A first_l2=0.00110221606 worst_l2=0.00110828017 max_abs=4.10087523e-07 sum_l2=0.00110418829 sum_max_abs=1.04724313e-06 PASS
+weight dW2 A first_l2=0.000967022094 worst_l2=0.000969909396 max_abs=5.01691829e-07 sum_l2=0.000967099365 sum_max_abs=1.24366488e-06 PASS
+weight dW3 A first_l2=0.00120091256 worst_l2=0.00120137449 max_abs=3.89838533e-07 sum_l2=0.00119595285 sum_max_abs=9.92818968e-07 PASS
+weight dW1 B first_l2=0.00109706461 worst_l2=0.00110680834 max_abs=3.5668927e-07 sum_l2=0.00110145175 sum_max_abs=1.00358375e-06 PASS
+weight dW2 B first_l2=0.00097409464 worst_l2=0.00097409464 max_abs=4.98024747e-07 sum_l2=0.000965775498 sum_max_abs=1.28755346e-06 PASS
+weight dW3 B first_l2=0.00119026532 worst_l2=0.00119717542 max_abs=3.9380393e-07 sum_l2=0.00119295274 sum_max_abs=1.06290099e-06 PASS
+gradient fused dx_ffn A_l2=0.00182493992 B_l2=0.00182118631 first_B_l2=0.00180196459 max_abs=7.03962542e-08 delta_l2=0.00182103248 min_change_rms=1.06678707e-05 PASS
+gradient fused dh1 A_l2=0.0010692332 B_l2=0.00106747287 first_B_l2=0.00105865665 max_abs=8.30259523e-08 delta_l2=0.00106661368 min_change_rms=4.69520527e-06 PASS
+gradient fused dh3 A_l2=0.00116664381 B_l2=0.0011623181 first_B_l2=0.00115564768 max_abs=8.61109584e-08 delta_l2=0.00116488514 min_change_rms=4.53039489e-06 PASS
+pair=2 seed=43 fd_max_abs=2.70805587e-11
+weight dW1 A first_l2=0.00110041902 worst_l2=0.00110863126 max_abs=4.00323188e-07 sum_l2=0.00110226622 sum_max_abs=1.0025833e-06 PASS
+weight dW2 A first_l2=0.000967799871 worst_l2=0.000967799871 max_abs=5.12685801e-07 sum_l2=0.000965173901 sum_max_abs=1.30062108e-06 PASS
+weight dW3 A first_l2=0.00119813366 worst_l2=0.00120368246 max_abs=3.81056452e-07 sum_l2=0.00119753132 sum_max_abs=9.89530236e-07 PASS
+weight dW1 B first_l2=0.00110045618 worst_l2=0.0011063256 max_abs=3.99952114e-07 sum_l2=0.00110196301 sum_max_abs=9.39005986e-07 PASS
+weight dW2 B first_l2=0.000970030556 worst_l2=0.000970030556 max_abs=5.66767994e-07 sum_l2=0.000965546388 sum_max_abs=1.31467823e-06 PASS
+weight dW3 B first_l2=0.00119802181 worst_l2=0.00120082589 max_abs=3.99162673e-07 sum_l2=0.00119485742 sum_max_abs=1.0443764e-06 PASS
+gradient fused dx_ffn A_l2=0.00182788081 B_l2=0.00182623302 first_B_l2=0.00181110947 max_abs=6.89442459e-08 delta_l2=0.00182682346 min_change_rms=1.06323895e-05 PASS
+gradient fused dh1 A_l2=0.00106830506 B_l2=0.00106714998 first_B_l2=0.00106293651 max_abs=9.46565706e-08 delta_l2=0.00106837714 min_change_rms=4.67200621e-06 PASS
+gradient fused dh3 A_l2=0.00116799459 B_l2=0.00116498381 first_B_l2=0.00116046683 max_abs=8.62310117e-08 delta_l2=0.00116523224 min_change_rms=4.5208002e-06 PASS
+pair=3 seed=44 fd_max_abs=2.05385624e-11
+weight dW1 A first_l2=0.00109851145 worst_l2=0.00110438224 max_abs=3.93549271e-07 sum_l2=0.00109954802 sum_max_abs=9.06067726e-07 PASS
+weight dW2 A first_l2=0.000969246513 worst_l2=0.00097012951 max_abs=5.37198503e-07 sum_l2=0.00096723956 sum_max_abs=1.27562089e-06 PASS
+weight dW3 A first_l2=0.00120116952 worst_l2=0.00120116952 max_abs=3.92843504e-07 sum_l2=0.00119685832 sum_max_abs=1.12201815e-06 PASS
+weight dW1 B first_l2=0.00110114499 worst_l2=0.00110725852 max_abs=3.81514837e-07 sum_l2=0.00110233492 sum_max_abs=9.68953827e-07 PASS
+weight dW2 B first_l2=0.000969193502 worst_l2=0.000971397931 max_abs=4.92844265e-07 sum_l2=0.000966989515 sum_max_abs=1.3068784e-06 PASS
+weight dW3 B first_l2=0.00119505702 worst_l2=0.00119911225 max_abs=4.18611307e-07 sum_l2=0.00119602265 sum_max_abs=1.03391176e-06 PASS
+gradient fused dx_ffn A_l2=0.00182386352 B_l2=0.00182612125 first_B_l2=0.00181733261 max_abs=7.13662303e-08 delta_l2=0.00182443873 min_change_rms=1.06336581e-05 PASS
+gradient fused dh1 A_l2=0.00106525986 B_l2=0.00106686108 first_B_l2=0.00106185767 max_abs=8.89449439e-08 delta_l2=0.00106465143 min_change_rms=4.68306567e-06 PASS
+gradient fused dh3 A_l2=0.00116454895 B_l2=0.00116529342 first_B_l2=0.00115937703 max_abs=8.00355338e-08 delta_l2=0.00116284357 min_change_rms=4.5341738e-06 PASS
+pair=4 seed=45 fd_max_abs=1.74907258e-11
+weight dW1 A first_l2=0.00110463806 worst_l2=0.00110463806 max_abs=3.69444024e-07 sum_l2=0.00109868241 sum_max_abs=9.15126293e-07 PASS
+weight dW2 A first_l2=0.000973352108 worst_l2=0.000973352108 max_abs=5.38420863e-07 sum_l2=0.00096675564 sum_max_abs=1.3176068e-06 PASS
+weight dW3 A first_l2=0.00120313665 worst_l2=0.00120313665 max_abs=4.34421054e-07 sum_l2=0.00119711989 sum_max_abs=1.05894287e-06 PASS
+weight dW1 B first_l2=0.00109724208 worst_l2=0.00110851472 max_abs=4.78990842e-07 sum_l2=0.00110103466 sum_max_abs=9.76142474e-07 PASS
+weight dW2 B first_l2=0.000967676628 worst_l2=0.000967676628 max_abs=5.23752533e-07 sum_l2=0.000965870438 sum_max_abs=1.47271203e-06 PASS
+weight dW3 B first_l2=0.00119594059 worst_l2=0.00119748127 max_abs=3.70666385e-07 sum_l2=0.00119263654 sum_max_abs=1.04054186e-06 PASS
+gradient fused dx_ffn A_l2=0.00182052253 B_l2=0.00181552368 first_B_l2=0.00180494797 max_abs=7.30251486e-08 delta_l2=0.00181404419 min_change_rms=1.07112703e-05 PASS
+gradient fused dh1 A_l2=0.00106445061 B_l2=0.00106867269 first_B_l2=0.00105949003 max_abs=8.76971171e-08 delta_l2=0.00106572347 min_change_rms=4.71208895e-06 PASS
+gradient fused dh3 A_l2=0.00116713088 B_l2=0.00116254389 first_B_l2=0.00115972056 max_abs=8.91413947e-08 delta_l2=0.00116307701 min_change_rms=4.56418476e-06 PASS
+pair=5 seed=46 fd_max_abs=1.87506057e-11
+weight dW1 A first_l2=0.00110394029 worst_l2=0.00110732362 max_abs=3.8970029e-07 sum_l2=0.00110406184 sum_max_abs=1.05175786e-06 PASS
+weight dW2 A first_l2=0.000968077001 worst_l2=0.000970757404 max_abs=5.11092367e-07 sum_l2=0.00096782033 sum_max_abs=1.27387466e-06 PASS
+weight dW3 A first_l2=0.00119522001 worst_l2=0.00120007861 max_abs=3.80947313e-07 sum_l2=0.00119591915 sum_max_abs=1.16205774e-06 PASS
+weight dW1 B first_l2=0.001105293 worst_l2=0.001105293 max_abs=3.78885431e-07 sum_l2=0.00110092871 sum_max_abs=9.413925e-07 PASS
+weight dW2 B first_l2=0.000963886512 worst_l2=0.000970501285 max_abs=5.26881195e-07 sum_l2=0.000965949514 sum_max_abs=1.40148768e-06 PASS
+weight dW3 B first_l2=0.00119794357 worst_l2=0.00120093118 max_abs=4.09549102e-07 sum_l2=0.00119607579 sum_max_abs=1.08737731e-06 PASS
+gradient fused dx_ffn A_l2=0.00182137987 B_l2=0.0018230923 first_B_l2=0.0018165483 max_abs=7.90787453e-08 delta_l2=0.00181852252 min_change_rms=1.06765238e-05 PASS
+gradient fused dh1 A_l2=0.00106772254 B_l2=0.00106593837 first_B_l2=0.00106563355 max_abs=1.00786565e-07 delta_l2=0.00106684157 min_change_rms=4.69456226e-06 PASS
+gradient fused dh3 A_l2=0.00116615966 B_l2=0.00116516055 first_B_l2=0.00116016517 max_abs=1.00728357e-07 delta_l2=0.00116222646 min_change_rms=4.53687552e-06 PASS
+pair=6 seed=47 fd_max_abs=1.9605951e-11
+weight dW1 A first_l2=0.00109826899 worst_l2=0.00110346788 max_abs=3.8134749e-07 sum_l2=0.00110027206 sum_max_abs=1.09535176e-06 PASS
+weight dW2 A first_l2=0.000965898064 worst_l2=0.000969541133 max_abs=5.36820153e-07 sum_l2=0.000965635242 sum_max_abs=1.39843905e-06 PASS
+weight dW3 A first_l2=0.001191467 worst_l2=0.00119657597 max_abs=3.75410309e-07 sum_l2=0.00119120993 sum_max_abs=9.81304765e-07 PASS
+weight dW1 B first_l2=0.00109903464 worst_l2=0.00110550863 max_abs=4.44153557e-07 sum_l2=0.00110083313 sum_max_abs=9.49701644e-07 PASS
+weight dW2 B first_l2=0.00097084334 worst_l2=0.00097084334 max_abs=5.25265932e-07 sum_l2=0.000965110566 sum_max_abs=1.33710273e-06 PASS
+weight dW3 B first_l2=0.00119568834 worst_l2=0.00119779299 max_abs=3.92887159e-07 sum_l2=0.00119474354 sum_max_abs=1.01534533e-06 PASS
+gradient fused dx_ffn A_l2=0.00182054683 B_l2=0.00181735232 first_B_l2=0.00180463209 max_abs=7.25776772e-08 delta_l2=0.00181637257 min_change_rms=1.06888539e-05 PASS
+gradient fused dh1 A_l2=0.00106513812 B_l2=0.0010663801 first_B_l2=0.00106117214 max_abs=1.13243004e-07 delta_l2=0.00106499677 min_change_rms=4.69304166e-06 PASS
+gradient fused dh3 A_l2=0.00116147609 B_l2=0.00116327001 first_B_l2=0.00116007828 max_abs=7.85476004e-08 delta_l2=0.00116147592 min_change_rms=4.55279438e-06 PASS
+chain_compiles=4
+result=PASS program_ms=3871.255
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=65536 loss_scale=65536
+pair=1 seed=42 fd_max_abs=2.46936038e-11
+weight dW1 A first_l2=0.000907642162 worst_l2=0.000913337362 max_abs=3.24493158e-07 sum_l2=0.000910926453 sum_max_abs=7.63393473e-07 PASS
+weight dW2 A first_l2=0.000967110877 worst_l2=0.000969929402 max_abs=5.01691829e-07 sum_l2=0.000967021954 sum_max_abs=1.25856604e-06 PASS
+weight dW3 A first_l2=0.00102914596 worst_l2=0.00102989482 max_abs=3.39379767e-07 sum_l2=0.00102628901 sum_max_abs=9.2224218e-07 PASS
+weight dW1 B first_l2=0.000905417489 worst_l2=0.000914529935 max_abs=3.45651642e-07 sum_l2=0.000910501161 sum_max_abs=7.924682e-07 PASS
+weight dW2 B first_l2=0.000974060469 worst_l2=0.000974060469 max_abs=4.98024747e-07 sum_l2=0.000965836646 sum_max_abs=1.28662214e-06 PASS
+weight dW3 B first_l2=0.00102400634 worst_l2=0.00102841215 max_abs=3.36425728e-07 sum_l2=0.00102322242 sum_max_abs=9.09596565e-07 PASS
+gradient fused dx_ffn A_l2=0.00118817365 B_l2=0.0011862643 first_B_l2=0.0011716929 max_abs=4.71172825e-08 delta_l2=0.00118590623 min_change_rms=1.06674158e-05 PASS
+gradient fused dh1 A_l2=0.0008670685 B_l2=0.000867718007 first_B_l2=0.000858745277 max_abs=8.30259523e-08 delta_l2=0.00086652039 min_change_rms=4.69511305e-06 PASS
+gradient fused dh3 A_l2=0.000988496896 B_l2=0.000987188221 first_B_l2=0.000983501798 max_abs=7.93188519e-08 delta_l2=0.00098788887 min_change_rms=4.53032573e-06 PASS
+pair=2 seed=43 fd_max_abs=2.70805587e-11
+weight dW1 A first_l2=0.000911958509 worst_l2=0.000914810498 max_abs=3.24233042e-07 sum_l2=0.0009100008 sum_max_abs=8.68050847e-07 PASS
+weight dW2 A first_l2=0.000967819493 worst_l2=0.000967819493 max_abs=5.12685801e-07 sum_l2=0.000965134488 sum_max_abs=1.32684363e-06 PASS
+weight dW3 A first_l2=0.00102830511 worst_l2=0.00103018896 max_abs=3.37167876e-07 sum_l2=0.00102701703 sum_max_abs=8.40140274e-07 PASS
+weight dW1 B first_l2=0.000907859074 worst_l2=0.000911230629 max_abs=3.01704858e-07 sum_l2=0.000908394939 sum_max_abs=7.76053639e-07 PASS
+weight dW2 B first_l2=0.000969971665 worst_l2=0.000969971665 max_abs=5.66767994e-07 sum_l2=0.000965348467 sum_max_abs=1.30350236e-06 PASS
+weight dW3 B first_l2=0.00102853543 worst_l2=0.00102853543 max_abs=3.76690878e-07 sum_l2=0.00102494817 sum_max_abs=8.84596375e-07 PASS
+gradient fused dx_ffn A_l2=0.00118838192 B_l2=0.00118471214 first_B_l2=0.00117695956 max_abs=4.69262886e-08 delta_l2=0.00118496979 min_change_rms=1.06320778e-05 PASS
+gradient fused dh1 A_l2=0.00086886441 B_l2=0.000864257124 first_B_l2=0.00086245932 max_abs=9.33250703e-08 delta_l2=0.000866132727 min_change_rms=4.67190187e-06 PASS
+gradient fused dh3 A_l2=0.000989170753 B_l2=0.000985516359 first_B_l2=0.000985516359 max_abs=7.6564902e-08 delta_l2=0.000987366355 min_change_rms=4.52071982e-06 PASS
+pair=3 seed=44 fd_max_abs=2.05385624e-11
+weight dW1 A first_l2=0.000908391882 worst_l2=0.000914808433 max_abs=3.43192369e-07 sum_l2=0.000908511116 sum_max_abs=7.87687895e-07 PASS
+weight dW2 A first_l2=0.000969214496 worst_l2=0.000970201956 max_abs=5.37198503e-07 sum_l2=0.000967300697 sum_max_abs=1.26217492e-06 PASS
+weight dW3 A first_l2=0.00103450367 worst_l2=0.00103450367 max_abs=3.54630174e-07 sum_l2=0.00102686888 sum_max_abs=9.52517439e-07 PASS
+weight dW1 B first_l2=0.00091177 worst_l2=0.000913867793 max_abs=3.37182428e-07 sum_l2=0.000909794732 sum_max_abs=8.35410901e-07 PASS
+weight dW2 B first_l2=0.000969273092 worst_l2=0.000971353537 max_abs=4.92844265e-07 sum_l2=0.000966935177 sum_max_abs=1.29904947e-06 PASS
+weight dW3 B first_l2=0.00102590305 worst_l2=0.00103061752 max_abs=3.43759893e-07 sum_l2=0.00102648431 sum_max_abs=8.87463102e-07 PASS
+gradient fused dx_ffn A_l2=0.0011862075 B_l2=0.00119050848 first_B_l2=0.0011846939 max_abs=4.69135557e-08 delta_l2=0.00118869702 min_change_rms=1.06332967e-05 PASS
+gradient fused dh1 A_l2=0.000866936702 B_l2=0.000867694453 first_B_l2=0.000864177539 max_abs=9.7850716e-08 delta_l2=0.000866141869 min_change_rms=4.68296381e-06 PASS
+gradient fused dh3 A_l2=0.000991887595 B_l2=0.000989987527 first_B_l2=0.000983947122 max_abs=7.98863766e-08 delta_l2=0.000987141786 min_change_rms=4.5340747e-06 PASS
+pair=4 seed=45 fd_max_abs=1.74907258e-11
+weight dW1 A first_l2=0.000913423195 worst_l2=0.000913423195 max_abs=3.16853402e-07 sum_l2=0.000907163105 sum_max_abs=8.12957296e-07 PASS
+weight dW2 A first_l2=0.000973368259 worst_l2=0.000973368259 max_abs=5.38420863e-07 sum_l2=0.000966567405 sum_max_abs=1.33481808e-06 PASS
+weight dW3 A first_l2=0.00103574957 worst_l2=0.00103574957 max_abs=3.44385626e-07 sum_l2=0.00102627152 sum_max_abs=8.30092176e-07 PASS
+weight dW1 B first_l2=0.000904271122 worst_l2=0.000911359095 max_abs=3.06776201e-07 sum_l2=0.000908399982 sum_max_abs=9.16537829e-07 PASS
+weight dW2 B first_l2=0.000967569972 worst_l2=0.000967569972 max_abs=5.23752533e-07 sum_l2=0.000965858441 sum_max_abs=1.48202525e-06 PASS
+weight dW3 B first_l2=0.00102462372 worst_l2=0.00102755829 max_abs=3.92537913e-07 sum_l2=0.00102471733 sum_max_abs=9.52568371e-07 PASS
+gradient fused dx_ffn A_l2=0.00118863629 B_l2=0.00118346563 first_B_l2=0.00117524508 max_abs=4.78275979e-08 delta_l2=0.00118371106 min_change_rms=1.07108943e-05 PASS
+gradient fused dh1 A_l2=0.000866523415 B_l2=0.00086430713 first_B_l2=0.000857142791 max_abs=8.12251528e-08 delta_l2=0.000863106815 min_change_rms=4.71202241e-06 PASS
+gradient fused dh3 A_l2=0.000993413307 B_l2=0.000985863266 first_B_l2=0.000982814987 max_abs=8.1199687e-08 delta_l2=0.000988112155 min_change_rms=4.56407742e-06 PASS
+pair=5 seed=46 fd_max_abs=1.87506057e-11
+weight dW1 A first_l2=0.000911795523 worst_l2=0.000914466572 max_abs=3.37226084e-07 sum_l2=0.0009116966 sum_max_abs=8.01272108e-07 PASS
+weight dW2 A first_l2=0.000968105241 worst_l2=0.000970717986 max_abs=5.11092367e-07 sum_l2=0.000967800414 sum_max_abs=1.30367698e-06 PASS
+weight dW3 A first_l2=0.00102504699 worst_l2=0.00102818321 max_abs=3.54179065e-07 sum_l2=0.00102567948 sum_max_abs=8.43749149e-07 PASS
+weight dW1 B first_l2=0.000909514253 worst_l2=0.000911769374 max_abs=3.49056791e-07 sum_l2=0.000909935911 sum_max_abs=8.49926437e-07 PASS
+weight dW2 B first_l2=0.000963908542 worst_l2=0.000970589024 max_abs=5.26881195e-07 sum_l2=0.000965941444 sum_max_abs=1.40521297e-06 PASS
+weight dW3 B first_l2=0.00103032903 worst_l2=0.00103032903 max_abs=3.48547474e-07 sum_l2=0.0010266364 sum_max_abs=8.40285793e-07 PASS
+gradient fused dx_ffn A_l2=0.00118612813 B_l2=0.00118688135 first_B_l2=0.00117879603 max_abs=4.69451606e-08 delta_l2=0.00118326928 min_change_rms=1.06761086e-05 PASS
+gradient fused dh1 A_l2=0.000867373086 B_l2=0.000864911487 first_B_l2=0.000861706871 max_abs=1.00786565e-07 delta_l2=0.000866219008 min_change_rms=4.69446855e-06 PASS
+gradient fused dh3 A_l2=0.000986429535 B_l2=0.000988945692 first_B_l2=0.000988247247 max_abs=7.59828254e-08 delta_l2=0.000986968796 min_change_rms=4.5368082e-06 PASS
+pair=6 seed=47 fd_max_abs=1.9605951e-11
+weight dW1 A first_l2=0.000907306868 worst_l2=0.000914985284 max_abs=3.28727765e-07 sum_l2=0.000908104627 sum_max_abs=8.09450285e-07 PASS
+weight dW2 A first_l2=0.000965877811 worst_l2=0.000969244429 max_abs=5.36820153e-07 sum_l2=0.000965603534 sum_max_abs=1.38353789e-06 PASS
+weight dW3 A first_l2=0.00102270191 worst_l2=0.00102672778 max_abs=3.55503289e-07 sum_l2=0.00102344439 sum_max_abs=9.23202606e-07 PASS
+weight dW1 B first_l2=0.000907126389 worst_l2=0.000914619596 max_abs=3.2033131e-07 sum_l2=0.000909394227 sum_max_abs=8.21601134e-07 PASS
+weight dW2 B first_l2=0.000970853519 worst_l2=0.000970853519 max_abs=5.25265932e-07 sum_l2=0.000964982745 sum_max_abs=1.32220157e-06 PASS
+weight dW3 B first_l2=0.00102401238 worst_l2=0.0010291201 max_abs=3.27607268e-07 sum_l2=0.00102403839 sum_max_abs=8.67788913e-07 PASS
+gradient fused dx_ffn A_l2=0.00118527201 B_l2=0.00118551684 first_B_l2=0.00118060695 max_abs=4.82932592e-08 delta_l2=0.00118156663 min_change_rms=1.06884466e-05 PASS
+gradient fused dh1 A_l2=0.000867721663 B_l2=0.000868490186 first_B_l2=0.000861119118 max_abs=8.18727131e-08 delta_l2=0.000864349959 min_change_rms=4.69296311e-06 PASS
+gradient fused dh3 A_l2=0.000985981498 B_l2=0.000987905973 first_B_l2=0.000982797438 max_abs=7.95589585e-08 delta_l2=0.000986579434 min_change_rms=4.55270124e-06 PASS
+chain_compiles=4
+result=PASS program_ms=3842.266
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=varied loss_scale=1
+pair=1 seed=42 fd_max_abs=1.61832002e-06
+weight dW1 A first_l2=0.000907642162 worst_l2=1 max_abs=0.0192422867 sum_l2=0.00145000427 sum_max_abs=0.0281934738 FAIL
+weight dW2 A first_l2=0.000967110877 worst_l2=0.999817994 max_abs=0.030418396 sum_l2=0.000967843225 sum_max_abs=0.0316238403 FAIL
+weight dW3 A first_l2=0.00102914596 worst_l2=1 max_abs=0.0202798843 sum_l2=0.00152960004 sum_max_abs=0.0314002037 FAIL
+weight dW1 B first_l2=0.000905417489 worst_l2=1 max_abs=0.0195176601 sum_l2=0.00144935304 sum_max_abs=0.0291787386 FAIL
+weight dW2 B first_l2=0.000974060469 worst_l2=0.999697741 max_abs=0.0316019058 sum_l2=0.000973983086 sum_max_abs=0.031264782 FAIL
+weight dW3 B first_l2=0.00102400634 worst_l2=1 max_abs=0.0220479965 sum_l2=0.00152279844 sum_max_abs=0.0333614349 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.0011716929 max_abs=0.00302565098 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.000858745277 max_abs=0.00506401062 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000983501798 max_abs=0.0046377182 delta_l2=1 min_change_rms=0 FAIL
+pair=2 seed=43 fd_max_abs=1.77475149e-06
+weight dW1 A first_l2=0.000911958509 worst_l2=1 max_abs=0.0192604065 sum_l2=0.00145289837 sum_max_abs=0.0281639099 FAIL
+weight dW2 A first_l2=0.000967819493 worst_l2=0.99960402 max_abs=0.0303325653 sum_l2=0.00096858631 sum_max_abs=0.0313053131 FAIL
+weight dW3 A first_l2=0.00102830511 worst_l2=1 max_abs=0.0213489532 sum_l2=0.00153209639 sum_max_abs=0.0273981094 FAIL
+weight dW1 B first_l2=0.000907859074 worst_l2=1 max_abs=0.0195112228 sum_l2=0.00144926571 sum_max_abs=0.0288427472 FAIL
+weight dW2 B first_l2=0.000969971665 worst_l2=0.999514206 max_abs=0.0297355652 sum_l2=0.000970650867 sum_max_abs=0.0301885605 FAIL
+weight dW3 B first_l2=0.00102853543 worst_l2=1 max_abs=0.0207247734 sum_l2=0.00152819301 sum_max_abs=0.0290954113 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.00117695956 max_abs=0.0029066205 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.00086245932 max_abs=0.00463461876 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000985516359 max_abs=0.00396823883 delta_l2=1 min_change_rms=0 FAIL
+pair=3 seed=44 fd_max_abs=1.34601523e-06
+weight dW1 A first_l2=0.000908391882 worst_l2=1 max_abs=0.0224914551 sum_l2=0.00144923453 sum_max_abs=0.0268968344 FAIL
+weight dW2 A first_l2=0.000969214496 worst_l2=0.999486931 max_abs=0.0346393585 sum_l2=0.000970057362 sum_max_abs=0.0341587067 FAIL
+weight dW3 A first_l2=0.00103450367 worst_l2=1 max_abs=0.0190505981 sum_l2=0.00153486018 sum_max_abs=0.030274868 FAIL
+weight dW1 B first_l2=0.00091177 worst_l2=1 max_abs=0.0184926987 sum_l2=0.00145463279 sum_max_abs=0.0315666497 FAIL
+weight dW2 B first_l2=0.000969273092 worst_l2=0.999570884 max_abs=0.0292387009 sum_l2=0.000970216156 sum_max_abs=0.0308704376 FAIL
+weight dW3 B first_l2=0.00102590305 worst_l2=1 max_abs=0.020442009 sum_l2=0.00152691826 sum_max_abs=0.0317702293 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.0011846939 max_abs=0.00291907787 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.000864177539 max_abs=0.0047416687 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000983947122 max_abs=0.00371265411 delta_l2=1 min_change_rms=0 FAIL
+pair=4 seed=45 fd_max_abs=1.14627221e-06
+weight dW1 A first_l2=0.000913423195 worst_l2=1 max_abs=0.0180184806 sum_l2=0.00145786063 sum_max_abs=0.0265598297 FAIL
+weight dW2 A first_l2=0.000973368259 worst_l2=0.999241532 max_abs=0.0285596848 sum_l2=0.000973969823 sum_max_abs=0.0301761627 FAIL
+weight dW3 A first_l2=0.00103574957 worst_l2=1 max_abs=0.0225696564 sum_l2=0.00153625283 sum_max_abs=0.0306296349 FAIL
+weight dW1 B first_l2=0.000904271122 worst_l2=1 max_abs=0.0185275078 sum_l2=0.00145237683 sum_max_abs=0.0304830074 FAIL
+weight dW2 B first_l2=0.000967569972 worst_l2=0.999402127 max_abs=0.0295286179 sum_l2=0.000968553761 sum_max_abs=0.0301737785 FAIL
+weight dW3 B first_l2=0.00102462372 worst_l2=1 max_abs=0.0202989578 sum_l2=0.00152761493 sum_max_abs=0.0285077095 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.00117524508 max_abs=0.00305058667 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.000857142791 max_abs=0.00416994095 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000982814987 max_abs=0.00395655632 delta_l2=1 min_change_rms=0 FAIL
+pair=5 seed=46 fd_max_abs=1.2288397e-06
+weight dW1 A first_l2=0.000911795523 worst_l2=1 max_abs=0.0185270309 sum_l2=0.00145323773 sum_max_abs=0.0281386375 FAIL
+weight dW2 A first_l2=0.000968105241 worst_l2=0.99917161 max_abs=0.0300807953 sum_l2=0.00096947859 sum_max_abs=0.0311489105 FAIL
+weight dW3 A first_l2=0.00102504699 worst_l2=1 max_abs=0.0189905167 sum_l2=0.00152776432 sum_max_abs=0.0293188095 FAIL
+weight dW1 B first_l2=0.000909514253 worst_l2=1 max_abs=0.0196256638 sum_l2=0.00145539003 sum_max_abs=0.0290031433 FAIL
+weight dW2 B first_l2=0.000963908542 worst_l2=0.999398668 max_abs=0.0301933289 sum_l2=0.000965054985 sum_max_abs=0.0299794674 FAIL
+weight dW3 B first_l2=0.00103032903 worst_l2=1 max_abs=0.0228424072 sum_l2=0.00152980689 sum_max_abs=0.0294754505 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.00117879603 max_abs=0.00293827057 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.000861706871 max_abs=0.00506401062 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000988247247 max_abs=0.00374245644 delta_l2=1 min_change_rms=0 FAIL
+pair=6 seed=47 fd_max_abs=1.2848956e-06
+weight dW1 A first_l2=0.000907306868 worst_l2=1 max_abs=0.019408226 sum_l2=0.00144867505 sum_max_abs=0.0271472931 FAIL
+weight dW2 A first_l2=0.000965877811 worst_l2=0.999856697 max_abs=0.0318984985 sum_l2=0.000967013869 sum_max_abs=0.0337848663 FAIL
+weight dW3 A first_l2=0.00102270191 worst_l2=1 max_abs=0.0232982635 sum_l2=0.00152113296 sum_max_abs=0.0296208858 FAIL
+weight dW1 B first_l2=0.000907126389 worst_l2=1 max_abs=0.0177488327 sum_l2=0.00144618819 sum_max_abs=0.0276918411 FAIL
+weight dW2 B first_l2=0.000970853519 worst_l2=0.999461472 max_abs=0.0300769806 sum_l2=0.00097144039 sum_max_abs=0.0310592651 FAIL
+weight dW3 B first_l2=0.00102401238 worst_l2=1 max_abs=0.0199680328 sum_l2=0.00152745334 sum_max_abs=0.0299865007 FAIL
+gradient fused dx_ffn A_l2=1 B_l2=1 first_B_l2=0.00118060695 max_abs=0.00293838978 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh1 A_l2=1 B_l2=1 first_B_l2=0.000861119118 max_abs=0.00373506546 delta_l2=1 min_change_rms=0 FAIL
+gradient fused dh3 A_l2=1 B_l2=1 first_B_l2=0.000982797438 max_abs=0.00376890693 delta_l2=1 min_change_rms=0 FAIL
+chain_compiles=4
+result=FAIL program_ms=4298.883
+chain D=768 H=2048 S=256 steps=10 pairs=6 reuse=1 control=0 limit=0.0050
+dy_divisor=varied loss_scale=auto
+pair=1 seed=42 fd_max_abs=1.61832002e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.000855147107 worst_l2=0.000906533696 max_abs=0.0192422867 sum_l2=0.000856122018 sum_max_abs=0.019038707 PASS
+weight dW2 A first_l2=0.000967152619 worst_l2=0.000976071608 max_abs=0.030418396 sum_l2=0.000967136313 sum_max_abs=0.0318622589 PASS
+weight dW3 A first_l2=0.000984873159 worst_l2=0.00102405165 max_abs=0.0204515457 sum_l2=0.000984902788 sum_max_abs=0.0212602615 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.000854334282 worst_l2=0.000905319693 max_abs=0.0175645351 sum_l2=0.000854780294 sum_max_abs=0.0177893639 PASS
+weight dW2 B first_l2=0.000974066019 worst_l2=0.000974066019 max_abs=0.0316019058 sum_l2=0.000973153648 sum_max_abs=0.0311422348 PASS
+weight dW3 B first_l2=0.000981675308 worst_l2=0.00101669324 max_abs=0.0225791931 sum_l2=0.00098193336 sum_max_abs=0.0225324631 PASS
+gradient fused dx_ffn A_l2=0.00116491842 B_l2=0.0011633275 first_B_l2=0.000981911496 max_abs=0.00246618688 delta_l2=0.00116619983 min_change_rms=6.9909963e-07 PASS
+gradient fused dh1 A_l2=0.000859827859 B_l2=0.000857363373 first_B_l2=0.000804708737 max_abs=0.00506401062 delta_l2=0.000859948723 min_change_rms=3.08805898e-07 PASS
+gradient fused dh3 A_l2=0.000983532747 B_l2=0.000975794269 first_B_l2=0.000939206699 max_abs=0.00449919701 delta_l2=0.000978798208 min_change_rms=2.98937679e-07 PASS
+pair=2 seed=43 fd_max_abs=1.77475149e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.00085909751 worst_l2=0.000907944703 max_abs=0.0175771713 sum_l2=0.000859733409 sum_max_abs=0.0180907249 PASS
+weight dW2 A first_l2=0.000967754044 worst_l2=0.00097494446 max_abs=0.0303325653 sum_l2=0.000967624429 sum_max_abs=0.0318422318 PASS
+weight dW3 A first_l2=0.000984815945 worst_l2=0.00102656727 max_abs=0.0190792084 sum_l2=0.000985241928 sum_max_abs=0.0188698769 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.000855042319 worst_l2=0.000907249934 max_abs=0.0174689293 sum_l2=0.000855672489 sum_max_abs=0.0180578232 PASS
+weight dW2 B first_l2=0.000970035601 worst_l2=0.000974720496 max_abs=0.0297355652 sum_l2=0.000969876958 sum_max_abs=0.0300064087 PASS
+weight dW3 B first_l2=0.000980315448 worst_l2=0.0010174035 max_abs=0.0208034515 sum_l2=0.000981052443 sum_max_abs=0.0203180313 PASS
+gradient fused dx_ffn A_l2=0.00116439543 B_l2=0.00116122395 first_B_l2=0.000981318472 max_abs=0.00243972242 delta_l2=0.00116263093 min_change_rms=7.00421646e-07 PASS
+gradient fused dh1 A_l2=0.000861606964 B_l2=0.000859448738 first_B_l2=0.000807268207 max_abs=0.00463461876 delta_l2=0.000859677227 min_change_rms=3.07254623e-07 PASS
+gradient fused dh3 A_l2=0.000985113029 B_l2=0.000977069821 first_B_l2=0.000936274181 max_abs=0.00396823883 delta_l2=0.000981032646 min_change_rms=2.97769611e-07 PASS
+pair=3 seed=44 fd_max_abs=1.34601523e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.000856285135 worst_l2=0.000911057669 max_abs=0.0175120234 sum_l2=0.000857113251 sum_max_abs=0.0188878775 PASS
+weight dW2 A first_l2=0.00096927285 worst_l2=0.000976733653 max_abs=0.0346393585 sum_l2=0.000969242165 sum_max_abs=0.0345077515 PASS
+weight dW3 A first_l2=0.000988694364 worst_l2=0.00102018304 max_abs=0.0232219696 sum_l2=0.000988852429 sum_max_abs=0.0248060226 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.000860460921 worst_l2=0.000906992882 max_abs=0.0165852308 sum_l2=0.000860656951 sum_max_abs=0.0175202787 PASS
+weight dW2 B first_l2=0.000969314749 worst_l2=0.000978266646 max_abs=0.0292387009 sum_l2=0.000969421408 sum_max_abs=0.0306491852 PASS
+weight dW3 B first_l2=0.000983457527 worst_l2=0.00102040136 max_abs=0.020442009 sum_l2=0.000983803801 sum_max_abs=0.0212049484 PASS
+gradient fused dx_ffn A_l2=0.00115900232 B_l2=0.00116001688 first_B_l2=0.000987207381 max_abs=0.00263190269 delta_l2=0.00116181767 min_change_rms=7.03644488e-07 PASS
+gradient fused dh1 A_l2=0.000863325651 B_l2=0.000859737732 first_B_l2=0.000810792872 max_abs=0.00451827049 delta_l2=0.000861263114 min_change_rms=3.08825086e-07 PASS
+gradient fused dh3 A_l2=0.000978896688 B_l2=0.000979794679 first_B_l2=0.000938985225 max_abs=0.00371265411 delta_l2=0.000979432917 min_change_rms=2.99506684e-07 PASS
+pair=4 seed=45 fd_max_abs=1.14627221e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.000862247235 worst_l2=0.000906502623 max_abs=0.0189428329 sum_l2=0.00086212768 sum_max_abs=0.0183434486 PASS
+weight dW2 A first_l2=0.000973373633 worst_l2=0.000974422031 max_abs=0.027841568 sum_l2=0.000973208562 sum_max_abs=0.0286722183 PASS
+weight dW3 A first_l2=0.00098972008 worst_l2=0.00101980229 max_abs=0.0192317963 sum_l2=0.000989450033 sum_max_abs=0.0190386772 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.000852843798 worst_l2=0.00090648097 max_abs=0.0185275078 sum_l2=0.000853623476 sum_max_abs=0.0190582275 PASS
+weight dW2 B first_l2=0.000967605623 worst_l2=0.000974387611 max_abs=0.0295286179 sum_l2=0.000967870747 sum_max_abs=0.0301585197 PASS
+weight dW3 B first_l2=0.000980468341 worst_l2=0.00102305547 max_abs=0.0202989578 sum_l2=0.000981251388 sum_max_abs=0.0203437805 PASS
+gradient fused dx_ffn A_l2=0.00115822954 B_l2=0.00116057476 first_B_l2=0.00098254042 max_abs=0.00264620781 delta_l2=0.00115417303 min_change_rms=7.05548308e-07 PASS
+gradient fused dh1 A_l2=0.000859713885 B_l2=0.000859343752 first_B_l2=0.000803620154 max_abs=0.00416994095 delta_l2=0.000858815215 min_change_rms=3.09202308e-07 PASS
+gradient fused dh3 A_l2=0.000978189454 B_l2=0.000982162895 first_B_l2=0.000936937241 max_abs=0.00395655632 delta_l2=0.000979577142 min_change_rms=2.9986205e-07 PASS
+pair=5 seed=46 fd_max_abs=1.2288397e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.000856901 worst_l2=0.000909464284 max_abs=0.0190019608 sum_l2=0.000857384664 sum_max_abs=0.0184574127 PASS
+weight dW2 A first_l2=0.000968122627 worst_l2=0.000975047331 max_abs=0.0300807953 sum_l2=0.000968650608 sum_max_abs=0.0311145782 PASS
+weight dW3 A first_l2=0.000981113415 worst_l2=0.00102111163 max_abs=0.0217590332 sum_l2=0.000981948069 sum_max_abs=0.0221366882 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.00085904253 worst_l2=0.000905107091 max_abs=0.0181999207 sum_l2=0.000859564172 sum_max_abs=0.0184221268 PASS
+weight dW2 B first_l2=0.000963968173 worst_l2=0.000974845447 max_abs=0.0301933289 sum_l2=0.000964378536 sum_max_abs=0.030061245 PASS
+weight dW3 B first_l2=0.000984749626 worst_l2=0.00102195622 max_abs=0.0228424072 sum_l2=0.000984983444 sum_max_abs=0.0227870941 PASS
+gradient fused dx_ffn A_l2=0.00116239677 B_l2=0.00115621101 first_B_l2=0.000985087211 max_abs=0.00235950947 delta_l2=0.00116188731 min_change_rms=7.02207838e-07 PASS
+gradient fused dh1 A_l2=0.000860561163 B_l2=0.000858180238 first_B_l2=0.000808820876 max_abs=0.0035469532 delta_l2=0.000858203319 min_change_rms=3.09128323e-07 PASS
+gradient fused dh3 A_l2=0.000979528111 B_l2=0.000980608934 first_B_l2=0.000940234543 max_abs=0.00374245644 delta_l2=0.000978754293 min_change_rms=2.98907371e-07 PASS
+pair=6 seed=47 fd_max_abs=1.2848956e-06
+scale A step=0 factor=2
+scale A step=1 factor=8
+scale A step=2 factor=32
+scale A step=3 factor=128
+scale A step=4 factor=512
+scale A step=5 factor=4096
+scale A step=6 factor=16384
+scale A step=7 factor=65536
+scale A step=8 factor=262144
+scale A step=9 factor=1048576
+weight dW1 A first_l2=0.000855619982 worst_l2=0.000906472121 max_abs=0.0192966461 sum_l2=0.000856149625 sum_max_abs=0.0197868347 PASS
+weight dW2 A first_l2=0.000965980622 worst_l2=0.000975356621 max_abs=0.0318984985 sum_l2=0.000966284416 sum_max_abs=0.0335140228 PASS
+weight dW3 A first_l2=0.000979344696 worst_l2=0.00102088605 max_abs=0.0234050751 sum_l2=0.000979887903 sum_max_abs=0.0241336823 PASS
+scale B step=0 factor=2
+scale B step=1 factor=8
+scale B step=2 factor=32
+scale B step=3 factor=128
+scale B step=4 factor=512
+scale B step=5 factor=4096
+scale B step=6 factor=16384
+scale B step=7 factor=65536
+scale B step=8 factor=262144
+scale B step=9 factor=1048576
+weight dW1 B first_l2=0.000853332105 worst_l2=0.000907386187 max_abs=0.0168504715 sum_l2=0.000853568196 sum_max_abs=0.0172456503 PASS
+weight dW2 B first_l2=0.000970910347 worst_l2=0.000973344526 max_abs=0.0300769806 sum_l2=0.000970621331 sum_max_abs=0.0310993195 PASS
+weight dW3 B first_l2=0.00098199077 worst_l2=0.001023822 max_abs=0.0208501816 sum_l2=0.000982569211 sum_max_abs=0.0216097832 PASS
+gradient fused dx_ffn A_l2=0.00115756761 B_l2=0.00116289082 first_B_l2=0.000982608441 max_abs=0.00232064724 delta_l2=0.00115972411 min_change_rms=7.01330056e-07 PASS
+gradient fused dh1 A_l2=0.000859879197 B_l2=0.000860753748 first_B_l2=0.000803843435 max_abs=0.00373506546 delta_l2=0.000860228245 min_change_rms=3.07557549e-07 PASS
+gradient fused dh3 A_l2=0.000979843528 B_l2=0.000983124511 first_B_l2=0.00093856434 max_abs=0.00504732132 delta_l2=0.00098189569 min_change_rms=2.99238436e-07 PASS
+chain_compiles=4
+result=PASS program_ms=4535.295

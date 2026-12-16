@@ -1,0 +1,793 @@
+model,mode,total_params,trainable_params,ram_GiB,budget_GiB,states_GiB,states_under_budget,step_s_proxy,one_M_hours_proxy,ten_M_hours_proxy,attention_output_reduction_pct,conditional_8h_0.5x_pct,conditional_8h_1x_pct,conditional_8h_2x_pct,conditional_24h_0.5x_pct,conditional_24h_1x_pct,conditional_24h_2x_pct,source
+Qwen3 0.6B,full32,596049920,596049920,16,12.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,24,18.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,32,24.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,36,27.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,48,36.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,64,48.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,96,72.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,128,96.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,192,144.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,256,192.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,full32,596049920,596049920,512,384.0,8.88184,1,0.11728386,0.127286,1.272628,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,16,12.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,24,18.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,32,24.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,36,27.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,48,36.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,64,48.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,96,72.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,128,96.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,192,144.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,256,192.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,ffn32,596049920,264241152,512,384.0,5.17358,1,0.09470879,0.102785,1.027669,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,16,12.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,24,18.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,32,24.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,36,27.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,48,36.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,64,48.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,96,72.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,128,96.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,192,144.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,256,192.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora16,596049920,5505024,512,384.0,1.19226,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,16,12.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,24,18.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,32,24.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,36,27.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,48,36.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,64,48.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,96,72.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,128,96.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,192,144.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,256,192.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+Qwen3 0.6B,lora4,596049920,5505024,512,384.0,0.60266,1,0.07922171,0.085978,0.859622,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,16,12.0,16.392,0,0.19833289,0.215246,2.152077,20.0,,,,,,,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,24,18.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,32,24.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,36,27.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,48,36.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,64,48.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,96,72.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,128,96.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,192,144.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,256,192.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,full32,1100048384,1100048384,512,384.0,16.392,1,0.19833289,0.215246,2.152077,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,16,12.0,12.60581,0,0.17981395,0.195148,1.951131,20.0,,,,,,,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,24,18.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,32,24.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,36,27.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,48,36.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,64,48.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,96,72.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,128,96.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,192,144.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,256,192.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,ffn32,1100048384,761266176,512,384.0,12.60581,1,0.17981395,0.195148,1.951131,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,16,12.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,24,18.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,32,24.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,36,27.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,48,36.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,64,48.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,96,72.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,128,96.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,192,144.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,256,192.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora16,1100048384,8110080,512,384.0,2.16985,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,16,12.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,24,18.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,32,24.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,36,27.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,48,36.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,64,48.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,96,72.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,128,96.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,192,144.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,256,192.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+TinyLlama 1.1B Chat v1.0,lora4,1100048384,8110080,512,384.0,0.87273,1,0.13374298,0.145148,1.451223,20.0,100,100,100,100,100,100,https://huggingface.co/TinyLlama/TinyLlama-1.1B-Chat-v1.0/blob/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,16,12.0,18.41507,0,0.23491189,0.254945,2.54899,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,24,18.0,18.41507,0,0.23491189,0.254945,2.54899,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,32,24.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,36,27.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,48,36.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,64,48.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,96,72.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,128,96.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,192,144.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,256,192.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,full32,1235814400,1235814400,512,384.0,18.41507,1,0.23491189,0.254945,2.54899,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,16,12.0,13.60377,0,0.20695321,0.224602,2.245615,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,24,18.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,32,24.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,36,27.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,48,36.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,64,48.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,96,72.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,128,96.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,192,144.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,256,192.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,ffn32,1235814400,805306368,512,384.0,13.60377,1,0.20695321,0.224602,2.245615,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,16,12.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,24,18.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,32,24.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,36,27.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,48,36.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,64,48.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,96,72.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,128,96.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,192,144.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,256,192.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora16,1235814400,7864320,512,384.0,2.41907,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,16,12.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,24,18.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,32,24.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,36,27.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,48,36.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,64,48.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,96,72.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,128,96.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,192,144.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,256,192.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+Llama 3.2 1B,lora4,1235814400,7864320,512,384.0,1.11634,1,0.15808288,0.171564,1.715331,33.333,100,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-1B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,16,12.0,25.5015,0,0.32567106,0.353444,3.533802,66.667,,,,,,,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,24,18.0,25.5015,0,0.32567106,0.353444,3.533802,66.667,,,,,,,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,32,24.0,25.5015,0,0.32567106,0.353444,3.533802,66.667,,,,,,,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,36,27.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,48,36.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,64,48.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,96,72.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,128,96.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,192,144.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,256,192.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,full32,1711376384,1711376384,512,384.0,25.5015,1,0.32567106,0.353444,3.533802,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,16,12.0,19.87537,0,0.29263197,0.317587,3.175301,66.667,,,,,,,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,24,18.0,19.87537,0,0.29263197,0.317587,3.175301,66.667,,,,,,,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,32,24.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,36,27.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,48,36.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,64,48.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,96,72.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,128,96.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,192,144.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,256,192.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,ffn32,1711376384,1207959552,512,384.0,19.87537,1,0.29263197,0.317587,3.175301,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,16,12.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,24,18.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,32,24.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,36,27.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,48,36.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,64,48.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,96,72.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,128,96.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,192,144.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,256,192.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora16,1711376384,11796480,512,384.0,3.36347,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,16,12.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,24,18.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,32,24.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,36,27.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,48,36.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,64,48.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,96,72.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,128,96.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,192,144.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,256,192.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+SmolLM2 1.7B,lora4,1711376384,11796480,512,384.0,1.20722,1,0.21932648,0.23803,2.379875,66.667,100,100,100,100,100,100,https://huggingface.co/HuggingFaceTB/SmolLM2-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,16,12.0,25.63857,0,0.32817849,0.356165,3.56101,50.0,,,,,,,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,24,18.0,25.63857,0,0.32817849,0.356165,3.56101,50.0,,,,,,,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,32,24.0,25.63857,0,0.32817849,0.356165,3.56101,50.0,,,,,,,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,36,27.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,48,36.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,64,48.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,96,72.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,128,96.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,192,144.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,256,192.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,full32,1720574976,1720574976,512,384.0,25.63857,1,0.32817849,0.356165,3.56101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,16,12.0,18.22214,0,0.28486385,0.309156,3.09101,50.0,,,,,,,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,24,18.0,18.22214,0,0.28486385,0.309156,3.09101,50.0,,,,,,,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,32,24.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,36,27.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,48,36.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,64,48.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,96,72.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,128,96.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,192,144.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,256,192.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,ffn32,1720574976,1056964608,512,384.0,18.22214,1,0.28486385,0.309156,3.09101,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,16,12.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,24,18.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,32,24.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,36,27.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,48,36.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,64,48.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,96,72.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,128,96.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,192,144.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,256,192.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora16,1720574976,11010048,512,384.0,3.36888,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,16,12.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,24,18.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,32,24.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,36,27.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,48,36.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,64,48.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,96,72.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,128,96.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,192,144.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,256,192.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Qwen3 1.7B,lora4,1720574976,11010048,512,384.0,1.48216,1,0.22085061,0.239684,2.396413,50.0,100,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-1.7B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,16,12.0,47.8737,0,0.61078074,0.662867,6.62748,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,24,18.0,47.8737,0,0.61078074,0.662867,6.62748,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,32,24.0,47.8737,0,0.61078074,0.662867,6.62748,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,36,27.0,47.8737,0,0.61078074,0.662867,6.62748,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,48,36.0,47.8737,0,0.61078074,0.662867,6.62748,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,64,48.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,96,72.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,128,96.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,192,144.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,256,192.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,full32,3212749824,3212749824,512,384.0,47.8737,1,0.61078074,0.662867,6.62748,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,16,12.0,35.59343,0,0.53934353,0.585338,5.852327,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,24,18.0,35.59343,0,0.53934353,0.585338,5.852327,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,32,24.0,35.59343,0,0.53934353,0.585338,5.852327,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,36,27.0,35.59343,0,0.53934353,0.585338,5.852327,40.0,,,,,,,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,48,36.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,64,48.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,96,72.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,128,96.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,192,144.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,256,192.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,ffn32,3212749824,2113929216,512,384.0,35.59343,1,0.53934353,0.585338,5.852327,40.0,60,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,16,12.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,24,18.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,32,24.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,36,27.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,48,36.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,64,48.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,96,72.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,128,96.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,192,144.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,256,192.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora16,3212749824,15138816,512,384.0,6.2098,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,16,12.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,24,18.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,32,24.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,36,27.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,48,36.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,64,48.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,96,72.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,128,96.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,192,144.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,256,192.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Llama 3.2 3B,lora4,3212749824,15138816,512,384.0,2.43636,1,0.41002646,0.444993,4.449129,40.0,80,100,100,100,100,100,https://huggingface.co/unsloth/Llama-3.2-3B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,16,12.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,24,18.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,32,24.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,36,27.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,48,36.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,64,48.0,59.93945,0,0.76853995,0.834079,8.339299,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,96,72.0,59.93945,1,0.76853995,0.834079,8.339299,33.333,40,90,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,128,96.0,59.93945,1,0.76853995,0.834079,8.339299,33.333,40,90,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,192,144.0,59.93945,1,0.76853995,0.834079,8.339299,33.333,40,90,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,256,192.0,59.93945,1,0.76853995,0.834079,8.339299,33.333,40,90,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,full32,4022468096,4022468096,512,384.0,59.93945,1,0.76853995,0.834079,8.339299,33.333,40,90,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,16,12.0,45.04346,0,0.68050535,0.738537,7.38405,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,24,18.0,45.04346,0,0.68050535,0.738537,7.38405,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,32,24.0,45.04346,0,0.68050535,0.738537,7.38405,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,36,27.0,45.04346,0,0.68050535,0.738537,7.38405,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,48,36.0,45.04346,0,0.68050535,0.738537,7.38405,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,64,48.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,96,72.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,128,96.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,192,144.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,256,192.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,ffn32,4022468096,2689597440,512,384.0,45.04346,1,0.68050535,0.738537,7.38405,33.333,50,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,16,12.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,24,18.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,32,24.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,36,27.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,48,36.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,64,48.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,96,72.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,128,96.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,192,144.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,256,192.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora16,4022468096,21233664,512,384.0,7.80884,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,16,12.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,24,18.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,32,24.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,36,27.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,48,36.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,64,48.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,96,72.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,128,96.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,192,144.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,256,192.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Qwen3 4B,lora4,4022468096,21233664,512,384.0,2.94464,1,0.51634236,0.560375,5.602745,33.333,70,100,100,100,100,100,https://huggingface.co/Qwen/Qwen3-4B/raw/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,16,12.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,24,18.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,32,24.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,36,27.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,48,36.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,64,48.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,96,72.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,128,96.0,108.00397,0,1.34673638,1.461583,14.613212,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,192,144.0,108.00397,1,1.34673638,1.461583,14.613212,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,256,192.0,108.00397,1,1.34673638,1.461583,14.613212,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,full32,7248023552,7248023552,512,384.0,108.00397,1,1.34673638,1.461583,14.613212,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,16,12.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,24,18.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,32,24.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,36,27.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,48,36.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,64,48.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,96,72.0,90.00099,0,1.25024125,1.356859,13.566159,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,128,96.0,90.00099,1,1.25024125,1.356859,13.566159,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,192,144.0,90.00099,1,1.25024125,1.356859,13.566159,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,256,192.0,90.00099,1,1.25024125,1.356859,13.566159,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,ffn32,7248023552,5637144576,512,384.0,90.00099,1,1.25024125,1.356859,13.566159,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,16,12.0,13.92237,0,0.90313411,0.980151,9.799758,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,24,18.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,32,24.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,36,27.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,48,36.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,64,48.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,96,72.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,128,96.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,192,144.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,256,192.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora16,7248023552,28311552,512,384.0,13.92237,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,16,12.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,24,18.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,32,24.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,36,27.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,48,36.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,64,48.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,96,72.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,128,96.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,192,144.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,256,192.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Mistral 7B v0.3,lora4,7248023552,28311552,512,384.0,4.57862,1,0.90313411,0.980151,9.799758,33.333,40,80,100,100,100,100,https://huggingface.co/mistralai/Mistral-7B-v0.3/blob/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,16,12.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,24,18.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,32,24.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,36,27.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,48,36.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,64,48.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,96,72.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,128,96.0,119.66022,0,1.42009103,1.541193,15.409171,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,192,144.0,119.66022,1,1.42009103,1.541193,15.409171,33.333,20,50,100,70,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,256,192.0,119.66022,1,1.42009103,1.541193,15.409171,33.333,20,50,100,70,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,full32,8030261248,8030261248,512,384.0,119.66022,1,1.42009103,1.541193,15.409171,33.333,20,50,100,70,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,16,12.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,24,18.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,32,24.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,36,27.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,48,36.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,64,48.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,96,72.0,92.91505,0,1.29914435,1.409932,14.096799,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,128,96.0,92.91505,1,1.29914435,1.409932,14.096799,33.333,20,50,100,80,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,192,144.0,92.91505,1,1.29914435,1.409932,14.096799,33.333,20,50,100,80,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,256,192.0,92.91505,1,1.29914435,1.409932,14.096799,33.333,20,50,100,80,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,ffn32,8030261248,5637144576,512,384.0,92.91505,1,1.29914435,1.409932,14.096799,33.333,20,50,100,80,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,16,12.0,15.3794,0,0.95203721,1.033225,10.330397,33.333,,,,,,,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,24,18.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,32,24.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,36,27.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,48,36.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,64,48.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,96,72.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,128,96.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,192,144.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,256,192.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora16,8030261248,28311552,512,384.0,15.3794,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,16,12.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,24,18.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,32,24.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,36,27.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,48,36.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,64,48.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,96,72.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,128,96.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,192,144.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,256,192.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Llama 3.1 8B,lora4,8030261248,28311552,512,384.0,6.03565,1,0.95203721,1.033225,10.330397,33.333,30,70,100,100,100,100,https://huggingface.co/unsloth/Llama-3.1-8B/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,16,12.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,24,18.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,32,24.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,36,27.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,48,36.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,64,48.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,96,72.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,128,96.0,119.50446,0,1.41753443,1.538419,15.38143,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,192,144.0,119.50446,1,1.41753443,1.538419,15.38143,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,256,192.0,119.50446,1,1.41753443,1.538419,15.38143,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,full32,8019808256,8019808256,512,384.0,119.50446,1,1.41753443,1.538419,15.38143,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,16,12.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,24,18.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,32,24.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,36,27.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,48,36.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,64,48.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,96,72.0,90.62611,0,1.28485363,1.394423,13.941733,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,128,96.0,90.62611,1,1.28485363,1.394423,13.941733,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,192,144.0,90.62611,1,1.28485363,1.394423,13.941733,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,256,192.0,90.62611,1,1.28485363,1.394423,13.941733,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,ffn32,8019808256,5435817984,512,384.0,90.62611,1,1.28485363,1.394423,13.941733,33.333,20,50,100,80,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,16,12.0,15.35993,0,0.95033281,1.031375,10.311903,33.333,,,,,,,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,24,18.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,32,24.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,36,27.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,48,36.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,64,48.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,96,72.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,128,96.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,192,144.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,256,192.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora16,8019808256,28311552,512,384.0,15.35993,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,16,12.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,24,18.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,32,24.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,36,27.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,48,36.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,64,48.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,96,72.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,128,96.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,192,144.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,256,192.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Ministral 8B 2410,lora4,8019808256,28311552,512,384.0,6.0611,1,0.95033281,1.031375,10.311903,33.333,30,70,100,100,100,100,https://huggingface.co/mistralai/Ministral-8B-Instruct-2410/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,16,12.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,24,18.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,32,24.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,36,27.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,48,36.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,64,48.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,96,72.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,128,96.0,122.05147,0,1.43356233,1.555813,15.555346,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,192,144.0,122.05147,1,1.43356233,1.555813,15.555346,33.333,20,50,100,70,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,256,192.0,122.05147,1,1.43356233,1.555813,15.555346,33.333,20,50,100,70,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,full32,8190735360,8190735360,512,384.0,122.05147,1,1.43356233,1.555813,15.555346,33.333,20,50,100,70,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,16,12.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,24,18.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,32,24.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,36,27.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,48,36.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,64,48.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,96,72.0,91.26287,0,1.29553889,1.40602,14.057677,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,128,96.0,91.26287,1,1.29553889,1.40602,14.057677,33.333,20,50,100,80,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,192,144.0,91.26287,1,1.29553889,1.40602,14.057677,33.333,20,50,100,80,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,256,192.0,91.26287,1,1.29553889,1.40602,14.057677,33.333,20,50,100,80,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,ffn32,8190735360,5435817984,512,384.0,91.26287,1,1.29553889,1.40602,14.057677,33.333,20,50,100,80,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,16,12.0,15.67831,0,0.96101807,1.042972,10.427847,33.333,,,,,,,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,24,18.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,32,24.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,36,27.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,48,36.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,64,48.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,96,72.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,128,96.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,192,144.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,256,192.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora16,8190735360,28311552,512,384.0,15.67831,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,16,12.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,24,18.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,32,24.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,36,27.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,48,36.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,64,48.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,96,72.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,128,96.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,192,144.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,256,192.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Qwen3 8B,lora4,8190735360,28311552,512,384.0,6.37948,1,0.96101807,1.042972,10.427847,33.333,30,70,100,100,100,100,https://huggingface.co/Qwen/Qwen3-8B/raw/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,16,12.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,24,18.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,32,24.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,36,27.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,48,36.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,64,48.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,96,72.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,128,96.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,192,144.0,182.50618,0,2.18687332,2.373365,23.729398,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,256,192.0,182.50618,1,2.18687332,2.373365,23.729398,33.333,10,30,60,50,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,full32,12247782400,12247782400,512,384.0,182.50618,1,2.18687332,2.373365,23.729398,33.333,10,30,60,50,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,16,12.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,24,18.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,32,24.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,36,27.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,48,36.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,64,48.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,96,72.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,128,96.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,192,144.0,144.06404,0,2.0085671,2.179853,21.794627,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,256,192.0,144.06404,1,2.0085671,2.179853,21.794627,33.333,10,30,70,50,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,ffn32,12247782400,8808038400,512,384.0,144.06404,1,2.0085671,2.179853,21.794627,33.333,10,30,70,50,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,16,12.0,23.36991,0,1.46492161,1.589847,15.89562,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,24,18.0,23.36991,0,1.46492161,1.589847,15.89562,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,32,24.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,36,27.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,48,36.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,64,48.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,96,72.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,128,96.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,192,144.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,256,192.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora16,12247782400,37355520,512,384.0,23.36991,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,16,12.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,24,18.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,32,24.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,36,27.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,48,36.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,64,48.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,96,72.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,128,96.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,192,144.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,256,192.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Mistral NeMo 12B,lora4,12247782400,37355520,512,384.0,8.7703,1,1.46492161,1.589847,15.89562,33.333,20,50,100,70,100,100,https://huggingface.co/mistralai/Mistral-Nemo-Base-2407/blob/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,16,12.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,24,18.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,32,24.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,36,27.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,48,36.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,64,48.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,96,72.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,128,96.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,192,144.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,256,192.0,220.06493,0,2.64349621,2.868928,28.684137,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,full32,14768307200,14768307200,512,384.0,220.06493,1,2.64349621,2.868928,28.684137,28.571,10,20,50,40,80,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,16,12.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,24,18.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,32,24.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,36,27.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,48,36.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,64,48.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,96,72.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,128,96.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,192,144.0,174.54748,0,2.43097912,2.638288,26.378149,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,256,192.0,174.54748,1,2.43097912,2.638288,26.378149,28.571,10,30,60,40,90,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,ffn32,14768307200,10695475200,512,384.0,174.54748,1,2.43097912,2.638288,26.378149,28.571,10,30,60,40,90,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,16,12.0,28.15265,0,1.77044308,1.921423,19.210783,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,24,18.0,28.15265,0,1.77044308,1.921423,19.210783,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,32,24.0,28.15265,0,1.77044308,1.921423,19.210783,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,36,27.0,28.15265,0,1.77044308,1.921423,19.210783,28.571,,,,,,,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,48,36.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,64,48.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,96,72.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,128,96.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,192,144.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,256,192.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora16,14768307200,43253760,512,384.0,28.15265,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,16,12.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,24,18.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,32,24.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,36,27.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,48,36.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,64,48.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,96,72.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,128,96.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,192,144.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,256,192.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Qwen3 14B,lora4,14768307200,43253760,512,384.0,10.46466,1,1.77044308,1.921423,19.210783,28.571,20,40,80,60,100,100,https://huggingface.co/Qwen/Qwen3-14B/raw/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,16,12.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,24,18.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,32,24.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,36,27.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,48,36.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,64,48.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,96,72.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,128,96.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,192,144.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,256,192.0,351.25618,0,4.31081504,4.678432,46.775936,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,full32,23572403200,23572403200,512,384.0,351.25618,1,4.31081504,4.678432,46.775936,33.333,0,10,30,20,50,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,16,12.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,24,18.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,32,24.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,36,27.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,48,36.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,64,48.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,96,72.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,128,96.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,192,144.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,256,192.0,312.81404,0,4.13250882,4.48492,44.841164,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,ffn32,23572403200,20132659200,512,384.0,312.81404,1,4.13250882,4.48492,44.841164,33.333,0,10,30,20,50,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,16,12.0,44.99101,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,24,18.0,44.99101,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,32,24.0,44.99101,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,36,27.0,44.99101,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,48,36.0,44.99101,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,64,48.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,96,72.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,128,96.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,192,144.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,256,192.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora16,23572403200,72744960,512,384.0,44.99101,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,16,12.0,15.23026,0,2.88752007,3.133761,31.331999,33.333,,,,,,,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,24,18.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,32,24.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,36,27.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,48,36.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,64,48.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,96,72.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,128,96.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,192,144.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,256,192.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Mistral Small 24B 2501,lora4,23572403200,72744960,512,384.0,15.23026,1,2.88752007,3.133761,31.331999,33.333,10,20,50,30,70,100,https://huggingface.co/mistralai/Mistral-Small-24B-Base-2501/blob/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,16,12.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,24,18.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,32,24.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,36,27.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,48,36.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,64,48.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,96,72.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,128,96.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,192,144.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,256,192.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,full32,32762123264,32762123264,512,384.0,488.19368,0,6.04888276,6.564718,65.635419,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,16,12.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,24,18.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,32,24.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,36,27.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,48,36.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,64,48.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,96,72.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,128,96.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,192,144.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,256,192.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,ffn32,32762123264,25165824000,512,384.0,403.29842,0,5.60587867,6.083936,60.828455,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,16,12.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,24,18.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,32,24.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,36,27.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,48,36.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,64,48.0,62.43046,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,96,72.0,62.43046,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,128,96.0,62.43046,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,192,144.0,62.43046,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,256,192.0,62.43046,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora16,32762123264,94371840,512,384.0,62.43046,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,16,12.0,20.65312,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,24,18.0,20.65312,0,4.05028802,4.395688,43.949,20.0,,,,,,,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,32,24.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,36,27.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,48,36.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,64,48.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,96,72.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,128,96.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,192,144.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,256,192.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Qwen3 32B,lora4,32762123264,94371840,512,384.0,20.65312,1,4.05028802,4.395688,43.949,20.0,0,10,30,20,50,100,https://huggingface.co/Qwen/Qwen3-32B/raw/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,16,12.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,24,18.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,32,24.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,36,27.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,48,36.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,64,48.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,96,72.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,128,96.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,192,144.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,256,192.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,full32,70553706496,70553706496,512,384.0,1051.33215,0,13.0980339,14.215005,142.124583,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,16,12.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,24,18.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,32,24.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,36,27.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,48,36.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,64,48.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,96,72.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,128,96.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,192,144.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,256,192.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,ffn32,70553706496,56371445760,512,384.0,892.83304,0,12.25619256,13.301373,132.989903,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,16,12.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,24,18.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,32,24.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,36,27.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,48,36.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,64,48.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,96,72.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,128,96.0,133.52589,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,192,144.0,133.52589,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,256,192.0,133.52589,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora16,70553706496,141557760,512,384.0,133.52589,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,16,12.0,41.88527,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,24,18.0,41.88527,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,32,24.0,41.88527,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,36,27.0,41.88527,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,48,36.0,41.88527,0,8.75857187,9.505483,95.037804,20.0,,,,,,,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,64,48.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,96,72.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,128,96.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,192,144.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,256,192.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Llama 3.1 70B,lora4,70553706496,141557760,512,384.0,41.88527,1,8.75857187,9.505483,95.037804,20.0,0,0,10,10,20,50,https://huggingface.co/unsloth/Llama-3.1-70B/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,16,12.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,24,18.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,32,24.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,36,27.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,48,36.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,64,48.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,96,72.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,128,96.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,192,144.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,256,192.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,full32,122610069504,122610069504,512,384.0,1827.03241,0,23.0235282,24.986924,249.824467,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,16,12.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,24,18.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,32,24.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,36,27.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,48,36.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,64,48.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,96,72.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,128,96.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,192,144.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,256,192.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,ffn32,122610069504,93012885504,512,384.0,1496.2581,0,21.16389923,22.96871,229.645943,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,16,12.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,24,18.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,32,24.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,36,27.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,48,36.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,64,48.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,96,72.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,128,96.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,192,144.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,256,192.0,230.95718,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora16,122610069504,173015040,512,384.0,230.95718,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,16,12.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,24,18.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,32,24.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,36,27.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,48,36.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,64,48.0,67.89077,0,15.38146791,16.693165,166.901745,14.286,,,,,,,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,96,72.0,67.89077,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,128,96.0,67.89077,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,192,144.0,67.89077,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,256,192.0,67.89077,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Mistral Large 2411,lora4,122610069504,173015040,512,384.0,67.89077,1,15.38146791,16.693165,166.901745,14.286,0,0,0,0,10,20,https://huggingface.co/mistralai/Mistral-Large-Instruct-2411/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,16,12.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,24,18.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,32,24.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,36,27.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,48,36.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,64,48.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,96,72.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,128,96.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,192,144.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,256,192.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,full32,405853388800,405853388800,512,384.0,6047.68677,0,75.9214766,82.395891,823.811289,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,16,12.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,24,18.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,32,24.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,36,27.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,48,36.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,64,48.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,96,72.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,128,96.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,192,144.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,256,192.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,ffn32,405853388800,329772957696,512,384.0,5197.42169,0,71.23071199,77.305109,772.912584,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,16,12.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,24,18.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,32,24.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,36,27.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,48,36.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,64,48.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,96,72.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,128,96.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,192,144.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,256,192.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora16,405853388800,421134336,512,384.0,762.23624,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,16,12.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,24,18.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,32,24.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,36,27.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,48,36.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,64,48.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,96,72.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,128,96.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,192,144.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,256,192.0,224.52139,0,50.69330181,55.016314,550.064569,11.111,,,,,,,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json
+Llama 3.1 405B Instruct,lora4,405853388800,421134336,512,384.0,224.52139,1,50.69330181,55.016314,550.064569,11.111,0,0,0,0,0,0,https://huggingface.co/mlx-community/Meta-Llama-3.1-405B-Instruct-8bit/blob/main/config.json

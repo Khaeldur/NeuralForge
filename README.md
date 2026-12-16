@@ -2,7 +2,25 @@
 
 On-device AI fine-tuning for macOS, powered by Apple's Neural Engine.
 
-NeuralForge lets you fine-tune transformer models directly on your Mac using the Apple Neural Engine (ANE). Your data never leaves your device. Built on top of [maderix/ANE](https://github.com/maderix/ANE), which reverse-engineers the private `AppleNeuralEngine.framework` for direct access to the neural hardware.
+NeuralForge lets you fine-tune transformer models locally on your Mac. It builds on [maderix/ANE](https://github.com/maderix/ANE) and uses private Apple Neural Engine (ANE) interfaces. Training can run offline. Cloud sync and webhooks are optional.
+
+## Research update · 16 December 2026
+
+**What happens when the Neural Engine finishes attention before the GPU sees the result?** On an M3 Ultra, the first layer's FP16 output shrank from 1,152 to 384 KiB per step. End-to-end training time was effectively tied with optimized MLX.
+
+[Study and data](docs/research/README.md) · [English article](docs/research/article-en.md) · [Lietuviškai](docs/research/modeliai-lt.md) · [All benchmark reports](benchmarks/README.md)
+
+| Stories110M, 256 updates | Time | CPU + GPU + ANE + DRAM counters |
+|---|---:|---:|
+| Optimized MLX, warm | 4.563 s | 490.27 J |
+| ANE + MLX, warm | 4.557 s | 487.48 J |
+| ANE + MLX, including extra setup | 4.839 s | 492.10 J |
+
+Across [eight matched pairs](benchmarks/ffn-stream-lr3-2026-12-16-pairs.csv), the hybrid won four timing comparisons and seven energy comparisons. Warm energy averaged 0.57% lower. Extra preparation outweighed the savings for one short job. Counters include background activity. Common loading, compilation, warm-up and diagnostics are excluded.
+
+The [experimental runner](benchmarks/ffn_stream.py) offloads frozen first-layer QKV, RoPE and causal attention to ANE. MLX on GPU handles the output projection, remaining layers, backpropagation and Adam. Only 56.6M feed-forward weights change. Both paths agreed on all 9,216 final next-token choices, with 7,236 correct. [Two gradient comparisons](benchmarks/ffn-stream-lr3-2026-12-16-errors.csv) at step 168 exceeded our 0.5% relative L2 target.
+
+The app and CLI are unchanged. The [18 larger configurations](docs/research/tables-en.md) are theoretical sizing exercises. The 70B scenario has no measured training result here.
 
 ## Features
 
@@ -37,7 +55,8 @@ NeuralForge/
 ├── converters/   # Python export scripts (GGUF, CoreML)
 ├── vendor/       # Vendored ANE framework (MIT)
 ├── scripts/      # Helper scripts
-├── models/       # Model weights + tokenizer
+├── benchmarks/   # Standalone experiments, raw logs and accuracy checks
+├── models/       # Local model weights + tokenizer
 └── docs/         # Architecture, roadmap, dev guide
 ```
 
